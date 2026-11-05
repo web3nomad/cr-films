@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "test.mp4",
-  "heard": "Live product test",
-  "line": "Live product test.",
+  "heard": "It can watch users test products. [whispering]",
+  "line": "It can watch users test products.",
   "span": [
-    1.21,
-    2.36
+    0.69,
+    2.58
   ]
 }

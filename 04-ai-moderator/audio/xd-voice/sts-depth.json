@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "depth.mp4",
-  "heard": "Depth interview",
-  "line": "Depth interview.",
+  "heard": "In-depth interviews",
+  "line": "In-depth interviews.",
   "span": [
-    1.43,
-    2.36
+    1.25,
+    2.4
   ]
 }

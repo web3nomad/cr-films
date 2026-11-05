@@ -38,15 +38,15 @@
     "duration": 12
   },
   "submit": {
-    "created_at": 1793897890,
-    "id": "01a1aca5-80ce-78e3-a88b-b11511080c1f",
+    "created_at": 1793904569,
+    "id": "01a1ad0b-6daa-7523-92a4-16897075dd89",
     "model": "doubao-seedance-2-5-260628",
-    "poll_url": "/unified/v1/tasks/01a1aca5-80ce-78e3-a88b-b11511080c1f",
+    "poll_url": "/unified/v1/tasks/01a1ad0b-6daa-7523-92a4-16897075dd89",
     "status": "pending"
   },
   "final": {
-    "completed_at": 1793898102,
-    "created_at": 1793897890,
+    "completed_at": 1793904768,
+    "created_at": 1793904569,
     "data": [
       {
         "aspect_ratio": "16:9",
@@ -56,11 +56,11 @@
         "height": 720,
         "size": "1280x720",
         "type": "video",
-        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aca5-80ce-78e3-a88b-b11511080c1f/_AspByo5E0rxHk5pssEFweR3Db1gkZ9xOivAPoXUkzsdw6Yy6ffABHmJT2_d_c05R7__DYVHsK--YfG8mKtg0254q3Dee-6ZmjpAizxbgeZdNpd3jnhKFUCk9yVzCMsPwOpf1fAZugk2JeGOU8VsDLu0j_EICuvEHQ-EDbDR5cxGu6bMmtiKvEQlz-itvc8yxtOik-Wt7Hp1ytPxtsszxqAaruKbfNe_XtROHjPLyuv1Qvp_YmQLT4s7m3zT_brbKmECP_tI9cs7SYGZuyJ91ZxkIw",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ad0b-6daa-7523-92a4-16897075dd89/bJIQ3B-7zOY2UNEXIgIgC8uOhBPVl0tTbMXqrUHgBoDGfscgJe8AmTjYBnOB1po7f5pLXqJekBYtMHY66EtNmBzuJ0ozU_Zrg58sWqbonTFGrVEXnz4glahZagE86GbCh4CJt9OrdJVShPJfPtyKjfyPxBJXfSz92efvv9gydm4_0MyPKaxQt6XhT5Qe-WkBNn-GUsZ6ZDJNlsU7DDGuJcYQh_96dyPjwaIiGZXQGZya43_m8amA-eA7hVH0i3qii6pvezh1h69BKlQ7lCnKgKKuhA",
         "width": 1280
       }
     ],
-    "id": "01a1aca5-80ce-78e3-a88b-b11511080c1f",
+    "id": "01a1ad0b-6daa-7523-92a4-16897075dd89",
     "model": "doubao-seedance-2-5-260628",
     "status": "completed",
     "usage": {

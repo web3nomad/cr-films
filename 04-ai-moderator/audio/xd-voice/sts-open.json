@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "open.mp4",
-  "heard": "Whoa. Today I'm showing you an AI that runs user interviews. Watch",
-  "line": "Whoa. Today I'm showing you an AI that runs user interviews. Watch.",
+  "heard": "So I came across this AI moderator that actually interviews consumers. You gotta see this",
+  "line": "So I came across this AI moderator that actually interviews consumers. You gotta see this.",
   "span": [
-    0.23000000000000004,
-    5.56
+    0.21000000000000002,
+    6.279999999999999
   ]
 }

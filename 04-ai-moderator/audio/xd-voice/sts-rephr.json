@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "rephr.mp4",
-  "heard": "See? It didn't freeze. It rephrased like a real researcher",
-  "line": "See? It didn't freeze. It rephrased, like a real researcher.",
+  "heard": "Wait, look at that. It didn't repeat the question. It actually rephrased it",
+  "line": "Wait, look at that. It didn't repeat the question. It actually rephrased it.",
   "span": [
-    1.99,
-    7.1
+    1.81,
+    6.72
   ]
 }

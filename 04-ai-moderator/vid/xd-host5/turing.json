@@ -4,7 +4,7 @@
     "content": [
       {
         "type": "text",
-        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts, same room and framing as image 1. A tech YouTuber at his desk; the monitor at the left edge of the frame is where he watches the video, like a reaction video. For about 8 seconds he silently watches the monitor on the left with growing interest, leaning in, then nods. Then he turns to the camera and says in a confident, friendly American voice: \"Yep. It passed the Turing test.\" with a thumbs up, and turns back to the monitor. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts, same room and framing as image 1. A tech YouTuber at his desk; the monitor at the left edge of the frame is where he watches the video, like a reaction video. For about 8 seconds he silently watches the monitor on the left with growing interest, leaning in, then nods. Then he turns to the camera and says in an amused, impressed American voice: \"That's basically a Turing test, right?\" with a knowing nod and an open palm toward the monitor, and turns back to it. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
       },
       {
         "type": "image_url",
@@ -38,15 +38,15 @@
     "duration": 12
   },
   "submit": {
-    "created_at": 1793872162,
-    "id": "01a1ab1c-f026-7093-ab10-383e8a6b8bdb",
+    "created_at": 1793903165,
+    "id": "01a1acf6-00b2-7472-81ab-5b4dee66a4d0",
     "model": "doubao-seedance-2-5-260628",
-    "poll_url": "/unified/v1/tasks/01a1ab1c-f026-7093-ab10-383e8a6b8bdb",
+    "poll_url": "/unified/v1/tasks/01a1acf6-00b2-7472-81ab-5b4dee66a4d0",
     "status": "pending"
   },
   "final": {
-    "completed_at": 1793872406,
-    "created_at": 1793872162,
+    "completed_at": 1793903369,
+    "created_at": 1793903165,
     "data": [
       {
         "aspect_ratio": "16:9",
@@ -56,11 +56,11 @@
         "height": 720,
         "size": "1280x720",
         "type": "video",
-        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ab1c-f026-7093-ab10-383e8a6b8bdb/SCaMazNP2ciuWPEBPDYmiwhfJa0SULOFVmt-TrT__AD6PDw4pmEQHwLNRrKBZwOmfIDNtfJpr4SCcvnFAkknuIWbPf7TrUSVr7DywOjJX9KuP8X1vzD3n6kvyyS4YE5FVQ-safXFByNDuRcm3-rnXs0WoQ3BXwdFVz23PUrKCIdcBgXpFUVAE8UxQqgr0GN8_zzhSUZK3V8K_N82holLZdBXJykcRf-NwSHZP9qGFVUX8ykQCxflET15XFLGVb5hOtXCmMQSUWUS4wfW6OGsTF0l7g",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1acf6-00b2-7472-81ab-5b4dee66a4d0/GQj6OSxyuE9RfdzeAAoz8eSk1GU65ltu9pkc3P32z5dkMyhZNDKXokOp35KO9oVlj-wvexc5fbfUNRSdb6nGqOkTutDrxo-8IIgVOlFJAEp4e72qHGfutogfXAk3-HwcvibbbG05G2aUZJMYccLPwqX4ZiTAaJZEWyo_PqVZlTUMP58RuIAwCBazNHpG6bJRsO32uhHt3NbbBKvpHwiR6XAxAT8ppGexOuvUobUuzdQAiuXEWYVx8ue7vIep_BXMlk5LH9Xhm_jKd46qKUk8Nx5d1Q",
         "width": 1280
       }
     ],
-    "id": "01a1ab1c-f026-7093-ab10-383e8a6b8bdb",
+    "id": "01a1acf6-00b2-7472-81ab-5b4dee66a4d0",
     "model": "doubao-seedance-2-5-260628",
     "status": "completed",
     "usage": {

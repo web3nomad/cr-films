@@ -4,7 +4,7 @@
     "content": [
       {
         "type": "text",
-        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts, same room and framing as image 1. A tech YouTuber at his desk; the monitor at the left edge of the frame is where he watches the video, like a reaction video. He talks straight to camera with lively hand gestures that follow his speech. He says in an excited, friendly Mandarin Chinese, like a Chinese tech vlogger, voice: \"哇！今天给你们看一个会做用户访谈的 AI。看好了。\" On the last words he turns to the monitor on the left and leans back to watch it. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts, same room and framing as image 1. A tech YouTuber at his desk; the monitor at the left edge of the frame is where he watches the video, like a reaction video. He talks straight to camera with lively hand gestures that follow his speech, like he just found something cool and can't wait to share it. He says in an excited, energetic Mandarin Chinese, like a Chinese tech vlogger, voice: \"最近看到一个挺厉害的 AI 访谈主持人，专门做用户研究的。给你们看看。\" On the last words he turns to the monitor on the left and leans back to watch it. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
       },
       {
         "type": "image_url",
@@ -35,37 +35,37 @@
         }
       }
     ],
-    "duration": 6
+    "duration": 7
   },
   "submit": {
-    "created_at": 1793897482,
-    "id": "01a1ac9f-496c-7420-aaf6-0cd5ff485ccf",
+    "created_at": 1793902978,
+    "id": "01a1acf3-26a7-7e80-92e0-e8f5f590531f",
     "model": "doubao-seedance-2-5-260628",
-    "poll_url": "/unified/v1/tasks/01a1ac9f-496c-7420-aaf6-0cd5ff485ccf",
+    "poll_url": "/unified/v1/tasks/01a1acf3-26a7-7e80-92e0-e8f5f590531f",
     "status": "pending"
   },
   "final": {
-    "completed_at": 1793897811,
-    "created_at": 1793897482,
+    "completed_at": 1793903660,
+    "created_at": 1793902978,
     "data": [
       {
         "aspect_ratio": "16:9",
-        "duration": 6.08,
+        "duration": 7.072,
         "fps": 24,
         "has_audio": true,
         "height": 720,
         "size": "1280x720",
         "type": "video",
-        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ac9f-496c-7420-aaf6-0cd5ff485ccf/9bhpagDeRcK9-U-ZCpqCpAlzwp7gbXEVgX_o72J6aqDrwQvWYLergASul1XuZeMtn2XTPOasqFl1LOSjaMo3xgQdFamCRL0ojc7Kno1tjBwTwQiS6gEsqPtsGoxXb7rmk56fUhe4XgwzKaTM9epenJ0Rxi6I8bdWgb0ySM_ubZQEJofD0XSlSyqiuMEHBu9XYcoP_-K5-EmuMvKfbaIn7W8OE-LVZcTtPT7RWUdaFnXz76Otgur7QPSqBTY66WVbh_yre4Au7L4aw7e8uWAbJeZyKg",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1acf3-26a7-7e80-92e0-e8f5f590531f/PcDTWOBmXfQA9AGsnimcxKSgeaXDR3MWanmfBg37qTicRKyxaBfp3TuZqhnujA6LjoxasBB_sN0DKsGRgwpkWy_pXH2RIVVeLh_LAu9UvpegUWtG79jvZX9iGZLpJl5AI8h2jCEqAFiTuin4vziLjjKQmzo1mfLQ4CstBhcsJrVz3mwZwTMTFR2VvfN74mB6RXL8eOL4hmvTV0EJ6t0Z2IDJUxl_LE9z1bWArRPIoKO54Bgr-3BJypf0NYeJDhOux2nDRK1JQLzRoqQhQB3So1CbHQ",
         "width": 1280
       }
     ],
-    "id": "01a1ac9f-496c-7420-aaf6-0cd5ff485ccf",
+    "id": "01a1acf3-26a7-7e80-92e0-e8f5f590531f",
     "model": "doubao-seedance-2-5-260628",
     "status": "completed",
     "usage": {
       "output": {
-        "video_tokens": 6000
+        "video_tokens": 7000
       }
     }
   },
@@ -87,7 +87,7 @@
       }
     ],
     "format": {
-      "duration": "6.080000"
+      "duration": "7.072000"
     }
   }
 }

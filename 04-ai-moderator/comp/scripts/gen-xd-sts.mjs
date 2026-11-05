@@ -5,7 +5,7 @@
 //      ../public/xd/vo/<id>.words.json（逐词时间，英文逐词、中文逐字，字幕用），参数记在 ../../audio/xd-voice/sts-<id>.json
 // 中文版放在 ../public/xd/vo/cn/ 下，参数记在 sts-cn-<id>.json
 import { ElevenLabsClient } from "@elevenlabs/elevenlabs-js";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -57,6 +57,14 @@ const words = fa.words.filter((w) => w.text.trim()).reduce((acc, w) => {
   else acc.push({ text, start: +(w.start + t0).toFixed(3), end: +(w.end + t0).toFixed(3) });
   return acc;
 }, []);
+// forced alignment 的首字时间常比真实出声晚一两百毫秒（sh 这类清辅音被当成静音），"深度访谈"的"深"被切掉过半个字。
+// 用 silencedetect 找首字之前最后一次"静音结束"（真正出声的时刻），把首字提前到那里（偏差太大说明找到的不是这句，就不动）
+const det = spawnSync("ffmpeg", ["-i", mp3, "-af", "silencedetect=n=-35dB:d=0.15", "-f", "null", "-"], { encoding: "utf8" }).stderr;
+const onset = [...det.matchAll(/silence_end: ([\d.]+)/g)].map((m) => +m[1]).filter((t) => t <= words[0].start + 0.05).at(-1);
+if (onset !== undefined && onset < words[0].start && words[0].start - onset < 0.5) {
+  console.log(`   首字提前 ${(words[0].start - onset).toFixed(3)}s（对齐 ${words[0].start}s → 出声 ${onset}s）`);
+  words[0].start = +onset.toFixed(3);
+}
 fs.writeFileSync(path.join(OUT, `${id}.words.json`), JSON.stringify(words));
 fs.writeFileSync(path.join(VOICE_DIR, `sts-${lang === "en" ? "" : lang + "-"}${id}.json`), JSON.stringify({ voiceId, modelId: MODEL, video: path.basename(video), heard: stt.text, line, span: [t0, t1] }, null, 2));
 console.log(`${id}: 听到 "${stt.text}"\n   正句 ${words[0].start}s – ${words.at(-1).end}s: ${words.map((w) => w.text).join(" ")}`);

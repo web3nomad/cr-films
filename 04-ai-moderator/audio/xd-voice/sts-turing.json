@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "turing.mp4",
-  "heard": "Yep, it passed the Turing test",
-  "line": "Yep. It passed the Turing test.",
+  "heard": "That's basically a Turing test, right?",
+  "line": "That's basically a Turing test, right?",
   "span": [
-    9.25,
-    11.24
+    10.049999999999999,
+    11.879999999999999
   ]
 }

@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "test.mp4",
-  "heard": "现场产品测试。",
-  "line": "现场产品测试。",
+  "heard": "它还能看着用户操作。 [声音]",
+  "line": "它还能看着用户操作。",
   "span": [
-    1.0899999999999999,
-    2.24
+    1.19,
+    2.42
   ]
 }

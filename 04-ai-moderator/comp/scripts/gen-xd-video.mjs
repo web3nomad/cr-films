@@ -33,22 +33,23 @@ const on = (en, cn) => (lang === "en" ? `on "${en}"` : cn);
 const On = (en, cn) => on(en, cn).replace(/^o/, "O");
 
 const TAKES = {
-  // A 全屏开场：对着镜头说，说到最后一句（Watch / 看好了）转头看左边的显示器（接下来小窗缩下去，原片出现）
-  open: () => ({ duration: 6, prompt: `${CHAR} He talks straight to camera with lively hand gestures that follow his speech. He `
-    + `${say("open", "an excited, friendly")} ${On("Watch", "on the last words")} he turns to the monitor on the left and leans `
-    + `back to watch it. ${RIGID}` }),
+  // A 全屏开场：对着镜头说，说到最后一句（You gotta see this / 给你们看看）转头看左边的显示器（接下来小窗缩下去，原片出现）
+  open: () => ({ duration: 7, prompt: `${CHAR} He talks straight to camera with lively hand gestures that follow his speech, like he `
+    + `just found something cool and can't wait to share it. He `
+    + `${say("open", "an excited, energetic")} ${On("You gotta see this", "on the last words")} he turns to the monitor on the left `
+    + `and leans back to watch it. ${RIGID}` }),
   // B 片头 + 冷开场 + 主标 + logo，约 11 秒；主标打出来（约 8 秒处）他转过来说话
   turing: () => ({ duration: 12, prompt: `${CHAR} For about 8 seconds he silently watches the monitor on the left with growing `
-    + `interest, leaning in, then nods. Then he turns to the camera and ${say("turing", "a confident, friendly")} with a thumbs up, `
-    + `and turns back to the monitor. ${RIGID}` }),
+    + `interest, leaning in, then nods. Then he turns to the camera and ${say("turing", "an amused, impressed")} with a knowing nod `
+    + `and an open palm toward the monitor, and turns back to it. ${RIGID}` }),
   // C 包袱，约 13 秒，全程不说话：受访者说没听懂（约 4 秒）→ AI 道歉换个说法（约 8 秒起）。两种语言共用这一条
   qual: () => ({ duration: 15, prompt: `${CHAR} He never speaks and never looks at the camera; he keeps watching the monitor on the `
     + `left. Around 4 seconds in he tilts his head, puzzled; around 7 seconds in he laughs silently, shoulders shaking, covering his `
     + `box head with one hand; then he slowly nods, impressed, arms crossed. ${RIGID} No speech.` }),
   // D 炸裂大字，约 6 秒：一开始就转过来说
-  rephr: () => ({ duration: 8, prompt: `${CHAR} Right away he turns to the camera and ${say("rephr", "an impressed, friendly")} `
-    + `He raises one finger ${on("See?", "on the first words")} and opens both palms `
-    + `${on("like a real researcher", "on the last words")}, then turns back to the monitor. ${RIGID}` }),
+  rephr: () => ({ duration: 8, prompt: `${CHAR} Right away he turns to the camera and ${say("rephr", "a genuinely surprised, excited")} `
+    + `He raises one finger ${on("Wait", "on the first words")} and opens both palms `
+    + `${on("actually rephrased it", "on the last words")}, then turns back to the monitor. ${RIGID}` }),
   // E 01 深访，约 11 秒：先念章节名，然后安静看，越凑越近
   depth: () => ({ duration: 12, prompt: `${CHAR} Right away he turns to the camera and ${say("depth", "a curious, friendly")} `
     + `Then he turns back to the monitor on the left and watches silently, leaning in closer and closer, chin on his hand, `
@@ -57,10 +58,10 @@ const TAKES = {
   test: () => ({ duration: 15, prompt: `${CHAR} Right away he turns to the camera and ${say("test", "an upbeat, friendly")} `
     + `Then he turns back to the monitor on the left and watches silently; around 6 seconds in he rubs his own hands together as `
     + `if trying a hand cream, nodding. He does not speak again. ${RIGID}` }),
-  // G 收尾，约 8 秒：先看大字约 4 秒，然后转向镜头（小窗这时放大成全屏）说最后一句
+  // G 收尾，约 8 秒：先看大字约 4 秒，然后转向镜头（小窗这时放大成全屏）说最后一句——他自己想明白了开头那个结果
   end: () => ({ duration: 10, prompt: `${CHAR} For about 4 seconds he silently watches the monitor on the left, nodding. Then he `
-    + `turns to the camera and ${say("end", "a warm, confident")} He points right at the camera `
-    + `${on("Go try it", "on the last words")}, then gives a small wave goodbye. ${RIGID}` }),
+    + `turns to the camera and ${say("end", "a genuinely amazed, convinced")} He spreads both hands as if it all makes sense now, `
+    + `then gives a small wave goodbye. ${RIGID}` }),
 };
 
 const [id, name = id] = args;

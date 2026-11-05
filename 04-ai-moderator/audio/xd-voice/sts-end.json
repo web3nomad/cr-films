@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "end.mp4",
-  "heard": "That's Attuica AI interview. Go try it",
-  "line": "That's atypica AI Interview. Go try it.",
+  "heard": "Okay, now I get why people didn't notice",
+  "line": "Okay, now I get why people didn't notice.",
   "span": [
-    5.19,
-    7.96
+    5.67,
+    8.08
   ]
 }
