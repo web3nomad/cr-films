@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber at his desk leans toward the camera and talks, making a small digging motion with one hand, curious. His rigid paper pixel mask keeps exactly the same shape, it never bends. Static camera, natural motion."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base.png"
+        }
+      }
+    ],
+    "duration": 4
+  },
+  "submit": {
+    "created_at": 1793866580,
+    "id": "01a1aac7-c1e6-7953-9a2d-9a67e8966a22",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a1aac7-c1e6-7953-9a2d-9a67e8966a22",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793866788,
+    "created_at": 1793866580,
+    "data": [
+      {
+        "duration": 4,
+        "resolution": "768P",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aac7-c1e6-7953-9a2d-9a67e8966a22/_DpvW2QI8-uZjhzc6LPZCdv1x2AJ2QadSvzKZ9mbnBB7FG9-RnpPSjniqTQJzuCcsj86ksL5GpqBglxEheL41qLq0iHKghj8WXtLGASoIZuushqlvDtmNd94WTflxCgsa2kQwrJ7O1e6qDL8hAf3PyB5m9gYhi1IT9SRevpDrcv-p1dt47YdPvK5CnZ_sd1pOmTKVV4SIXpIHfxhHTPcN6j9owEQF0FUnmBfbtiUfL8ajC6vMlsUJMTqKT8YLsf1zkSYo016VuZLLifAYrptqDSWTeK6ttVHq7fYeW117bM7A3_kMU_8TVXXBt4VgweNdOzCzGmdTD1-Zol-ERTcYce6GFidwz8pWLsAZg2X9xRFIbtxyC9J94Ze-36GypyKdnhmr9f0isgnr-vkSN4x1ZOlcy6dq3mIvWsmZl13m0yWPnLXIxzO3utPuZbMrRVDYGlVP5zBrv-5Jdr1Os6IejIe0caC_vRPT-TIr3uc18mjNLc7g6zX6y73IQCu3GdrCd4p4EuviiGvT1aoKP4OzOzEVncxXQlbB5tGffiHq9cgWIFuOJFGxpXGA_mq3h5qq0tB91bR6JayKIulgecY_45UIj5PAeu9v80LAsEfQkqxncXLkUTT"
+      }
+    ],
+    "id": "01a1aac7-c1e6-7953-9a2d-9a67e8966a22",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 200000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "4.458333"
+    }
+  }
+}

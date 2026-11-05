@@ -1,0 +1,21 @@
+{
+  "voiceDescription": "A young man in his late twenties, an upbeat tech YouTuber talking straight to camera. Warm, friendly and energetic but not shouty, natural American accent, casual and confident, clear studio microphone.",
+  "text": "Whoa. Today I'm showing you an AI that runs user interviews. Watch. Yep. It passed the Turing test. See? It didn't freeze. It rephrased, like a real researcher. First, a depth interview. Watch how it digs. Now a live product test. She tries it, it asks. An hour long. Live. On camera. Go try it.",
+  "previews": [
+    {
+      "file": "cand-1.mp3",
+      "generatedVoiceId": "GshF2Gl7RCPLoAoa8dQo",
+      "durationSecs": 23.721
+    },
+    {
+      "file": "cand-2.mp3",
+      "generatedVoiceId": "DYMPCePE7JN9hvdgnsqh",
+      "durationSecs": 23.721
+    },
+    {
+      "file": "cand-3.mp3",
+      "generatedVoiceId": "CzX0MrkyPAhAfYPXapdj",
+      "durationSecs": 20.716916666666666
+    }
+  ]
+}

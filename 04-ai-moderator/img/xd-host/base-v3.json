@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Keep this photo exactly the same, with only these changes: under the hoodie he wears a black turtleneck pulled up high, so the gaps in the mask's jagged lower edge show black fabric, no skin at all. The monitor on the right shows a plain dark code editor instead of a video site, no logos.",
+    "image": "<3466634 chars, omitted>",
+    "size": "1920x1088"
+  },
+  "submit": {
+    "created_at": 1793865894,
+    "id": "01a1aabd-49cd-7213-bf48-204449626bb6",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aabd-49cd-7213-bf48-204449626bb6",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793865939,
+    "created_at": 1793865894,
+    "data": [
+      {
+        "b64_json": "<3463144 chars, omitted>"
+      }
+    ],
+    "id": "01a1aabd-49cd-7213-bf48-204449626bb6",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 10572
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v3-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

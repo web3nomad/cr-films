@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber opening his video, talking straight to camera at his desk. He waves hello excitedly, leans toward the camera and talks with lively hand gestures, then points to the side as if saying 'watch this'. His rigid paper pixel mask keeps exactly the same shape, it never bends. Static camera, natural motion."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base.png"
+        }
+      }
+    ],
+    "duration": 6
+  },
+  "submit": {
+    "created_at": 1793866317,
+    "id": "01a1aac3-c08b-7fa3-bf17-3cdbea528478",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a1aac3-c08b-7fa3-bf17-3cdbea528478",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793866505,
+    "created_at": 1793866317,
+    "data": [
+      {
+        "duration": 6,
+        "resolution": "768P",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aac3-c08b-7fa3-bf17-3cdbea528478/Lt6Vh42ZfeGDRi6ipZddJQycQum8TYNUPOryzXGJ7UktoXWr7McJ0Xc-whRUQiPpRfA87cY8JY2AnDBa_Q_5ZKCcuA4HM7EwzzO4gwar1OgGYcYbtPXnbk7iXw7_HdFNjwHWP66_l9zveCvX86tqEhMnKlF9wSclImYpk7zkkRhEtiXpeo6iwe_fv0yjqDLlEwa20BZOt3pjwdeiPQG-gwWIm1_m3LAadtlysFz5fE-nvaBdpwFWwxxqNYEDMrXb0nQ3Ow3g05LMHhnAvamwETK0xyVYweTwMHPvyf_xZaTLIl66lyMLBohnkKO56pltRUIR48CwSZzKb-miEzrnagsXAzRneLKdrHSAEZa_GwVnA3Xd677n3e1I255M5ADdmeUC6pmgSzYh773vRn8ov2QOFQlsNF4P4r5SvNsslRM8XwkUFB8pYjIt3oIR4z9zRTHztoBClFU-oDIoArrFgvp94IwLu4Q9UgkVAZq62Mep308dwn4hNG2xxQsMTPr5J1vN9eLUDj498847yfKaW11S0lV8EbtuhvSH5L-hvjUGOUrvdmqfvs6Dv-qtJoYzhGSB6ij_oq_0h5CT8TxBjr2Tj0JiKi7vOFqYOOwkUBKITTzzHl2l"
+      }
+    ],
+    "id": "01a1aac3-c08b-7fa3-bf17-3cdbea528478",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 300000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "6.583333"
+    }
+  }
+}

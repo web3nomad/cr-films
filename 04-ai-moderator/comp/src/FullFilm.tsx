@@ -28,11 +28,11 @@ const D_LEN = D_M + D.m + D.tail;            // 10.9
 const P = { card: 1.0, hero: 0.8, macro: 0.5, ask: 2.9, side: 1.3, feel: 7.0 };
 const P_HERO = P.card, P_MACRO = P_HERO + P.hero, P_ASK = P_MACRO + P.macro, P_SIDE = P_ASK + P.ask, P_FEEL = P_SIDE + P.side;
 const P_LEN = P_FEEL + P.feel;               // 13.5
-const END_LOGO = 2.4;                        // 收尾三拍之后 logo 落定
+export const END_LOGO = 2.4;                        // 收尾三拍之后 logo 落定
 const END_LEN = 5.0;
-const T_DEPTH = [HANDOFF, HANDOFF + D_LEN];
-const T_TEST = [T_DEPTH[1], T_DEPTH[1] + P_LEN];
-const T_END = [T_TEST[1], T_TEST[1] + END_LEN];
+export const T_DEPTH = [HANDOFF, HANDOFF + D_LEN];
+export const T_TEST = [T_DEPTH[1], T_DEPTH[1] + P_LEN];
+export const T_END = [T_TEST[1], T_TEST[1] + END_LEN];
 const BED_IN = DROP_AT + 3.6;                 // 结尾大鼓段开始收的时候接史诗配乐
 const EPIC_SHIFT = T_END[0] + END_LOGO - 61.0; // 正片时间 - hype-b 时间：它 61.0s 的最后一记大鼓落在收尾 logo 上（切入点约在它 31.8s，停顿之后往上冲的地方）
 export const FILM_TOTAL = 2 + s(INTRO_SEC + T_END[1]);
@@ -292,10 +292,16 @@ export const FullFilm: React.FC<{ zh?: boolean }> = ({ zh = false }) => (
   <ZH.Provider value={zh}>
   <AbsoluteFill style={{ background: "#000" }}>
     <Sequence durationInFrames={POSTER_FRAMES}><Poster /></Sequence>
-    <Sequence from={POSTER_FRAMES} durationInFrames={s(INTRO_SEC)}><Intro /></Sequence>
-    <Sequence from={POSTER_FRAMES + s(INTRO_SEC)}><Main /></Sequence>
+    <Sequence from={POSTER_FRAMES}><FilmBody /></Sequence>
   </AbsoluteFill>
   </ZH.Provider>
+);
+// 片头 + 正片（不含首帧海报）。带 XD 主持的版本（XdHost.tsx）也直接用它。
+export const FilmBody: React.FC = () => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    <Sequence durationInFrames={s(INTRO_SEC)}><Intro /></Sequence>
+    <Sequence from={s(INTRO_SEC)}><Main /></Sequence>
+  </AbsoluteFill>
 );
 
 // 片头之后的正片（时间从 0 算，0–31.1s 是锁定的样片 v6）

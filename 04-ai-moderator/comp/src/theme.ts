@@ -37,4 +37,6 @@ export const T = {
 // 中文字体用 macOS 自带的苹方，没有时退到思源黑体。
 import { createContext } from "react";
 export const ZH = createContext(false);
+// 带 XD 主持的版本（FullFilmHost）：右下角有 XD 小窗，字幕往左让出位置
+export const HOST = createContext(false);
 export const ZH_FONT = '"PingFang SC", "Noto Sans SC", "Hiragino Sans GB", sans-serif';

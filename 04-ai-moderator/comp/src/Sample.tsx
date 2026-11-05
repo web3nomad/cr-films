@@ -3,7 +3,7 @@ import {
   AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring, staticFile,
   useCurrentFrame, useVideoConfig, Easing,
 } from "remotion";
-import { T, ZH, ZH_FONT } from "./theme";
+import { T, ZH, ZH_FONT, HOST } from "./theme";
 import { Ghost, GhostBurst, PixelGrid } from "./Ghost";
 
 // 15 秒样片（方向：原生分辨率，不抠像、不放大）。
@@ -73,10 +73,11 @@ const timed = (str: string): W[] => str.split(" ").map((x) => { const [w, a] = x
 export const Caption: React.FC<{ who: string; words: W[]; keys?: string[]; ai?: boolean; y?: number; zh?: string }> = ({ who, words, keys = [], ai = false, y = 860, zh }) => {
   const f = useCurrentFrame();
   const on = useContext(ZH) && !!zh;
+  const host = useContext(HOST);
   const t = f / FPS;
   const box = interpolate(f, [0, 8], [0, 1], { ...clamp, easing: ease });
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, ...(on ? { bottom: 1080 - y - 150 } : { top: y }), display: "flex", justifyContent: "center", opacity: box }}>
+    <div style={{ position: "absolute", left: 0, right: host ? 500 : 0, ...(on ? { bottom: 1080 - y - 150 } : { top: y }), display: "flex", justifyContent: "center", opacity: box }}>
       <div style={{
         maxWidth: 1500, padding: "22px 34px", borderRadius: 22, background: "rgba(10,10,10,0.72)", backdropFilter: "blur(18px)",
         border: `1px solid ${T.line}`, display: "flex", gap: 22, alignItems: "baseline",
