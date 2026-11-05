@@ -21,12 +21,12 @@ const inOut = Easing.bezier(0.65, 0, 0.35, 1);
 const HANDOFF = DROP_AT + 6.0;               // 28.7
 // 01 深访：章节卡 → 1 秒耳机空镜 → 他说 outfit → AI 追问
 const D = { card: 1.0, hero: 0.8, p: 3.55, gap: 0.4, m: 5.0, tail: 0.15 };
-const D_P = D.card + D.hero;                 // 他开口
+export const D_P = D.card + D.hero;                 // 他开口
 const D_M = D_P + D.p + D.gap;               // AI 开口（vo/outfit.mp3 6.9s 起）
 const D_LEN = D_M + D.m + D.tail;            // 10.9
 // 02 产品测试：章节卡 → 护手霜空镜 → 膏体 → AI 说试试 → 侧拍挤出来 → 完整界面问感受
 const P = { card: 1.0, hero: 0.8, macro: 0.5, ask: 2.9, side: 1.3, feel: 7.0 };
-const P_HERO = P.card, P_MACRO = P_HERO + P.hero, P_ASK = P_MACRO + P.macro, P_SIDE = P_ASK + P.ask, P_FEEL = P_SIDE + P.side;
+export const P_HERO = P.card, P_MACRO = P_HERO + P.hero, P_ASK = P_MACRO + P.macro, P_SIDE = P_ASK + P.ask, P_FEEL = P_SIDE + P.side;
 const P_LEN = P_FEEL + P.feel;               // 13.5
 export const END_LOGO = 2.4;                        // 收尾三拍之后 logo 落定
 const END_LEN = 5.0;

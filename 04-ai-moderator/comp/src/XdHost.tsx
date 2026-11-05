@@ -4,90 +4,83 @@ import {
 } from "remotion";
 import { T, ZH, HOST } from "./theme";
 import { INTRO_SEC } from "./Intro";
-import { s, DROP_AT, HIT } from "./Sample";
-import { FilmBody, T_DEPTH, T_TEST, T_END, END_LOGO } from "./FullFilm";
+import { s, DROP_AT, HIT, T_QUAL } from "./Sample";
+import { FilmBody, T_DEPTH, T_TEST, T_END, END_LOGO, D_P, P_ASK } from "./FullFilm";
 import openW from "../public/xd/vo/open.words.json";
 import turingW from "../public/xd/vo/turing.words.json";
 import rephrW from "../public/xd/vo/rephr.words.json";
 import depthW from "../public/xd/vo/depth.words.json";
 import testW from "../public/xd/vo/test.words.json";
 import endW from "../public/xd/vo/end.words.json";
+import clipLen from "../public/xd/clips/len.json";
 
-// XD 主持版（2026-11-05 XD 定的结构）：XD 像博主做测评视频一样带观众看 Nina 的发布片。
-//   XD 全屏开场 → 缩进右下角小窗 → 小窗陪看整支原片 → 放大成全屏收尾
-// 原片一帧不改，整支叠在下面（FilmBody）。原片有人说话时 XD 不出声，只在小窗里看、点头；没人说话的空档他来讲。
-// XD 的每段视频是 doubao-seedance-2-5-260628 参考图生视频（scripts/gen-xd-video.mjs），参考图是场景底图加定妆照第二版的
-// 正面、侧面、四分之三侧，所以转头时头套侧面是对的（v2 用 veo 只给正面首帧，转头就自己编侧面）。
-// 说话的片段让模型自己把台词说出来，手势跟着它的语音走；声音再用 ElevenLabs speech-to-speech 换成 XD 的声音
-// （scripts/gen-xd-sts.mjs），和视频同一条时间轴，所以声画对得上。段与段之间交叉淡化。
+// XD 主持版（2026-11-05 XD 定的结构）：XD 像博主做 reaction 视频一样带观众看 Nina 的发布片。
+//   XD 全屏开场 → 缩进右下角小窗 → 小窗陪看整支原片 → 收尾转向镜头、放大成全屏
+// 原片一帧不改，整支叠在下面（FilmBody）。原片有人说话时 XD 不出声，只看、反应；没人说话的空档他讲。
+//
+// 小窗里一段原片配一条长镜头（scripts/gen-xd-video.mjs，seedance 2.5 参考图生视频），换镜头只在原片自己切段落的时候：
+//   B 片头到 logo · C 包袱 · D 炸裂大字 · E 01 深访 · F 02 产品测试 · G 收尾
+// （v3 用 5 秒短片轮流拼，XD 动作反复、每隔几秒跳一下。）
+// 每条长镜头里最多一句台词，模型自己说，声音换成 XD 的（scripts/gen-xd-sts.mjs），和画面同一条时间轴。
+// 台词在原片里有一个能说的窗口（前后都不能压到原片对白）；在窗口里挑一个开口时间，让这条镜头尽量从开头放起，
+// 再按开口时间决定从镜头的哪一秒放起。
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = Easing.bezier(0.65, 0, 0.35, 1);
 
-// 每段说话视频里的逐词时间（视频自己的时间轴）
 type Word = { text: string; start: number; end: number };
-const ALL_WORDS: Record<string, Word[]> = { open: openW, turing: turingW, rephr: rephrW, depth: depthW, test: testW, end: endW };
-// 章节卡那两句只用前半句，念一下章节名：模型在前后半句之间停了 1.4–3 秒，原片空档只有 1.8 / 2.3 秒
-const USE: Record<string, number> = { depth: 2, test: 3 };
-const WORDS: Record<string, Word[]> = Object.fromEntries(Object.entries(ALL_WORDS).map(([k, w]) => [k, w.slice(0, USE[k] ?? w.length)]));
-const CLIP_LEN = 5.0;  // seedance 2.5 出 5.06 秒
-// 个别片段说完以后头套出问题时，提早收（秒）
-const TAIL: Record<string, number> = {};
-// 从视频里剪出来用的那一段：开口前 0.4 秒到说完后 0.5 秒（只用半句时，在下一个词开口前收住）
-const cut = (id: string) => {
-  const w = WORDS[id], next = ALL_WORDS[id][w.length];
-  const inn = Math.max(0, w[0].start - 0.4);
-  const out = Math.min(CLIP_LEN, w.at(-1)!.end + (TAIL[id] ?? 0.5), next ? next.start - 0.1 : Infinity);
-  return { inn, out, len: out - inn, lead: w[0].start - inn };
-};
+const WORDS: Record<string, Word[]> = { open: openW, turing: turingW, rephr: rephrW, depth: depthW, test: testW, end: endW };
+const span = (id: string) => WORDS[id].at(-1)!.end - WORDS[id][0].start;
+// 每条镜头的实际时长（scripts/install-xd-clips.mjs 装镜头时量的）
+const LEN: Record<string, number> = clipLen;
+const MARGIN = 0.05;   // 不放到镜头最后一帧
 
 // ---------- 时间线（秒，从这支片子第 0 帧算） ----------
-const SHRINK = 0.6;                           // 全屏缩成小窗用的时间
-const OPEN_LEN = cut("open").out + SHRINK;    // 全屏开场：说完以后再缩
-const FILM0 = OPEN_LEN - SHRINK;              // 原片从 XD 开始缩的那一刻在下面开始播，缩完正好露出片头
-const M = (t: number) => FILM0 + INTRO_SEC + t;  // 原片正片时间 → 这支片子的时间
-const OUTRO_AT = M(T_END[0] + END_LOGO + 1.6); // logo 落定 1.6 秒后，小窗放大成全屏收尾
-const OUTRO_LEN = cut("end").len + 0.4;
-export const HOST_TOTAL = s(OUTRO_AT + OUTRO_LEN);
+const SHRINK = 0.6;                                       // 全屏缩成小窗 / 小窗放大成全屏用的时间
+const OPEN_LEN = WORDS.open.at(-1)!.end + 0.5 + SHRINK;   // A 全屏开场：说完 "Watch" 转头看左边，然后缩
+const FILM0 = OPEN_LEN - SHRINK;                          // 原片从开始缩的那一刻在下面放起，缩完正好露出片头
+const M = (t: number) => FILM0 + INTRO_SEC + t;           // 原片正片时间 → 这支片子的时间
+const OUTRO_AT = M(T_END[0] + END_LOGO + 1.6);            // logo 落定 1.6 秒后，XD 转向镜头，小窗放大成全屏
+const END_SAY = OUTRO_AT + 0.5;
+// 收尾镜头放完整支片就结束（说完以后还有挥手）
+const END_AT = END_SAY + (LEN.end - MARGIN - WORDS.end[0].start);
+export const HOST_TOTAL = s(END_AT);
 
-// XD 说话的段落：at 是他开口的时间
-const TALK: { id: string; at: number }[] = [
-  { id: "turing", at: M(HIT[2] + 0.3) },      // 主标第三拍之后，到 logo
-  { id: "rephr", at: M(DROP_AT + 0.5) },      // 炸：IT LISTENS / IT FOLLOWS UP… 大字
-  { id: "depth", at: M(T_DEPTH[0] + 0.05) },  // 章节卡 01 + 耳机空镜（他 1.8 秒后开口）
-  { id: "test", at: M(T_TEST[0] + 0.05) },    // 章节卡 02 + 护手霜空镜（AI 2.3 秒后开口）
-];
-// 每段说话放在哪：小窗里从 from 开始放这段视频的 [inn, out]，声音同一段
-type Talk = { id: string; from: number; inn: number; len: number; pip: boolean };
-const TALKS: Talk[] = [
-  { id: "open", from: 0, inn: 0, len: cut("open").out, pip: false },
-  ...TALK.map((k) => { const c = cut(k.id); return { id: k.id, from: k.at - c.lead, inn: c.inn, len: c.len, pip: true }; }),
-  { id: "end", from: OUTRO_AT, inn: cut("end").inn, len: cut("end").len, pip: false },
+// 小窗的长镜头。from–to 是这条镜头占的那段原片；say 是这条里那句台词，lo–hi 是开口时间能落的窗口
+type Take = { clip: string; from: number; to: number; say?: string; lo?: number; hi?: number };
+const TAKES: Take[] = [
+  // B 片头 + 冷开场 + 主标 + logo：冷开场 AI 那句问完、主标第一拍以后才说，包袱段对白开始前说完
+  { clip: "turing", from: FILM0, to: M(T_QUAL[0]), say: "turing", lo: M(HIT[0] + 0.1), hi: M(T_QUAL[0]) - span("turing") - 0.2 },
+  // C 包袱：全程不说话
+  { clip: "qual", from: M(T_QUAL[0]), to: M(DROP_AT) },
+  // D 炸裂大字
+  { clip: "rephr", from: M(DROP_AT), to: M(T_DEPTH[0]), say: "rephr", lo: M(DROP_AT + 0.2), hi: M(T_DEPTH[0]) - span("rephr") - 0.1 },
+  // E 01 深访：章节卡上念章节名，受访者 D_P 秒后开口
+  { clip: "depth", from: M(T_DEPTH[0]), to: M(T_TEST[0]), say: "depth", lo: M(T_DEPTH[0]), hi: M(T_DEPTH[0] + D_P) - span("depth") - 0.1 },
+  // F 02 产品测试：章节卡上念章节名，AI P_ASK 秒后开口
+  { clip: "test", from: M(T_TEST[0]), to: M(T_END[0]), say: "test", lo: M(T_TEST[0]), hi: M(T_TEST[0] + P_ASK) - span("test") - 0.1 },
+  // G 收尾：先看大字，转向镜头时放大成全屏，说最后一句
+  { clip: "end", from: M(T_END[0]), to: END_AT, say: "end", lo: END_SAY, hi: END_SAY },
 ];
 
-// 小窗的画面排期：说话段用说话的视频，其余时间轮流用两段"陪看"视频（侧头看主画面、点头）
-const WATCH = [{ src: "xd/clips/watch.mp4", len: CLIP_LEN }, { src: "xd/clips/watch2.mp4", len: CLIP_LEN }];
-type Shot = { from: number; to: number; src: string; startFrom: number };
-const SHOTS: Shot[] = (() => {
-  const out: Shot[] = [];
-  let t = OPEN_LEN, w = 0;
-  const fill = (until: number) => {
-    while (until - t > 0.05) {
-      const clip = WATCH[w++ % WATCH.length];
-      const len = Math.min(clip.len - 0.8, until - t);
-      out.push({ from: t, to: t + len, src: clip.src, startFrom: 0.8 });   // 跳过开头和底图一样的那一小段
-      t += len;
-    }
-  };
-  for (const k of TALKS.filter((x) => x.pip)) {
-    fill(k.from);
-    out.push({ from: k.from, to: k.from + k.len, src: `xd/clips/${k.id}.mp4`, startFrom: k.inn });
-    t = k.from + k.len;
+// 每条镜头怎么放：at 开口时间；inn 从镜头第几秒放起；rate 播放速度（镜头比这段原片短一点时稍微放慢，不循环）
+type Placed = Take & { at?: number; inn: number; rate: number };
+const PLACED: Placed[] = TAKES.map((k) => {
+  const segLen = k.to - k.from, len = LEN[k.clip] - MARGIN;
+  if (!k.say) {
+    const inn = 0.3;   // 开头几帧和底图一样、还没动，跳过
+    return { ...k, inn, rate: Math.min(1, (len - inn) / segLen) };
   }
-  fill(OUTRO_AT + 0.6);
-  return out;
-})();
-const XFADE = 6; // 帧
+  const w0 = WORDS[k.say][0].start;
+  // 想让镜头从 0.3 秒放起：开口时间 = from + (w0 - 0.3)，再夹到窗口里
+  const at = Math.min(k.hi!, Math.max(k.lo!, k.from + w0 - 0.3));
+  // 开口那一刻，镜头正好放到 w0；开口之后剩下的镜头不够撑到这段结束时，整条稍微放慢
+  const rate = Math.min(1, (len - w0) / (k.to - at));
+  const inn = w0 - (at - k.from) * rate;
+  if (inn < 0) console.warn(`XD 镜头 ${k.clip}：开口太早，开头差 ${(-inn).toFixed(2)} 秒`);
+  return { ...k, at, inn: Math.max(0, inn), rate };
+});
+const XFADE = 4;   // 帧：和原片的硬切一起换，只留一点点溶解
 
 // 小窗的位置（1920×1080 里）
 const PIP = { w: 448, h: 252, right: 40, bottom: 40 };
@@ -97,17 +90,22 @@ const rect = (p: number) => {   // p: 0 = 全屏，1 = 小窗
   return { left: x, top: y, width: w, height: h, borderRadius: interpolate(p, [0, 1], [0, 20]) };
 };
 
-const Clip: React.FC<{ src: string; startFrom?: number }> = ({ src, startFrom = 0 }) => (
-  <OffthreadVideo src={staticFile(src)} startFrom={s(startFrom)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+const Clip: React.FC<{ src: string; startFrom?: number; rate?: number }> = ({ src, startFrom = 0, rate = 1 }) => (
+  <OffthreadVideo src={staticFile(src)} startFrom={s(startFrom)} playbackRate={rate} muted
+    style={{ width: "100%", height: "100%", objectFit: "cover" }} />
 );
-
-// XD 的字幕：全屏时放下面正中，小窗时放在小窗上方、右对齐。时间从这段的 inn 算
-const XdLine: React.FC<{ id: string; inn: number; pip: boolean }> = ({ id, inn, pip }) => {
+const Fade: React.FC<{ frames: number; children: React.ReactNode }> = ({ frames, children }) => {
   const f = useCurrentFrame();
-  const t = f / 30 + inn;
-  const words = WORDS[id];
+  return <AbsoluteFill style={{ opacity: interpolate(f, [0, frames], [0, 1], clamp) }}>{children}</AbsoluteFill>;
+};
+
+// XD 的字幕：全屏时放下面正中，小窗时放在小窗上方、右对齐。t0 是第一个词在这段字幕里的时间
+const XdLine: React.FC<{ id: string; pip: boolean }> = ({ id, pip }) => {
+  const f = useCurrentFrame();
+  const words = WORDS[id], w0 = words[0].start;
+  const t = f / 30 + w0;   // 这段从开口那一刻放起
   const endT = words.at(-1)!.end;
-  const fade = interpolate(t, [words[0].start - 0.15, words[0].start, endT + 0.15, endT + 0.4], [0, 1, 1, 0], clamp);
+  const fade = interpolate(t, [w0, w0 + 0.15, endT + 0.15, endT + 0.4], [0, 1, 1, 0], clamp);
   const box: React.CSSProperties = pip
     ? { position: "absolute", right: PIP.right, bottom: PIP.bottom + PIP.h + 16, maxWidth: 560, justifyContent: "flex-end" }
     : { position: "absolute", left: 0, right: 0, bottom: 90, justifyContent: "center" };
@@ -129,36 +127,43 @@ const XdLine: React.FC<{ id: string; inn: number; pip: boolean }> = ({ id, inn, 
   );
 };
 
+// XD 说一句：声音（换声后的，和画面同一条时间轴）+ 字幕，从开口前 0.05 秒放起（模型偶尔开口前嘟囔，不带进来）
+const Say: React.FC<{ id: string; at: number; pip: boolean }> = ({ id, at, pip }) => {
+  const w0 = WORDS[id][0].start, len = span(id) + 0.5;
+  return (
+    <>
+      <Sequence from={s(at - 0.05)} durationInFrames={s(len)} layout="none">
+        <Audio src={staticFile(`xd/vo/${id}.mp3`)} startFrom={s(w0 - 0.05)} />
+      </Sequence>
+      <Sequence from={s(at)} durationInFrames={s(len)}><XdLine id={id} pip={pip} /></Sequence>
+    </>
+  );
+};
+
 const Window: React.FC = () => {
   const f = useCurrentFrame();
   const shrink = interpolate(f, [s(FILM0), s(OPEN_LEN)], [0, 1], { ...clamp, easing: ease });
-  const grow = interpolate(f, [s(OUTRO_AT), s(OUTRO_AT + 0.6)], [0, 1], { ...clamp, easing: ease });
+  const grow = interpolate(f, [s(OUTRO_AT), s(OUTRO_AT + SHRINK)], [0, 1], { ...clamp, easing: ease });
   const p = shrink * (1 - grow);
-  const r = rect(p);
   return (
     <div style={{
-      position: "absolute", ...r, overflow: "hidden", background: "#000",
+      position: "absolute", ...rect(p), overflow: "hidden", background: "#000",
       boxShadow: p > 0 ? `0 18px 50px rgba(0,0,0,${0.55 * p})` : undefined,
       outline: p > 0 ? `${2 * p}px solid rgba(255,154,60,${0.9 * p})` : undefined,
     }}>
-      <AbsoluteFill>
-        {/* 开场 */}
-        <Sequence durationInFrames={s(OPEN_LEN) + XFADE}><Clip src="xd/clips/open.mp4" /></Sequence>
-        {/* 中间：说话 / 陪看 */}
-        {SHOTS.map((k, i) => (
-          <Sequence key={i} from={s(k.from)} durationInFrames={s(k.to - k.from) + XFADE}>
-            <Fade><Clip src={k.src} startFrom={k.startFrom} /></Fade>
+      {/* A 全屏开场 */}
+      <Sequence durationInFrames={s(OPEN_LEN)}><Clip src="xd/clips/open.mp4" /></Sequence>
+      {/* B–G 长镜头。B 在开始缩小的那一刻换上（开场镜头只有 5 秒），切换藏在缩放动作里；其余和原片的硬切一起换 */}
+      {PLACED.map((k, i) => {
+        const fade = XFADE;
+        return (
+          <Sequence key={k.clip} from={s(k.from)} durationInFrames={s(k.to - k.from) + XFADE}>
+            <Fade frames={fade}><Clip src={`xd/clips/${k.clip}.mp4`} startFrom={k.inn} rate={k.rate} /></Fade>
           </Sequence>
-        ))}
-        {/* 收尾 */}
-        <Sequence from={s(OUTRO_AT)}><Fade><Clip src="xd/clips/end.mp4" startFrom={cut("end").inn} /></Fade></Sequence>
-      </AbsoluteFill>
+        );
+      })}
     </div>
   );
-};
-const Fade: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const f = useCurrentFrame();
-  return <AbsoluteFill style={{ opacity: interpolate(f, [0, XFADE], [0, 1], clamp) }}>{children}</AbsoluteFill>;
 };
 
 export const XdHostFilm: React.FC<{ zh?: boolean }> = ({ zh = false }) => {
@@ -168,18 +173,10 @@ export const XdHostFilm: React.FC<{ zh?: boolean }> = ({ zh = false }) => {
     <ZH.Provider value={zh}>
     <HOST.Provider value={true}>
     <AbsoluteFill style={{ background: "#000" }}>
-      <Sequence from={s(FILM0)} durationInFrames={s(OUTRO_AT + 0.6 - FILM0)}><FilmBody /></Sequence>
+      <Sequence from={s(FILM0)} durationInFrames={s(OUTRO_AT + SHRINK - FILM0)}><FilmBody /></Sequence>
       <Window />
-      {/* XD 的声音（换声后的，和视频同一段）和字幕 */}
-      {TALKS.map((k) => (
-        <React.Fragment key={k.id}>
-          {/* 声音从开口前 0.05 秒才开始（模型偶尔在开口前嘟囔几句，不能带进来） */}
-          <Sequence from={s(k.from + cut(k.id).lead - 0.05)} durationInFrames={s(k.len - cut(k.id).lead + 0.05)} layout="none">
-            <Audio src={staticFile(`xd/vo/${k.id}.mp3`)} startFrom={s(k.inn + cut(k.id).lead - 0.05)} />
-          </Sequence>
-          <Sequence from={s(k.from)} durationInFrames={s(k.len)}><XdLine id={k.id} inn={k.inn} pip={k.pip} /></Sequence>
-        </React.Fragment>
-      ))}
+      <Say id="open" at={WORDS.open[0].start} pip={false} />
+      {PLACED.filter((k) => k.say).map((k) => <Say key={k.say} id={k.say!} at={k.at!} pip={k.say !== "end"} />)}
       <AbsoluteFill style={{ background: "#000", opacity: fadeOut }} />
     </AbsoluteFill>
     </HOST.Provider>
@@ -187,3 +184,11 @@ export const XdHostFilm: React.FC<{ zh?: boolean }> = ({ zh = false }) => {
   );
 };
 
+// 合成前核对用：每条镜头放哪一段、开口在哪、会不会不够长（scripts/check-xd-host.mjs 打印）
+export const XD_PLAN = PLACED.map((k) => ({
+  clip: k.clip, from: +k.from.toFixed(2), to: +k.to.toFixed(2), at: k.at && +k.at.toFixed(2),
+  inn: +k.inn.toFixed(2), rate: +k.rate.toFixed(2), need: +(k.inn + (k.to - k.from) * k.rate).toFixed(2), len: LEN[k.clip],
+}));
+
+// 渲染时在终端打印排期，核对每条镜头够不够长（need ≤ len）
+console.info("XD_PLAN " + JSON.stringify(XD_PLAN));

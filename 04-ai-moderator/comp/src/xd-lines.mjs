@@ -1,10 +1,11 @@
-// XD 小窗的台词。规则（XD 2026-11-05）：原片有人说话的地方 XD 不出声，没人说话的地方 XD 来讲。
-// 配音脚本 scripts/gen-xd-vo.mjs 和片子里的字幕共用这一份。
+// XD 的台词。规则（XD 2026-11-05）：原片有人说话的地方 XD 不出声，没人说话的地方 XD 来讲。
+// 视频模型自己说台词（scripts/gen-xd-video.mjs），scripts/gen-xd-sts.mjs 换声并按这里的原文对字幕时间。
+// key 同时是长镜头的名字：每条长镜头里最多说一句。
 export const XD_LINES = {
-  open:   { en: "Whoa. Today I'm showing you an AI that runs user interviews. Watch." },  // 新加的开场，片头之前
-  turing: { en: "Yep. It passed the Turing test." },                                     // 大字主标 + logo
-  rephr:  { en: "See? It didn't freeze. It rephrased, like a real researcher." },        // IT LISTENS / IT FOLLOWS UP… 大字
-  depth:  { en: "Depth interview. Watch it dig." },   // 章节卡 01 + 耳机空镜，只有 1.8 秒空档，原句 2.6 秒塞不下
-  test:   { en: "Live product test. Watch." },        // 章节卡 02 + 护手霜空镜 + 膏体，2.3 秒空档
-  end:    { en: "That's atypica AI Interview. Go try it." },  // logo 之后 XD 全屏收尾；不重复屏幕上已有的 Hour-long. Live. On camera.
+  open:   { en: "Whoa. Today I'm showing you an AI that runs user interviews. Watch." },  // A 全屏开场
+  turing: { en: "Yep. It passed the Turing test." },                 // B 主标打出来以后
+  rephr:  { en: "See? It didn't freeze. It rephrased, like a real researcher." },  // D 炸裂大字
+  depth:  { en: "Depth interview." },                                 // E 章节卡 01，只有 1.8 秒，念章节名
+  test:   { en: "Live product test." },                               // F 章节卡 02，2.3 秒，念章节名
+  end:    { en: "That's atypica AI Interview. Go try it." },          // G 收尾，转向镜头、小窗放大成全屏
 };
