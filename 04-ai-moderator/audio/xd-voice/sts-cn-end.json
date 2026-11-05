@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "end.mp4",
+  "heard": "这就是 Atypica AI Interview，快去试试。",
+  "line": "这就是 atypica AI Interview，快去试试！",
+  "span": [
+    5.930000000000001,
+    8.799999999999999
+  ]
+}

@@ -1,11 +1,42 @@
-// XD 的台词。规则（XD 2026-11-05）：原片有人说话的地方 XD 不出声，没人说话的地方 XD 来讲。
-// 视频模型自己说台词（scripts/gen-xd-video.mjs），scripts/gen-xd-sts.mjs 换声并按这里的原文对字幕时间。
-// key 同时是长镜头的名字：每条长镜头里最多说一句。
+// XD 主持版的台词。英文版 XD 说英文（en），中文版 XD 说中文（cn）。
+//   en / cn：说的原话。gen-xd-video 让模型说，gen-xd-sts 按它对字幕时间（英文逐词，中文逐字）。
+//     中文按英文的意思改写成口语，不逐字翻；用词跟 Nina 原片的中文字幕一致（深度访谈、现场产品测试）。
+//   sub.en：英文版双语字幕里，英文下面那行中文；sub.cn：中文版字幕里，中文下面那行英文。
+//     写法 "短语@锚 短语@锚"：说到上面那行的"锚"时这段出来（锚是上面那行从这里开始的几个字/词，按顺序往后找）。
+//     短语里可以夹带空格（中文里的 AI、atypica；英文句子）。
 export const XD_LINES = {
-  open:   { en: "Whoa. Today I'm showing you an AI that runs user interviews. Watch." },  // A 全屏开场
-  turing: { en: "Yep. It passed the Turing test." },                 // B 主标打出来以后
-  rephr:  { en: "See? It didn't freeze. It rephrased, like a real researcher." },  // D 炸裂大字
-  depth:  { en: "Depth interview." },                                 // E 章节卡 01，只有 1.8 秒，念章节名
-  test:   { en: "Live product test." },                               // F 章节卡 02，2.3 秒，念章节名
-  end:    { en: "That's atypica AI Interview. Go try it." },          // G 收尾，转向镜头、小窗放大成全屏
+  open: {
+    en: "Whoa. Today I'm showing you an AI that runs user interviews. Watch.",
+    cn: "哇！今天给你们看一个会做用户访谈的 AI。看好了。",
+    sub: { en: "哇，@Whoa 今天给你们看一个@Today 会做用户访谈的 AI，@AI 看好了。@Watch",
+           cn: "Whoa!@哇 Today I'm showing you@今天 an AI that runs user interviews.@会做 Watch.@看好" },
+  },
+  turing: {
+    en: "Yep. It passed the Turing test.",
+    cn: "没错，它通过了图灵测试。",
+    sub: { en: "没错，@Yep 它通过了图灵测试。@It",
+           cn: "Yep.@没错 It passed the Turing test.@它通过" },
+  },
+  rephr: {
+    en: "See? It didn't freeze. It rephrased, like a real researcher.",
+    cn: "看到没？它没卡住，马上换了个问法，跟真的研究员一样。",
+    sub: { en: "看到没？@See 它没卡住，@It 换了个问法，@rephrased 跟真的研究员一样。@like",
+           cn: "See?@看到 It didn't freeze.@它没 It rephrased right away,@马上 like a real researcher.@跟真" },
+  },
+  depth: {
+    en: "Depth interview.",
+    cn: "深度访谈。",
+    sub: { en: "深度访谈。@Depth", cn: "Depth interview.@深度" },
+  },
+  test: {
+    en: "Live product test.",
+    cn: "现场产品测试。",
+    sub: { en: "现场产品测试。@Live", cn: "Live product test.@现场" },
+  },
+  end: {
+    en: "That's atypica AI Interview. Go try it.",
+    cn: "这就是 atypica AI Interview，快去试试！",
+    sub: { en: "这就是 atypica AI Interview，@That's 快去试试。@Go",
+           cn: "That's atypica AI Interview.@这就 Go try it!@快去" },
+  },
 };

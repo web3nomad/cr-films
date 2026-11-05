@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "turing.mp4",
+  "heard": "没错，它通过了图灵测试。",
+  "line": "没错，它通过了图灵测试。",
+  "span": [
+    8.77,
+    10.66
+  ]
+}

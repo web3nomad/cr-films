@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "rephr.mp4",
+  "heard": "看到没？它没卡住，马上换了个问法，跟真的研究员一样。",
+  "line": "看到没？它没卡住，马上换了个问法，跟真的研究员一样。",
+  "span": [
+    2.39,
+    7.4399999999999995
+  ]
+}

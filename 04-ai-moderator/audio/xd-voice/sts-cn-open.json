@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "open.mp4",
+  "heard": "哇，今天给你们看一个会做用户访谈的AI，看好了。",
+  "line": "哇！今天给你们看一个会做用户访谈的 AI。看好了。",
+  "span": [
+    0.5299999999999999,
+    5.279999999999999
+  ]
+}
