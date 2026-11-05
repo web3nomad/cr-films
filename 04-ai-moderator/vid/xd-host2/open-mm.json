@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber opening his video, talking straight to camera at his desk with lively hand gestures that follow his speech. He says in an excited, friendly American voice: \"Whoa. Today I'm showing you an AI that runs user interviews. Watch.\" On \"Watch\" he points to the side. He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening and never moves, bends or changes. Static camera."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ],
+    "duration": 6
+  },
+  "submit": {
+    "created_at": 1793867879,
+    "id": "01a1aadb-942f-74c2-91cf-fb8874e4f881",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a1aadb-942f-74c2-91cf-fb8874e4f881",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793868091,
+    "created_at": 1793867879,
+    "data": [
+      {
+        "duration": 6,
+        "resolution": "768P",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadb-942f-74c2-91cf-fb8874e4f881/HlJ9ww0-vPFCDj3XWJ0EHcMk4Zq4jOr57wx2V8MzR-RxCU_fbcTxpjzkV3TWcQqNF14U2Aiivm1B6qzmzKzAtOu8G5hDuYOLVZDOL0NX9jCFa5C_rfnGAZPb9HVml8bBSYobJVtclyoTkAql5E2bGYH995q_AHZR2pLge_YTgCv8_iLqYNC8eoIVBM_jspES1_qhMyP87yFyRRAMoXjifm_HZFzbArUdQYPYPg5kWU2uJJBQR0Ug2SJVrZu4SlsihfR9PrEK7D2JTWvdoecd_DiWk764KlQbfjOE6OTw44Hx6RvuvEhB3wM4GI3waPBj8ixT4XeSujhSyfeNhQxCTb9FkwO-XCLHEN5951r5WegNqX8eUZERW-vJX1w6rcK2rV4CQfYgLJ3Z56mW2TtNrlY7zNdXoOVibz4IfC-qxB3eTM_3Pum1IVkxz2SWJRTy9n3uTrQbJNRIrl6nyfm7drRsqY3YzCVC1xQ-rvTDLAgJPmIy-VjMR2l_EdxLPu_SWceJHsVV6YgtAjtyxs_FNWT4LuQYfWit7bWQ89n6DCAGZ15GW_TWqaDsCHboR82z-feohulAk4GijnFAXm-88ATu52fKL5W34cGbrTwgtz05RQYQ8xBl"
+      }
+    ],
+    "id": "01a1aadb-942f-74c2-91cf-fb8874e4f881",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 300000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "6.583333"
+    }
+  }
+}

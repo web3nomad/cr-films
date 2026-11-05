@@ -1,0 +1,53 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the character reference sheet of XD: a young man in a black hoodie wearing a rigid crumpled-paper pixel head mask made from the avatar in image 2. Image 3 shows the crumpled paper material. Create a photo of XD as a tech YouTuber sitting at his desk, facing the camera, upper body in frame, a podcast microphone on the desk, a simple softly lit room behind him with a bookshelf, plants and a warm lamp. He wears a black turtleneck under the hoodie. The mask is one solid, sealed paper box: its bottom edge is a clean straight edge resting on the collar, and the grey stepped pixel top with the little hook is closed, no open rim. Bright, clean, 16:9 webcam framing. No logos anywhere.",
+    "image": [
+      "<859427 chars, omitted>",
+      "<12890 chars, omitted>",
+      "<550990 chars, omitted>"
+    ],
+    "size": "1920x1088",
+    "n": 2
+  },
+  "submit": {
+    "created_at": 1793867764,
+    "id": "01a1aad9-d158-72e2-9b04-7ba525dbd360",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aad9-d158-72e2-9b04-7ba525dbd360",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793867819,
+    "created_at": 1793867764,
+    "data": [
+      {
+        "b64_json": "<3383752 chars, omitted>"
+      },
+      {
+        "b64_json": "<3521080 chars, omitted>"
+      }
+    ],
+    "id": "01a1aad9-d158-72e2-9b04-7ba525dbd360",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 45335
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v6-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    },
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v6-1.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

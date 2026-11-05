@@ -1,0 +1,71 @@
+{
+  "request": {
+    "model": "veo3.1-fast",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber opening his video, talking straight to camera at his desk with lively hand gestures that follow his speech. He says in an excited, friendly American voice: \"Whoa. Today I'm showing you an AI that runs user interviews. Watch.\" On \"Watch\" he points to the side. He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening and never moves, bends or changes. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793867879,
+    "id": "01a1aadb-9488-78f3-9885-6fd8466c17ba",
+    "model": "veo3.1-fast",
+    "poll_url": "/unified/v1/tasks/01a1aadb-9488-78f3-9885-6fd8466c17ba",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793867969,
+    "created_at": 1793867879,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadb-9488-78f3-9885-6fd8466c17ba/6Rt7I-PkX6IXGbxSYLTC0IXnpbZpkznwa-oykwbxgvOIHnbm_3KrBiFTJ-qXP8izsMObc9Vwws_aKf0MzBbJycTCVB2WrFwvpT2jcNSNpw9vj5r_giQGckFazMVG-Zg5qIgX3CBmLTaGz0-cBHfDvmECk4h_DMXbsuMhOaZ7V4rylzvGeJA5QhUb68dZQHAMh7DBT7vnZHnwUqm5Lqark5mvYXNwZjBAn5rfmRr1kIBpRNrdPuVm88_DbsER0doXup1p0UZNV4jdWoir0SqWHGTvhQ",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aadb-9488-78f3-9885-6fd8466c17ba",
+    "model": "veo3.1-fast",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000"
+    }
+  }
+}

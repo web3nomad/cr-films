@@ -1,0 +1,71 @@
+{
+  "request": {
+    "model": "veo3.1-fast",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber at his desk talking to camera, hand gestures that follow his speech. After a short pause he says in an impressed, friendly American voice: \"See? It didn't freeze. It rephrased, like a real researcher.\" He raises one finger on \"See?\", shakes his head on \"didn't freeze\", and opens both palms on \"like a real researcher\". He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening, the printed face never moves or changes, and the mask sits low on his black turtleneck so no skin shows. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793868164,
+    "id": "01a1aadf-ed46-7f51-9408-3e06075bacf8",
+    "model": "veo3.1-fast",
+    "poll_url": "/unified/v1/tasks/01a1aadf-ed46-7f51-9408-3e06075bacf8",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793868247,
+    "created_at": 1793868164,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadf-ed46-7f51-9408-3e06075bacf8/K3VbnqnrzMotQIpJ4wWp9ApPgmuaZCVzYjfT2hL7jHDoAi8BiWDmnv6874mHr5PidlCV30qnxic4eqUdx4X26Rw0anY8dZDJLdNTjkSHVBndF_Lfn5du9FcIZPLqzYrdZPogh8fR1DC0o1z7kNkJUrnrB7W0uXdu8oycXd2sAOFmPLxq22sPej1B9wJu2Ct46NvvpzO-a5MY_YittwycsqZA1TXaiBOPtcmjxkClTOJBlaLPFkZfelW5rc7RMx3xhvUs0l0b1OuujqzgEPZwNUsYGQ",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aadf-ed46-7f51-9408-3e06075bacf8",
+    "model": "veo3.1-fast",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000"
+    }
+  }
+}

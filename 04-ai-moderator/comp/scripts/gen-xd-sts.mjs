@@ -1,0 +1,50 @@
+// XD 说话段的声音：视频模型自己"说"台词（手势跟着它自己的语音节奏走），
+// 再用 ElevenLabs speech-to-speech 换成 XD 的声音（voice.json，候选 1），语速和停顿不变，所以声画是对上的。
+//   node --env-file=../../.env scripts/gen-xd-sts.mjs <台词 id> <视频.mp4>
+// 输出 ../public/xd/vo/<id>.mp3（和视频同一时间轴，0 秒对齐视频 0 秒），
+//      ../public/xd/vo/<id>.words.json（逐词时间，speech-to-text 出的，字幕用），参数记在 ../../audio/xd-voice/sts-<id>.json
+import { ElevenLabsClient } from "@elevenlabs/elevenlabs-js";
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { XD_LINES } from "../src/xd-lines.mjs";
+
+const [id, video] = process.argv.slice(2);
+if (!id || !video) throw new Error("用法: gen-xd-sts.mjs <id> <video.mp4>");
+const VOICE_DIR = path.resolve(import.meta.dirname, "../../audio/xd-voice");
+const OUT = path.resolve(import.meta.dirname, "../public/xd/vo");
+const MODEL = "eleven_multilingual_sts_v2";
+const { voiceId } = JSON.parse(fs.readFileSync(path.join(VOICE_DIR, "voice.json"), "utf8"));
+
+// 视频里的原声 → wav
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "xd-sts-"));
+const wav = path.join(tmp, "in.wav");
+execFileSync("ffmpeg", ["-v", "error", "-y", "-i", video, "-vn", "-ac", "1", "-ar", "44100", wav]);
+
+const client = new ElevenLabsClient();
+const stream = await client.speechToSpeech.convert(voiceId, {
+  audio: fs.createReadStream(wav), modelId: MODEL, removeBackgroundNoise: true,
+});
+const chunks = [];
+for await (const c of stream) chunks.push(c);
+const mp3 = path.join(OUT, `${id}.mp3`);
+fs.writeFileSync(mp3, Buffer.concat(chunks));
+
+// 逐词时间：先转写，找到台词正句从哪儿开始（veo 有时会在"停顿"里先嘟囔几句），
+// 只取这一段，再用 forced alignment 按台词原文对时间。字幕用原文，不用转写（转写会把 atypica 写成 "a Typica"）
+const line = XD_LINES[id].en;
+const norm = (w) => w.toLowerCase().replace(/[^a-z0-9']/g, "");
+const stt = await client.speechToText.convert({ file: fs.createReadStream(mp3), modelId: "scribe_v1", timestampsGranularity: "word" });
+const heard = stt.words.filter((w) => w.type === "word");
+const first = norm(line.split(" ")[0]);
+let i = heard.length - 1;
+while (i > 0 && norm(heard[i].text) !== first) i--;
+const t0 = Math.max(0, heard[i].start - 0.05), t1 = heard.at(-1).end + 0.1;
+const span = path.join(tmp, "span.wav");
+execFileSync("ffmpeg", ["-v", "error", "-y", "-i", mp3, "-ss", String(t0), "-to", String(t1), "-ac", "1", "-ar", "44100", span]);
+const fa = await client.forcedAlignment.create({ file: fs.createReadStream(span), text: line });
+const words = fa.words.filter((w) => w.text.trim()).map((w) => ({ text: w.text.trim(), start: +(w.start + t0).toFixed(3), end: +(w.end + t0).toFixed(3) }));
+fs.writeFileSync(path.join(OUT, `${id}.words.json`), JSON.stringify(words));
+fs.writeFileSync(path.join(VOICE_DIR, `sts-${id}.json`), JSON.stringify({ voiceId, modelId: MODEL, video: path.basename(video), heard: stt.text, line, span: [t0, t1] }, null, 2));
+console.log(`${id}: 听到 "${stt.text}"\n   正句 ${words[0].start}s – ${words.at(-1).end}s: ${words.map((w) => w.text).join(" ")}`);

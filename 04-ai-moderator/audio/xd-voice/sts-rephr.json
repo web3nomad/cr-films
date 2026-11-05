@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "rephr.mp4",
+  "heard": "See? It didn't freeze. It rephrased like a real researcher",
+  "line": "See? It didn't freeze. It rephrased, like a real researcher.",
+  "span": [
+    0.03,
+    6.96
+  ]
+}

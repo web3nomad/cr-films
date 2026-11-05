@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Keep this photo exactly the same, with only these changes to the mask: make it one solid, closed, rigid paper box. Its bottom edge is a single clean straight edge resting on the black turtleneck collar, with no jagged teeth and no gaps. The grey pixel top is closed and glued to the box, no open rim or inside of a bag visible. Keep the face, colours and pixel style exactly the same.",
+    "image": "<3463166 chars, omitted>",
+    "size": "1920x1088"
+  },
+  "submit": {
+    "created_at": 1793867624,
+    "id": "01a1aad7-af81-7c53-a0cc-b3c0609ba2b9",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aad7-af81-7c53-a0cc-b3c0609ba2b9",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793867674,
+    "created_at": 1793867624,
+    "data": [
+      {
+        "b64_json": "<3456808 chars, omitted>"
+      }
+    ],
+    "id": "01a1aad7-af81-7c53-a0cc-b3c0609ba2b9",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 10637
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v4-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}
