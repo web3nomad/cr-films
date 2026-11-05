@@ -45,11 +45,43 @@ CHARACTERS = {
                   "The black outline in image 1 is only the drawing's outline, not part of the mask: the mask's sides "
                   "and back are orange paper with the grey top.",
     },
+    # 2026-11-05 第二版（定稿版 paper3 做主持视频时暴露两个问题）：
+    #   视频模型只见过正面，一转头就自己编侧面（像南瓜、像纸袋）；头套只到下巴，人一动就露下巴。
+    # XD 选 A：头套加深，罩住整个头和脖子，底边落在肩上。定妆照补全转身各角度，再单独出一张头套道具图
+    "xd2": {
+        "dir": "xd",
+        "refs": ["xd/ref/avatar-clean.png",
+                 "alv/ref/Screenshot 2025-12-31 at 15.28.15.png",
+                 "alv/ref/img_v3_02te_18ebbde4-71be-4f1f-ba0e-ee6df33be5dg.JPG"],
+        "prompt": "Image 1 is a pixel-art avatar. Images 2-3 show the kind of mask and photo to make: a rigid "
+                  "crumpled-paper pixel head mask, shot bright and clean. Create a full turnaround character reference "
+                  "sheet of an ordinary young man in a black hoodie wearing image 1 made into a mask like images 2-3. "
+                  "The mask is a big rigid paper box, closed on every side, that covers his whole head and neck; its "
+                  "straight bottom edge rests on his shoulders, so no skin shows. Front face exactly as image 1; the "
+                  "black outline in image 1 is only the drawing's outline: the sides and back are plain orange paper, "
+                  "the top is the grey stepped pixel shape with the little hook, sealed to the box. Show front, both "
+                  "sides, back and both three-quarter views. "
+                  # box1：盒子还是停在下巴，没落到肩上；侧面背面像光面纸板。只针对这两点补一句
+                  "The box is tall and wide like a big cardboard costume head: it comes all the way down past the neck "
+                  "and sits on top of his shoulders, and every side is crumpled paper like image 2.",
+    },
+    # 同一个头套单独当道具拍：让视频模型明白它是六面都有的硬纸盒
+    "xd2-mask": {
+        "dir": "xd",
+        "refs": ["xd/ref/avatar-clean.png", "alv/ref/Screenshot 2025-12-31 at 15.28.15.png"],
+        "prompt": "Image 1 is a pixel-art avatar. Image 2 shows the material: rigid crumpled paper. Create a product "
+                  "reference sheet of a single prop: image 1 made into a big rigid crumpled-paper head mask, a closed box "
+                  "with a straight open bottom edge, deep enough to rest on a person's shoulders. Front face exactly as "
+                  "image 1; the black outline in image 1 is only the drawing's outline: the sides and back are plain "
+                  "orange paper, the top is the grey stepped pixel shape with the little hook, sealed to the box. "
+                  "Show it alone on a table from the front, both sides, back, three-quarter and from above.",
+    },
 }
 
 
 def gen(name, suffix):
-    c, d = CHARACTERS[name], HERE / name
+    c = CHARACTERS[name]
+    d = HERE / c.get("dir", name)
     out = f"sheet-{suffix}" if suffix else "sheet"
     cmd = [str(CR_IMAGE), "--model", "gpt-image-2.5-flare", "--size", SIZE,
            "--out", str(d / "img"), "--name", out, "--timeout", "900",
@@ -74,7 +106,7 @@ def gutters(vals, thr=245):
 
 def split(name, sheet):
     """按实测白缝切格（几行几列由模型定，缝也不是严格等分），从左到右、从上到下编号存到 cells/。"""
-    d = HERE / name
+    d = HERE / CHARACTERS[name].get("dir", name)
     im = Image.open(d / "img" / f"{sheet}-0.png").convert("RGB")
     g = im.convert("L")
     px = g.load()

@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is a pixel-art avatar. Image 2 shows the material: rigid crumpled paper. Create a product reference sheet of a single prop: image 1 made into a big rigid crumpled-paper head mask, a closed box with a straight open bottom edge, deep enough to rest on a person's shoulders. Front face exactly as image 1; the black outline in image 1 is only the drawing's outline: the sides and back are plain orange paper, the top is the grey stepped pixel shape with the little hook, sealed to the box. Show it alone on a table from the front, both sides, back, three-quarter and from above. Lay it out as a clean grid of equal-size panels on one plain light grey background, one view per panel, no text, no labels.",
+    "image": [
+      "<12890 chars, omitted>",
+      "<550990 chars, omitted>"
+    ],
+    "size": "3840x2160"
+  },
+  "submit": {
+    "created_at": 1793869034,
+    "id": "01a1aaed-32ef-7b32-8f46-6255a5e7c4d5",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aaed-32ef-7b32-8f46-6255a5e7c4d5",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793869079,
+    "created_at": 1793869034,
+    "data": [
+      {
+        "b64_json": "<8480948 chars, omitted>"
+      }
+    ],
+    "id": "01a1aaed-32ef-7b32-8f46-6255a5e7c4d5",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 19294
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/alv-character-sheet/characters/xd/img/sheet-mask1-0.png",
+      "mime": "image/png",
+      "size": "3840x2160"
+    }
+  ]
+}
