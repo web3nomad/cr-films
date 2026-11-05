@@ -1,11 +1,11 @@
 {
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
-  "video": "open2.mp4",
-  "heard": "Whoa. Today I'm showing you an AI that runs user interviews. Watch.",
+  "video": "open-sd25.mp4",
+  "heard": "Whoa. Today I'm showing you an AI that runs user interviews. Watch",
   "line": "Whoa. Today I'm showing you an AI that runs user interviews. Watch.",
   "span": [
-    0.13,
-    6.04
+    0.15000000000000002,
+    4.6
   ]
 }

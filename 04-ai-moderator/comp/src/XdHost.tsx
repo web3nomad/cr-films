@@ -16,9 +16,10 @@ import endW from "../public/xd/vo/end.words.json";
 // XD 主持版（2026-11-05 XD 定的结构）：XD 像博主做测评视频一样带观众看 Nina 的发布片。
 //   XD 全屏开场 → 缩进右下角小窗 → 小窗陪看整支原片 → 放大成全屏收尾
 // 原片一帧不改，整支叠在下面（FilmBody）。原片有人说话时 XD 不出声，只在小窗里看、点头；没人说话的空档他来讲。
-// XD 说话的每段视频是 veo3.1-fast 图生视频，模型自己把台词说出来，手势跟着它的语音走；
-// 声音再用 ElevenLabs speech-to-speech 换成 XD 的声音（scripts/gen-xd-sts.mjs），和视频同一条时间轴，所以声画对得上。
-// 首帧都是同一张底图（img/xd-host/base-v6-1.png），段与段之间交叉淡化。
+// XD 的每段视频是 doubao-seedance-2-5-260628 参考图生视频（scripts/gen-xd-video.mjs），参考图是场景底图加定妆照第二版的
+// 正面、侧面、四分之三侧，所以转头时头套侧面是对的（v2 用 veo 只给正面首帧，转头就自己编侧面）。
+// 说话的片段让模型自己把台词说出来，手势跟着它的语音走；声音再用 ElevenLabs speech-to-speech 换成 XD 的声音
+// （scripts/gen-xd-sts.mjs），和视频同一条时间轴，所以声画对得上。段与段之间交叉淡化。
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = Easing.bezier(0.65, 0, 0.35, 1);
@@ -26,14 +27,12 @@ const ease = Easing.bezier(0.65, 0, 0.35, 1);
 // 每段说话视频里的逐词时间（视频自己的时间轴）
 type Word = { text: string; start: number; end: number };
 const ALL_WORDS: Record<string, Word[]> = { open: openW, turing: turingW, rephr: rephrW, depth: depthW, test: testW, end: endW };
-// veo 说得比空档长的两句，只用前半句（原片节奏不动）：
-//   rephr 只到 "See? It didn't freeze."——后半句 "It rephrased" 屏幕上正好是大字 IT REPHRASES
-//   test 只到 "Live product test."
-const USE: Record<string, number> = { rephr: 4, test: 3 };
+// 章节卡那两句只用前半句，念一下章节名：模型在前后半句之间停了 1.4–3 秒，原片空档只有 1.8 / 2.3 秒
+const USE: Record<string, number> = { depth: 2, test: 3 };
 const WORDS: Record<string, Word[]> = Object.fromEntries(Object.entries(ALL_WORDS).map(([k, w]) => [k, w.slice(0, USE[k] ?? w.length)]));
-const CLIP_LEN = 8.0;  // veo 固定 8 秒
-// turing 那段说完 0.3 秒后头套歪了、露出下巴，提早收
-const TAIL: Record<string, number> = { turing: 0.2 };
+const CLIP_LEN = 5.0;  // seedance 2.5 出 5.06 秒
+// 个别片段说完以后头套出问题时，提早收（秒）
+const TAIL: Record<string, number> = {};
 // 从视频里剪出来用的那一段：开口前 0.4 秒到说完后 0.5 秒（只用半句时，在下一个词开口前收住）
 const cut = (id: string) => {
   const w = WORDS[id], next = ALL_WORDS[id][w.length];
@@ -55,7 +54,7 @@ export const HOST_TOTAL = s(OUTRO_AT + OUTRO_LEN);
 const TALK: { id: string; at: number }[] = [
   { id: "turing", at: M(HIT[2] + 0.3) },      // 主标第三拍之后，到 logo
   { id: "rephr", at: M(DROP_AT + 0.5) },      // 炸：IT LISTENS / IT FOLLOWS UP… 大字
-  { id: "depth", at: M(T_DEPTH[0] - 0.6) },   // 章节卡 01 + 耳机空镜；整句 2.4 秒，他 1.8 秒后开口，所以从炸的尾巴上提前 0.6 秒说
+  { id: "depth", at: M(T_DEPTH[0] + 0.05) },  // 章节卡 01 + 耳机空镜（他 1.8 秒后开口）
   { id: "test", at: M(T_TEST[0] + 0.05) },    // 章节卡 02 + 护手霜空镜（AI 2.3 秒后开口）
 ];
 // 每段说话放在哪：小窗里从 from 开始放这段视频的 [inn, out]，声音同一段
@@ -67,7 +66,7 @@ const TALKS: Talk[] = [
 ];
 
 // 小窗的画面排期：说话段用说话的视频，其余时间轮流用两段"陪看"视频（侧头看主画面、点头）
-const WATCH = [{ src: "xd/clips/watch-a.mp4", len: CLIP_LEN }, { src: "xd/clips/watch-b.mp4", len: CLIP_LEN }];
+const WATCH = [{ src: "xd/clips/watch.mp4", len: CLIP_LEN }, { src: "xd/clips/watch2.mp4", len: CLIP_LEN }];
 type Shot = { from: number; to: number; src: string; startFrom: number };
 const SHOTS: Shot[] = (() => {
   const out: Shot[] = [];
@@ -174,7 +173,7 @@ export const XdHostFilm: React.FC<{ zh?: boolean }> = ({ zh = false }) => {
       {/* XD 的声音（换声后的，和视频同一段）和字幕 */}
       {TALKS.map((k) => (
         <React.Fragment key={k.id}>
-          {/* 声音从开口前 0.05 秒才开始（veo 偶尔在开口前嘟囔几句，不能带进来） */}
+          {/* 声音从开口前 0.05 秒才开始（模型偶尔在开口前嘟囔几句，不能带进来） */}
           <Sequence from={s(k.from + cut(k.id).lead - 0.05)} durationInFrames={s(k.len - cut(k.id).lead + 0.05)} layout="none">
             <Audio src={staticFile(`xd/vo/${k.id}.mp3`)} startFrom={s(k.inn + cut(k.id).lead - 0.05)} />
           </Sequence>

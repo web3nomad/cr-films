@@ -1,11 +1,11 @@
 {
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
-  "video": "depth.mp4",
-  "heard": "Depth interview. Watch it dig",
+  "video": "depth2.mp4",
+  "heard": "Depth interview. Watch it. Dig",
   "line": "Depth interview. Watch it dig.",
   "span": [
-    0.05,
-    2.56
+    0.13,
+    4.08
   ]
 }

@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "end.mp4",
-  "heard": "That's a typical AI interview. Go try it.",
+  "heard": "That's a typical AI interview. Go try it",
   "line": "That's atypica AI Interview. Go try it.",
   "span": [
-    0.11,
-    3.52
+    0.29000000000000004,
+    3.62
   ]
 }

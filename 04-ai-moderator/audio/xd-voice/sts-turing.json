@@ -2,10 +2,10 @@
   "voiceId": "GshF2Gl7RCPLoAoa8dQo",
   "modelId": "eleven_multilingual_sts_v2",
   "video": "turing.mp4",
-  "heard": "It's an interest currently it's tangible per unit in the stirring. Yep. It passed the Turing test",
+  "heard": "Yep, it passed the Turing test",
   "line": "Yep. It passed the Turing test.",
   "span": [
-    3.27,
-    5.76
+    0.71,
+    3.2600000000000002
   ]
 }
