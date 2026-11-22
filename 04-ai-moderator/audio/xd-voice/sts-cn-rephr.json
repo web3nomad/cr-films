@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "rephr.mp4",
+  "heard": "哎，注意这里，他没把问题重复一遍，而是真的换了种问法。",
+  "line": "哎，注意这里。它没把问题重复一遍，而是真的换了种问法。",
+  "span": [
+    1.99,
+    6.159999999999999
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "end.mp4",
+  "heard": "难怪聊了一个小时都有人没发现。",
+  "line": "难怪聊了一个小时，都有人没发现。",
+  "span": [
+    5.17,
+    7.739999999999999
+  ]
+}

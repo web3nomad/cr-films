@@ -1,0 +1,71 @@
+{
+  "request": {
+    "model": "veo3.1-fast",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber at his desk silently watching a video on a screen to the left side of the frame. He turns his head toward the left of the frame and keeps watching attentively, nodding slowly now and then, hands resting on the desk. He does not speak. He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening, the printed face never moves or changes, and the mask sits low on his black turtleneck so no skin shows. Static camera. No music, no speech."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793868164,
+    "id": "01a1aadf-ed99-7702-96bd-39e02e037e12",
+    "model": "veo3.1-fast",
+    "poll_url": "/unified/v1/tasks/01a1aadf-ed99-7702-96bd-39e02e037e12",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793868247,
+    "created_at": 1793868164,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadf-ed99-7702-96bd-39e02e037e12/w3iEihX7pQflKya7TyU78rvbD2oZ2AMujqLBmFN0u7wLF_RZnDkJkzSbk5P3m10WrpferSakdtww2T6M__28lD9KPDEe-CdB7d7EkmGEPSN_NWbsUe2GbyqfUAvC_8Jnl2IIZ_asZEWou0j3a12F8Y144iCO_tpkgAHPgU1rKqTdQOns7DMYJXmfjwVJ4a1bG_Jo2r8Wl_4G5WbCnwTKmCOxD0wP4GCmDw2vJ7L5f_NcntMnAVKnHPDuHwTm0Hz8xXAexF6-Vn-gNaZ326OV0OH92w",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aadf-ed99-7702-96bd-39e02e037e12",
+    "model": "veo3.1-fast",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000"
+    }
+  }
+}

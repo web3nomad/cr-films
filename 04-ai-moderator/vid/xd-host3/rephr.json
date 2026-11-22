@@ -1,0 +1,92 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. A tech YouTuber at his desk talking to camera, hand gestures that follow his speech. He says in an impressed, friendly American voice: \"See? It didn't freeze. It rephrased, like a real researcher.\" He raises one finger on \"See?\" and opens both palms on \"like a real researcher\". The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/side.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/three-quarter.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793870044,
+    "id": "01a1aafc-9ee3-7363-b687-725ec7b1cf37",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a1aafc-9ee3-7363-b687-725ec7b1cf37",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793870220,
+    "created_at": 1793870044,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 5.056,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aafc-9ee3-7363-b687-725ec7b1cf37/CVqiL31plKmQgFsXVs-FLIJFuA0jJ5IQ3_PCAIngvyXo_c7CmLKpyFMpBA7S9y7lRi9DxLJeKd6XV1f4u_pcYo35PY5DyRpI_9KUjRhFWzq999bgZmdx7wpoH8EqneUp36Kv-ey0mS7J56VB4yAipHV31YqN-u1DQISMBoXQRFqsgabVI3r8SfzEXFMkhN-V5MX9knPGVb4OscB_hXfSmKkyBXmdBoTQe4PKgupujIlHf2em-u3zzjj2xRqPWxg7VChSWoa5vVdzNTzdrUbo-CebaQ",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aafc-9ee3-7363-b687-725ec7b1cf37",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 5000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "5.056000"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts. A tech YouTuber at his desk is watching a video on a screen to the left side of the frame (his right), like a reaction video. For about 8 seconds he silently watches the screen on the left with growing interest, leaning in, then nods. Then he turns to the camera and says in a confident, friendly American voice: \"Yep. It passed the Turing test.\" with a thumbs up, and turns back to the screen. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/side.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 12
+  },
+  "submit": {
+    "created_at": 1793871634,
+    "id": "01a1ab14-e102-7b52-b47f-72740eb930a0",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a1ab14-e102-7b52-b47f-72740eb930a0",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793871839,
+    "created_at": 1793871634,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 12.064,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ab14-e102-7b52-b47f-72740eb930a0/YA_rK8xk4tcZs_SDAK69QKc5eeeSLCzHODEyvNqXJKcrOuDYNE1HCSeVWdtYSGJBlF7Ya83rRY5ya_pR3QLMSAVJ9vc_igZpSkfhLFdM2cI7h5S9cVtd1oSG2K2JflMO4GaEBNL2hi2eSe2oEVDRCq3xYjvCAaxqhnv-rL4DuJgFvuGkU2XYRsxtn2WbEjo1dA6iFAOunVc865X6SaPhiIkEehW84IQzkSnPiN_I43G41WSHAoINuNZAqXgVqDyXsyoavCo1sgA2A5EJfSXpCwFYMg",
+        "width": 1280
+      }
+    ],
+    "id": "01a1ab14-e102-7b52-b47f-72740eb930a0",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 12000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "12.064000"
+    }
+  }
+}

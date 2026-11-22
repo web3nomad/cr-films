@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "open2.mp4",
+  "heard": "最近看到一个挺厉害的 AI 访谈主持人，专门做用户研究的，给你们看看。 [背景音效]",
+  "line": "最近看到一个挺厉害的 AI 访谈主持人，专门做用户研究的。给你们看看。",
+  "span": [
+    0.27,
+    5.88
+  ]
+}

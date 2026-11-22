@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the photo to edit, image 2 is the avatar the mask is made from. Keep image 1 exactly the same, with only two changes to the mask. 1) Its bottom edge becomes one clean straight edge resting on the black turtleneck collar: no jagged teeth, no gaps. 2) The grey top stays the same stepped pixel silhouette with the little pixel hook, exactly as in image 1 and image 2, but it is solid and sealed to the box: no open rim, no inside of a paper bag visible. Everything else, including the mask's shape, face and colours, stays the same.",
+    "image": [
+      "<3463166 chars, omitted>",
+      "<12890 chars, omitted>"
+    ],
+    "size": "1920x1088"
+  },
+  "submit": {
+    "created_at": 1793867696,
+    "id": "01a1aad8-c8d0-7c02-89a8-a31a7a6dafab",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aad8-c8d0-7c02-89a8-a31a7a6dafab",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793867741,
+    "created_at": 1793867696,
+    "data": [
+      {
+        "b64_json": "<3376028 chars, omitted>"
+      }
+    ],
+    "id": "01a1aad8-c8d0-7c02-89a8-a31a7a6dafab",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 18072
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v5-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

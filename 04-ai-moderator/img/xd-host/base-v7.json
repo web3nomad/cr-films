@@ -1,0 +1,52 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the character reference sheet of XD: a young man in a black hoodie wearing a big rigid crumpled-paper box head that comes down past his neck and sits on his shoulders. Image 2 is the same box head on its own. Create a photo of XD as a tech YouTuber sitting at his desk, facing the camera, upper body in frame, a podcast microphone on the desk, a simple softly lit room behind him with a bookshelf, plants and a warm lamp. The box head looks exactly as in images 1-2. Bright, clean, 16:9 webcam framing. No logos, no toys or figurines.",
+    "image": [
+      "<886547 chars, omitted>",
+      "<871051 chars, omitted>"
+    ],
+    "size": "1920x1088",
+    "n": 2
+  },
+  "submit": {
+    "created_at": 1793869346,
+    "id": "01a1aaf1-f503-7fe1-9bc9-7e7b8806480d",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aaf1-f503-7fe1-9bc9-7e7b8806480d",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793869408,
+    "created_at": 1793869346,
+    "data": [
+      {
+        "b64_json": "<3499844 chars, omitted>"
+      },
+      {
+        "b64_json": "<3292724 chars, omitted>"
+      }
+    ],
+    "id": "01a1aaf1-f503-7fe1-9bc9-7e7b8806480d",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 36692
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v7-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    },
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v7-1.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

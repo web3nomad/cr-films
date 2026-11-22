@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the character reference sheet of XD, a young man in a black hoodie wearing a rigid crumpled-paper pixel head mask shaped like the avatar in image 2. Keep the character exactly as in the sheet. Create a photo of XD as a tech YouTuber sitting at his desk, facing the camera, upper body in frame, a podcast microphone on the desk, a simple softly lit room behind him with a warm lamp. Bright, clean, 16:9 webcam framing.",
+    "image": [
+      "<859427 chars, omitted>",
+      "<12890 chars, omitted>"
+    ],
+    "size": "1920x1088"
+  },
+  "submit": {
+    "created_at": 1793865754,
+    "id": "01a1aabb-2583-7403-9a18-b1b310dcaeef",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aabb-2583-7403-9a18-b1b310dcaeef",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793865797,
+    "created_at": 1793865754,
+    "data": [
+      {
+        "b64_json": "<3367500 chars, omitted>"
+      }
+    ],
+    "id": "01a1aabb-2583-7403-9a18-b1b310dcaeef",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 17972
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Keep this photo exactly the same, including the man and his box head, with one change: add a computer monitor on the left side of the desk, at the left edge of the frame, angled toward him so we see it from the side; its screen glows softly. No logos.",
+    "image": "<3162830 chars, omitted>",
+    "size": "1920x1088",
+    "n": 2
+  },
+  "submit": {
+    "created_at": 1793872060,
+    "id": "01a1ab1b-5f51-7fe2-ab55-c40c21e7fc6b",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1ab1b-5f51-7fe2-ab55-c40c21e7fc6b",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793872107,
+    "created_at": 1793872060,
+    "data": [
+      {
+        "b64_json": "<3035784 chars, omitted>"
+      },
+      {
+        "b64_json": "<3110476 chars, omitted>"
+      }
+    ],
+    "id": "01a1ab1b-5f51-7fe2-ab55-c40c21e7fc6b",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 21080
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v10-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    },
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v10-1.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

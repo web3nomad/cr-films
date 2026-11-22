@@ -1,0 +1,11 @@
+{
+  "voiceId": "GshF2Gl7RCPLoAoa8dQo",
+  "modelId": "eleven_multilingual_sts_v2",
+  "video": "depth.mp4",
+  "heard": "深度访谈。 [麦克风杂音]",
+  "line": "深度访谈。",
+  "span": [
+    1.3499999999999999,
+    2.02
+  ]
+}

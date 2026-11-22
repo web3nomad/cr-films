@@ -1,0 +1,71 @@
+{
+  "request": {
+    "model": "veo3.1-fast",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber closing his video, talking straight to camera at his desk, hand gestures that follow his speech. He says in a warm, confident American voice: \"That's atypica AI Interview. Go try it.\" On \"Go try it\" he points right at the camera, then gives a small wave goodbye. He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening, the printed face never moves or changes, and the mask sits low on his black turtleneck so no skin shows. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793868164,
+    "id": "01a1aadf-ed7e-7871-8cc0-a3a168723565",
+    "model": "veo3.1-fast",
+    "poll_url": "/unified/v1/tasks/01a1aadf-ed7e-7871-8cc0-a3a168723565",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793868256,
+    "created_at": 1793868164,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadf-ed7e-7871-8cc0-a3a168723565/9BkDOEaBFq-pZrJ06ofComj1ntPaPhvfRt6pcNKJIzn_Z1FFjJxXuAlx1CdauNDc-rRDAmNMq1ot4wVw5kvqrUd6YrY-By6lyvHsw6I4X7YPHrMDK8j7yD3RaIVcaw7go7QZ1lTmY50xidSo9THr9eRGa_donftwFZcsOHVeXDhXLpO99A56CFueM8sw4A9qNmVsD2sVr9pMpu38sJXVHrcrwO10qcpNOekPX-wZwe34Ywn2LlaA9Svju50OnMhAaBMCGwgBgXDkj5sdDxnDavAMwg",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aadf-ed7e-7871-8cc0-a3a168723565",
+    "model": "veo3.1-fast",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "request": {
+    "model": "veo3.1-fast",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber at his desk talking to camera, hand gestures that follow his speech. After a short pause he leans in and says in a curious, friendly American voice: \"Depth interview. Watch it dig.\" On \"dig\" he makes a small digging motion with one hand. He wears a rigid paper box mask with a printed pixel face; the mask has no mouth opening, the printed face never moves or changes, and the mask sits low on his black turtleneck so no skin shows. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base-v6.png"
+        }
+      }
+    ]
+  },
+  "submit": {
+    "created_at": 1793868164,
+    "id": "01a1aadf-ed5f-7a83-92bf-a38862e04d58",
+    "model": "veo3.1-fast",
+    "poll_url": "/unified/v1/tasks/01a1aadf-ed5f-7a83-92bf-a38862e04d58",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793868295,
+    "created_at": 1793868164,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aadf-ed5f-7a83-92bf-a38862e04d58/-fwcSd_Qi-JDlfQz9hwkxm6xycsWP2JSeu1aez2gTtobxttt7kPD-PKiXfzjs8y4DqmpEdYQylA0yVKk4upaENRj_HCDg7o3du0aNyTaOPfmnKMBtjzOARwQ9X5SUZ_SfD535npnIZDJUemYBxQpTRYFCz6Mvg1rSt6HXLIAAs3Yp0tBI_3zIpicifYp2mJiv7t1gpPnRHlBp2gMSBKjlGIDEWbTdOg3vHKwu1ZZpTGJ2kkeJ-JilKbFtQn3B-ZEg8hjy4WQ4seFlvY02D19qYCI4g",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aadf-ed5f-7a83-92bf-a38862e04d58",
+    "model": "veo3.1-fast",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000"
+    }
+  }
+}

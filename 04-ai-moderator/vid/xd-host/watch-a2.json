@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "A tech YouTuber at his desk is not talking. He turns his head toward the LEFT side of the frame (his own right) and slightly up, watching a screen there attentively, nodding slowly now and then, hands resting on the desk. He keeps looking toward the left of the frame the whole time. His rigid paper pixel mask keeps exactly the same shape, it never bends. Static camera, subtle natural motion."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/ac1eed6a-4fdb-4e07-bb3b-5950db4ec61e/xd-host-base.png"
+        }
+      }
+    ],
+    "duration": 10
+  },
+  "submit": {
+    "created_at": 1793867078,
+    "id": "01a1aacf-5d19-7492-874e-06eb88cd3059",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a1aacf-5d19-7492-874e-06eb88cd3059",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793867269,
+    "created_at": 1793867078,
+    "data": [
+      {
+        "duration": 10,
+        "resolution": "768P",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aacf-5d19-7492-874e-06eb88cd3059/JNKnn1RY7IreIf1SqMztYGk8rFDW7_-eyQ_fh2WcYa-wgjjPwFj2wYZ23S6xrvTRpUcx3uVDo40V_OzgnGxT-Y6nYlFMe_633PnDiAgMLtjA2u1wfofPDHS3UkdpWHH4vg1SAJrLpLGf6QP0O7_t9fQ-avB5gipFv7RT_W4EyWnFYNA883KCpIE1tAom2Fi3C1r2hGuv36ZQCaQjXPxQe3VR5CbkWhavXIrTX-VNSLYVSLuFbhB1qRWCwOjFbIrhk2WR_Mb4p24SToXLcdgWQWGte8E9hYRlnXarXtKdiOTqAMsOfYCt3mgpw1T6vem3m3Pn5m_ojFXfWZ_bSal-EM00ftaPcg2o3capIrD3zcYAgV0K_4ifOFsUVMW-bFc6lNUZvz08sqGmy0Is7fsAEo9df1qqCxQqp3h4c2gw_AUIoTHXj6DhFiMAVScPogzxjgeyicb5GD_1V1QVJfvamUocMt5ju5ZiPPcU-ubDwwURCgFtrnfDmaOpgk9RxreHhHYSA2YKEG5SIIlJrRgeCY3j4hi1wH3XF8ZCtK3tETyJYl6wY0uZ72fsb3K4pwh8AYOumyOyDGJEbsXbMaxP4x-vL8jW-YGoDYstI1hsyB06jw8SvdMg"
+      }
+    ],
+    "id": "01a1aacf-5d19-7492-874e-06eb88cd3059",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 500000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "10.125000"
+    }
+  }
+}

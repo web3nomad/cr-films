@@ -1,0 +1,93 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts. A tech YouTuber at his desk is watching a video on a screen to the left side of the frame (his right), like a reaction video. Right away he turns to the camera and says in a curious, friendly American voice: \"Depth interview.\" Then he turns back to the screen on the left and watches silently, leaning in closer and closer, chin on his hand, fascinated. He does not speak again. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/side.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 12
+  },
+  "submit": {
+    "created_at": 1793871634,
+    "id": "01a1ab14-e115-7891-a353-922c6478e4e6",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a1ab14-e115-7891-a353-922c6478e4e6",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793871838,
+    "created_at": 1793871634,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 12.064,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ab14-e115-7891-a353-922c6478e4e6/8oA3eRUaPKQXqoQtMmVGaaXINPFEJ340zUJQSX_6Dil4W_g81s1k88cur3RcCrWxWIFjSPWkULSiEBJdwu3_KCUAVxnbGARAPO2SVO8aewjTylGVXK89hkSBrCHILOOVdG4LAJ-EmboHP9-kdEMdq8lScljcKXj4sJnyUjTLNbLDYAFvvq2Yp3kBlBlxQb763H11SkJ5Y-dChbY62mveU8R2cXeBG18fp0fPxelNOVvPp_blqRCfuGoOJVmeW2xbVeOZcSs_7sMwtVAeXg0kTl5oYQ",
+        "width": 1280
+      }
+    ],
+    "id": "01a1ab14-e115-7891-a353-922c6478e4e6",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 12000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "12.064000"
+    }
+  }
+}

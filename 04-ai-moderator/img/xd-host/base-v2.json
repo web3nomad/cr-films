@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the photo to edit; image 2 is the character sheet. Keep image 1 the same, with only these changes: the mask sits lower so it fully covers the chin, no skin visible between the mask and the hoodie collar. On the shelf, replace the silver play-button plaque and the two green block figures with plain books, a small plant and a ceramic cup. No logos anywhere.",
+    "image": [
+      "<3367522 chars, omitted>",
+      "<859427 chars, omitted>"
+    ],
+    "size": "1920x1088"
+  },
+  "submit": {
+    "created_at": 1793865826,
+    "id": "01a1aabc-4093-7f03-aae2-e661939e2b6d",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a1aabc-4093-7f03-aae2-e661939e2b6d",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793865873,
+    "created_at": 1793865826,
+    "data": [
+      {
+        "b64_json": "<3466612 chars, omitted>"
+      }
+    ],
+    "id": "01a1aabc-4093-7f03-aae2-e661939e2b6d",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 18196
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "04-ai-moderator/img/xd-host/base-v2-0.png",
+      "mime": "image/png",
+      "size": "1920x1088"
+    }
+  ]
+}

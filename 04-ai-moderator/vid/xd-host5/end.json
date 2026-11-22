@@ -1,0 +1,93 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. One continuous shot, no cuts, same room and framing as image 1. A tech YouTuber at his desk; the monitor at the left edge of the frame is where he watches the video, like a reaction video. For about 4 seconds he silently watches the monitor on the left, nodding. Then he turns to the camera and says in a genuinely amazed, convinced American voice: \"Okay, now I get why people didn't notice.\" He spreads both hands as if it all makes sense now, then gives a small wave goodbye. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/base-monitor.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/side.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 10
+  },
+  "submit": {
+    "created_at": 1793904285,
+    "id": "01a1ad07-170c-7510-93c9-dbed08f71f75",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a1ad07-170c-7510-93c9-dbed08f71f75",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793904487,
+    "created_at": 1793904285,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 10.08,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1ad07-170c-7510-93c9-dbed08f71f75/f7qbI5U5XtPbc3zTf7LQTTxaKPG9JSR34cuLGRXohdqvIjI7ud4LR7ruFD5Guz6zE7fPRPE_nB7XZRqMdL_Ab_20bvyoeTpw6-J3kcZ4qjxgpnrk4hkqzXbkWHu6tNVDcpEnX3WYPmr7F8dvehY9Setw8i-Bf8Gj35QOzrdhFxgWWoJU1qfJribsVbKjWSwPW1YJD_kk6lMgFjhBjVCZ4ht2Nx0dFxQx2lsaG336nHXsmA8HtosWFlx3Gmo6bO_N5NBA1fPTp2LebXoe9aAkTIxfmw",
+        "width": 1280
+      }
+    ],
+    "id": "01a1ad07-170c-7510-93c9-dbed08f71f75",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 10000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "10.080000"
+    }
+  }
+}

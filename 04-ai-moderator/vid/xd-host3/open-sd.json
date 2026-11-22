@@ -1,0 +1,94 @@
+{
+  "request": {
+    "model": "seedance-2.0-fast-reference-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Image 1 is the scene and the opening shot. Images 2-4 show the same man from the front, side and three-quarter view: a big rigid crumpled-paper box head that covers his head and neck and sits on his shoulders. A tech YouTuber at his desk, talking straight to camera with lively hand gestures that follow his speech. He says in an excited, friendly American voice: \"Whoa. Today I'm showing you an AI that runs user interviews. Watch.\" On \"Watch\" he turns his head toward a screen on the left side of the frame and leans back to watch it. The box head is rigid and keeps its exact shape from every angle, as in images 2-4; the printed face never moves. Static camera. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/side.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/f23ef11f-724e-49b5-83ea-71b2b3f9113a/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 8,
+    "aspect_ratio": "16:9"
+  },
+  "submit": {
+    "created_at": 1793869699,
+    "id": "01a1aaf7-5883-77b2-906c-1e5a7a198e63",
+    "model": "seedance-2.0-fast-reference-to-video",
+    "poll_url": "/unified/v1/tasks/01a1aaf7-5883-77b2-906c-1e5a7a198e63",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1793869905,
+    "created_at": 1793869699,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 8.096,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "https://api.creative-reasoning.com/_cr/v1/media/video/01a1aaf7-5883-77b2-906c-1e5a7a198e63/dIMeQkZx3k23ZeLvOky-qF5IIAIdBGLV8B7257aZWVYqL8Yn9rwvtvXqHu8gruGnRyubpd5yfjuuaWXiaz9Lz7a8sl7r2GkTJvT47jSD39jnb8U5XHgC8jpq8qZRF2MhZyQuVXqlMahvteS6TaZhNLPfLvCzpAU1VgP9bn56Yg5M6llyGAHT407a5WxqVwJ4w_Fbzi_gfvR2J31qi0Lciqe3uStLPdeIQqwYpUjDaaYe4hR1E3myoo2yyuen_DcmAjjPJc5tAISlfM34IxBTCIZTBg",
+        "width": 1280
+      }
+    ],
+    "id": "01a1aaf7-5883-77b2-906c-1e5a7a198e63",
+    "model": "seedance-2.0-fast-reference-to-video",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 8000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.096000"
+    }
+  }
+}
