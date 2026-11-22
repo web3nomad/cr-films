@@ -35,5 +35,11 @@ __pycache__/
 .env.*
 !.env.example
 
+# 08 讲解课：讲解词、讲稿截图、逐字稿、审阅页都来自内部分享，仓库公开，只留本机
+08-gea-builder-eval/scripts/script.mjs
+08-gea-builder-eval/src/
+08-gea-builder-eval/audio/
+08-gea-builder-eval/review.html
+
 # Claude Code worktrees
 .claude/worktrees/
