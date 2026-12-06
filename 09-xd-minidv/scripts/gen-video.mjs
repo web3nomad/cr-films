@@ -11,42 +11,47 @@ const HERE = path.resolve(import.meta.dirname, "..");
 const MAIN = path.join(process.env.HOME, "workspace/muse/cr-films");
 const UUID = readFileSync(path.join(HERE, "refs.txt"), "utf8").trim();
 const U = `https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/${UUID}`;
-const REFS = ["minidv-base", "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
+const REFS = ["home90-base", "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
 
-const STYLE = "Early-2000s MiniDV home video: faded colours, digital noise, soft focus, slight interlacing, auto-exposure "
-  + "breathing, handheld and candid, filmed by his friend who follows him with the camcorder. Real-world sound only, no music.";
-const CHAR = "The man is the one in image 1; images 2-4 show his head from the front, back and three-quarter view. He wears a big "
-  + "rigid crumpled-orange-paper box head covering his whole head and neck: pixel face printed on the front (X left eye, green "
-  + "pixel right eye in a black square, pixel smile), plain orange paper on the sides and back, a grey stepped top with a small "
-  + "hook. The box head never bends, never changes shape from any angle, and the printed face never moves. Black hoodie, dark "
-  + "jeans, white sneakers, a canvas tote bag on his shoulder.";
+// 第二版（12-07）：XD 说第一版像韩国女孩的场景，要偏中式、90 年代计算机那种感觉，还在家里；人设是那个年代中国的
+//   "乔布斯、比尔·盖茨"——在家里写软件的年轻创业者。底图换成 img/base90-0.png（S3 上叫 home90-base.png）。
+const STYLE = "Late-1990s Chinese home camcorder tape: faded colours, video noise, soft focus, slight interlacing, colour "
+  + "bleeding, auto-exposure breathing, handheld and candid, filmed by his friend who is in the room with him. "
+  + "Real-world sound only, no music.";
+const CHAR = "The man is the one in image 1, a young software founder of that era, like a Chinese Bill Gates in his early days; "
+  + "images 2-4 show his head from the front, back and three-quarter view. He wears a big rigid crumpled-orange-paper box head "
+  + "covering his whole head and neck: pixel face printed on the front (X left eye, green pixel right eye in a black square, "
+  + "pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. The box head never bends, "
+  + "never changes shape from any angle, and the printed face never moves. White shirt with rolled-up sleeves, grey suit "
+  + "trousers, a belt with a black pager clipped on it.";
+const ROOM = "Scene: the small room of an ordinary 1990s Chinese apartment used as his home office, exactly as in image 1: "
+  + "beige PC tower and CRT monitor with a blue code editor, stacks of floppy disks, a green desk lamp, an enamel tea mug, a "
+  + "thermos, a bookshelf of computer manuals, a wall calendar, a wall clock, a small mirror on the wall, a lace-curtained window.";
 
 const TAKES = {
-  // 屋里到楼道：镜子 → 拿伞 → 开门 → 楼道里试伞
-  a: `${STYLE} ${CHAR} Scene: the entryway of an old apartment on a rainy night, as in image 1: a wall mirror, a wooden shoe `
-    + `cabinet, a black umbrella by the door, a rain-streaked window. `
-    + `Shot 1: he stands at the mirror and straightens the box head with both hands; the mirror shows its plain orange back. `
-    + `Shot 2: he leans to the mirror and taps the box head, checking how he looks today. `
-    + `Shot 3: he bends down and pulls the folded black umbrella from beside the door. `
-    + `Shot 4: he opens the door into a dim, echoing stairwell and, under the flickering light, pops the umbrella open once to `
-    + `test it, then folds it again. `
-    + `Sound: rain on the window, his footsteps, the door creaking, the umbrella snapping open, stairwell echo.`,
-  // 楼下到雨里：撑伞走进大雨 → 小区路上背影 → 朋友在楼门口喊，他回头挥手
-  b: `${STYLE} ${CHAR} Scene: outside an old apartment building in a Seoul-style residential alley at night, heavy rain, wet `
-    + `asphalt reflecting street lamps, brick walls, potted plants. `
-    + `Shot 1: at the building entrance he opens the black umbrella and steps out into the pouring rain. `
-    + `Shot 2: side view, he walks along the alley, rain drumming on the umbrella, the box head dry under it. `
-    + `Shot 3: from behind, his back slowly grows smaller down the wet alley under the umbrella. `
-    + `Shot 4: the friend, still filming from the doorway, calls out in Mandarin "路上小心！拜拜！"; far away he turns around `
-    + `and waves back with his free hand. `
-    + `Sound: heavy rain, rain on the umbrella, footsteps in puddles, the friend's voice close to the camcorder mic.`,
+  // 深夜写代码：敲键盘 → 换软盘 → 呼机响了看一眼 → 起身倒热水，对着小镜子扶正头套
+  a: `${STYLE} ${CHAR} ${ROOM} Late at night. `
+    + `Shot 1: close on his hands typing fast on the clattering keyboard, the blue screen glowing. `
+    + `Shot 2: he pulls a floppy disk out of the PC, slots in another one, the drive whirrs. `
+    + `Shot 3: the pager on his belt beeps; he unclips it, reads the small screen, nods, clips it back. `
+    + `Shot 4: he stands up, pours hot water from the thermos into the enamel mug, then glances at the small mirror on the wall `
+    + `and straightens his box head with both hands; the mirror shows its plain orange back. `
+    + `Sound: keyboard clatter, floppy drive whirring, pager beeping, water pouring, a ticking wall clock, distant traffic.`,
+  // 天亮程序跑通：窗外泛白 → 回车，屏幕跑出结果 → 朋友问"成了？"他转身竖大拇指 → 把软盘举到镜头前
+  b: `${STYLE} ${CHAR} ${ROOM} Early dawn, pale blue light in the window, the desk lamp still on. `
+    + `Shot 1: he sits at the desk, leans in, and presses the Enter key with one finger. `
+    + `Shot 2: over his shoulder, the CRT screen fills with scrolling text and a simple window pops up; he freezes, leans closer. `
+    + `Shot 3: the friend behind the camcorder asks in Mandarin "成了？"; he spins around on the chair toward the camera and gives `
+    + `a big thumbs-up with both hands. `
+    + `Shot 4: he ejects a floppy disk and holds it right up to the camcorder lens, proud, then stretches his arms wide. `
+    + `Sound: the Enter key, the PC beeping, the floppy drive, chair creaking, birds outside, the friend's voice close to the mic.`,
 };
 
 const id = process.argv[2];
 if (!TAKES[id]) throw new Error(`id 是 ${Object.keys(TAKES).join(" / ")} 之一`);
 const out = execFileSync(path.join(MAIN, "03-ghost-mv/bin/cr-video"), [
   "--model", "doubao-seedance-2-5-260628", "--duration", "15", "--aspect-ratio", "16:9",
-  "--out", path.join(HERE, "vid"), "--name", id,
+  "--out", path.join(HERE, "vid"), "--name", `home90-${id}`,
   ...REFS.flatMap((r) => ["--reference-image", r]), "--prompt", TAKES[id],
 ], { encoding: "utf8" });
 console.log(out.trim().split("\n").at(-1));
