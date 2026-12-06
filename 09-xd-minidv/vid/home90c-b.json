@@ -1,0 +1,94 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "<2178 chars, omitted>"
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/home90c-base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/back.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 15,
+    "aspect_ratio": "16:9"
+  },
+  "submit": {
+    "created_at": 1796575549,
+    "id": "01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796575795,
+    "created_at": 1796575549,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 15.042,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "<expired media url removed>",
+        "width": 1280
+      }
+    ],
+    "id": "01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 15000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.041667"
+    }
+  }
+}

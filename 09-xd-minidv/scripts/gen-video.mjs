@@ -11,7 +11,7 @@ const HERE = path.resolve(import.meta.dirname, "..");
 const MAIN = path.join(process.env.HOME, "workspace/muse/cr-films");
 const UUID = readFileSync(path.join(HERE, "refs.txt"), "utf8").trim();
 const U = `https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/${UUID}`;
-const REFS = ["home90b-base", "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
+const REFS = ["home90c-base", "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
 
 // 第二版（12-07）：XD 说第一版像韩国女孩的场景，要偏中式、90 年代计算机那种感觉，还在家里；人设是那个年代中国的
 //   "乔布斯、比尔·盖茨"——在家里写软件的年轻创业者。底图换成 img/base90-0.png（S3 上叫 home90-base.png）。
@@ -21,44 +21,49 @@ const STYLE = "Late-1990s Chinese home camcorder tape: faded colours, video nois
 // 第三版（12-07）：XD 说头歪了、不合逻辑。自检出的毛病：头套和身子不同向（身子朝屏幕，脸朝镜头）、近景里头套歪着被肩膀顶起、
 //   扶头套时整只箱子转过去、墙上镜子里的像对不上、过肩镜头头套占满半个画面、暖壶倒水时变成电水壶。
 //   改法：底图换成侧坐、头套和身子同向（home90b-base.png）；去掉镜子和扶头套；不拍过肩近景；头套写成头盔，跟着胸口转。
+// 第四版（12-07）：XD 说故事照第一版（门口收拾 → 拿伞出门 → 楼道试伞 → 走进雨里 → 走远 → 朋友喊，他回头挥手），
+//   只把场景换成 90 年代中国家里；结尾那句不要台湾腔的"路上小心"。底图 home90c-base.png：家门口收拾公文包。
+//   第三版自检出的头套规矩全保留（跟着胸口转、不碰头套、不吃喝、没有镜子、不拍过肩近景）。
 const CHAR = "The man is the one in image 1, a young software founder of that era, like a Chinese Bill Gates in his early days; "
   + "images 2-4 show his head from the front, back and three-quarter view. He wears a big rigid crumpled-orange-paper box head "
   + "covering his whole head and neck: pixel face printed on the front (X left eye, green pixel right eye in a black square, "
-  + "pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. White shirt with rolled-up "
-  + "sleeves, grey suit trousers, a belt with a black pager clipped on it.";
+  + "pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. White shirt, navy zip-up "
+  + "jacket, grey trousers, a black pager on his belt, a worn black briefcase.";
 const HEAD = "The box head is worn like a helmet and moves with his body: it always sits level and straight on his shoulders, "
-  + "never tilts, never slides, never floats, and always points where his chest points. When he looks at the screen we see "
-  + "the plain orange side of the box; we see the printed face only when his whole body turns toward the camera. The box "
-  + "never bends or changes shape and the printed face never moves. He never touches the box head.";
-const ROOM = "Scene: the small room of an ordinary 1990s Chinese apartment used as his home office, exactly as in image 1: "
-  + "beige PC tower and CRT monitor with a blue code editor, stacks of floppy disks, a green desk lamp, an enamel tea mug, a "
-  + "tall chrome vacuum flask, a bookshelf of computer manuals, a 1997 wall calendar, a wall clock, a lace-curtained window. "
-  + "No mirror. The camera stays at least two metres away, always showing his whole upper body, never an over-the-shoulder close-up.";
+  + "never tilts, never slides, never floats, and always points where his chest points. We see the printed face only when his "
+  + "whole body faces the camera; from behind we see the plain orange back. The box never bends or changes shape and the "
+  + "printed face never moves. He never touches the box head, never eats or drinks. No mirrors anywhere. The camera stays at "
+  + "least two metres away and always shows his whole upper body.";
 
 const TAKES = {
-  // 深夜写代码：敲键盘 → 换软盘 → 呼机响了看一眼 → 用暖壶往搪瓷杯里倒热水，喝一口接着敲
-  a: `${STYLE} ${CHAR} ${HEAD} ${ROOM} Late at night. `
-    + `Shot 1: side view as in image 1, he types fast on the clattering keyboard, the blue screen glowing. `
-    + `Shot 2: he pulls a floppy disk out of the PC, slots in another one, the drive whirrs. `
-    + `Shot 3: the pager on his belt beeps; he unclips it, reads its small screen, nods, clips it back. `
-    + `Shot 4: he unscrews the chrome vacuum flask, pours steaming water into the enamel mug, lifts the mug under the bottom `
-    + `edge of the box head to sip, sets it down and goes back to typing. `
-    + `Sound: keyboard clatter, floppy drive whirring, pager beeping, water pouring, a ticking wall clock, distant traffic.`,
-  // 天亮程序跑通：按回车 → 屏幕弹出窗口，他坐直 → 朋友问"成了？"，他连人带椅转过来竖大拇指 → 举起软盘，伸懒腰
-  b: `${STYLE} ${CHAR} ${HEAD} ${ROOM} Early dawn, pale blue light in the window, the desk lamp still on. `
-    + `Shot 1: side view as in image 1, he leans in and presses the Enter key with one finger. `
-    + `Shot 2: the CRT fills with scrolling text and a small grey window pops up; he sits bolt upright and slowly leans back. `
-    + `Shot 3: the friend behind the camcorder asks in Mandarin "成了吗？"; he swivels the whole chair around to face the `
-    + `camera, body and box head turning together, and gives a big thumbs-up with both hands. `
-    + `Shot 4: he ejects a floppy disk and holds it up at chest height toward the camera, proud, then stretches both arms wide. `
-    + `Sound: the Enter key, the PC beeping, the floppy drive, chair creaking, birds outside, the friend's voice close to the mic.`,
+  // 屋里到楼道：门口收拾公文包 → 摘下门后的黑伞 → 开门进昏暗的楼道 → 在楼道里撑开伞试一下，收好往下走
+  a: `${STYLE} ${CHAR} ${HEAD} Scene: the entryway of an ordinary 1990s Chinese apartment on a rainy night, exactly as in image 1: `
+    + `wooden front door with a 1997 calendar, a black long umbrella on a hook, a shoe rack, a coat rack, and through the doorway `
+    + `the little room with his PC and CRT glowing blue. `
+    + `Shot 1: by the door he slips a floppy disk into his briefcase and snaps it shut. `
+    + `Shot 2: he turns back to the little room, switches off the green desk lamp; only the blue CRT glow remains. `
+    + `Shot 3: he takes the black umbrella off the hook behind the door. `
+    + `Shot 4: he opens the door into a dim concrete stairwell of an old Chinese residential building: a bare bulb, bicycles `
+    + `parked on the landing, a coal-briquette stack, hand-painted notices on the wall. Under the flickering bulb he pops the `
+    + `umbrella open once to test it, folds it again and goes down the stairs. `
+    + `Sound: rain on the window, the briefcase clasp, the lamp switch, the door creaking, footsteps echoing in the stairwell.`,
+  // 楼下到雨里：楼门口撑伞走进大雨 → 大院里走（自行车棚、路灯）→ 背影走远 → 朋友在楼门口喊，他回头挥手
+  b: `${STYLE} ${CHAR} ${HEAD} Scene: the courtyard of an old 1990s Chinese residential compound at night in heavy rain: `
+    + `five-storey brick apartment blocks, a covered bicycle shed full of bicycles, a yellow street lamp, wet concrete with `
+    + `puddles, a small corner shop with a lit sign. `
+    + `Shot 1: at the building entrance he opens the black umbrella and steps out into the pouring rain, briefcase in hand. `
+    + `Shot 2: side view, he walks past the bicycle shed, rain drumming on the umbrella. `
+    + `Shot 3: from behind, his back slowly grows smaller across the wet courtyard under the street lamp. `
+    + `Shot 4: the friend, still filming from the building entrance, shouts in a Beijing accent "慢点儿啊！"; far away he turns `
+    + `his whole body around and waves back with the briefcase hand. `
+    + `Sound: heavy rain, rain on the umbrella, footsteps in puddles, a bicycle bell far away, the friend's voice close to the mic.`,
 };
 
 const id = process.argv[2];
 if (!TAKES[id]) throw new Error(`id 是 ${Object.keys(TAKES).join(" / ")} 之一`);
 const out = execFileSync(path.join(MAIN, "03-ghost-mv/bin/cr-video"), [
   "--model", "doubao-seedance-2-5-260628", "--duration", "15", "--aspect-ratio", "16:9",
-  "--out", path.join(HERE, "vid"), "--name", `home90b-${id}`,
+  "--out", path.join(HERE, "vid"), "--name", `home90c-${id}`,
   ...REFS.flatMap((r) => ["--reference-image", r]), "--prompt", TAKES[id],
 ], { encoding: "utf8" });
 console.log(out.trim().split("\n").at(-1));
