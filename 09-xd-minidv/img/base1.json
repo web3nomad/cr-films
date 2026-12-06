@@ -1,0 +1,45 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame grabbed from an early-2000s MiniDV home video: faded colours, soft focus, digital noise, slight interlacing, \\\nwarm tungsten light, handheld camera held by a friend at chest height. \\\nScene: the narrow entryway of an old apartment on a rainy night. A plain wall mirror by the front door, a wooden shoe cabinet, \\\na folded umbrella leaning by the door, a rain-streaked window, a jacket on a hook. \\\nCharacter: the man in images 1-4. He wears a big rigid crumpled-orange-paper box head that covers his whole head and neck and \\\nsits on his shoulders, exactly as in images 1-4: pixel face printed on the front (X left eye, green pixel right eye in a black \\\nsquare, pixel smile, a darker orange strip on the right), plain orange paper on the sides and back, a grey stepped top with a small \\\nhook. Black hoodie, dark jeans, white sneakers, a small canvas tote bag on his shoulder. \\\nHe stands three-quarter to the camera in front of the mirror, both hands on the box head, straightening it before going out. \\\nThe mirror shows the plain orange back of the box head. Ordinary, candid, not posed, nothing staged. 16:9.",
+    "image": [
+      "<1124198 chars, omitted>",
+      "<1035198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<1296746 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796573093,
+    "id": "01a24c19-dc6c-7142-8fa2-f6329bd7e6d0",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a24c19-dc6c-7142-8fa2-f6329bd7e6d0",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796573149,
+    "created_at": 1796573093,
+    "data": [
+      {
+        "b64_json": "<4882608 chars, omitted>"
+      }
+    ],
+    "id": "01a24c19-dc6c-7142-8fa2-f6329bd7e6d0",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 31129
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base1-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

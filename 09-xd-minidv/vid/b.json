@@ -1,0 +1,94 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Early-2000s MiniDV home video: faded colours, digital noise, soft focus, slight interlacing, auto-exposure breathing, handheld and candid, filmed by his friend who follows him with the camcorder. Real-world sound only, no music. The man is the one in image 1; images 2-4 show his head from the front, back and three-quarter view. He wears a big rigid crumpled-orange-paper box head covering his whole head and neck: pixel face printed on the front (X left eye, green pixel right eye in a black square, pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. The box head never bends, never changes shape from any angle, and the printed face never moves. Black hoodie, dark jeans, white sneakers, a canvas tote bag on his shoulder. Scene: outside an old apartment building in a Seoul-style residential alley at night, heavy rain, wet asphalt reflecting street lamps, brick walls, potted plants. Shot 1: at the building entrance he opens the black umbrella and steps out into the pouring rain. Shot 2: side view, he walks along the alley, rain drumming on the umbrella, the box head dry under it. Shot 3: from behind, his back slowly grows smaller down the wet alley under the umbrella. Shot 4: the friend, still filming from the doorway, calls out in Mandarin \"路上小心！拜拜！\"; far away he turns around and waves back with his free hand. Sound: heavy rain, rain on the umbrella, footsteps in puddles, the friend's voice close to the camcorder mic."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/minidv-base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/back.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 15,
+    "aspect_ratio": "16:9"
+  },
+  "submit": {
+    "created_at": 1796573216,
+    "id": "01a24c1b-bdbc-7982-8cfd-6165b485aeef",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a24c1b-bdbc-7982-8cfd-6165b485aeef",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796573440,
+    "created_at": 1796573216,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 15.072,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "<expired media url removed>",
+        "width": 1280
+      }
+    ],
+    "id": "01a24c1b-bdbc-7982-8cfd-6165b485aeef",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 15000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.072000"
+    }
+  }
+}
