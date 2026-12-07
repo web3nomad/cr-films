@@ -11,12 +11,15 @@
 #   雨：只在窗上和门外看得到，小雨。
 #   mirror：第一段开场，过肩照镜子（头套朝镜子，前景是头套素橘色背面，镜里是像素脸）。
 #   door：第二段开场，镜头停在老楼门里，他撑伞走进小雨的背影。
+#   wave：第二段的尾帧。同一个门口（把 base6-door 也传进去当第 6 张图管背景），他在雨里转回来挥手，正脸对镜头。
+#     只给首帧时 MiniMax 没见过正面，转回来的脸是它编的（不是 avatar），所以用尾帧把正脸定死。
+#     第一张 base6-wave 他只在四米外，视频里他走远后又往回走；改成十五米外，出 base6-wave2。
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 MAIN="$HOME/workspace/muse/cr-films"          # bin/cr-image 按自身位置读主仓库根 .env
 GEEK="$HERE/cells"                            # 本片定妆照：01 正面、03 背面、05 四分之三侧
 BOX="$MAIN/characters/xd/cells"               # 定妆照第二版：01 正面、03 背面
-WHICH="${1:?mirror 或 door}"; NAME="${2:-base6-$WHICH}"
+EXTRA=(); WHICH="${1:?mirror、door 或 wave}"; NAME="${2:-base6-$WHICH}"
 
 LOOK='A frame from a real early-2000s consumer camcorder home video, shot handheld by a friend with the little on-camera \
 light on: flat frontal light, true everyday colours, warm wood, deep green paint, clean but slightly soft video image, \
@@ -42,9 +45,19 @@ reflecting a street lamp, a few bicycles under a tin shelter, fine rain visible 
 $MAN \
 He has just stepped out of the door under an open black umbrella and walks away from us, seen from behind at about three \
 metres: the plain orange back of the box head under the umbrella, his thin frame, the black backpack." ;;
-*) echo "mirror 或 door"; exit 2 ;;
+wave) EXTRA=(--image "$HERE/img/base6-door-0.png")
+   PROMPT="$LOOK Image 6 is the shot to match: keep exactly the same camera position, doorway, corridor wall, meter boxes, \
+green iron door, wet path, bicycles, shelter and street lamp, the same light rain and colours. \
+$MAN \
+He is now far down the wet path, about fifteen metres away, past the end of the bicycle shelter and just short of the \
+street lamp, small in the frame: from his shoes to the top of the umbrella he is about a third of the frame height. \
+He stands under the open black umbrella and has turned his whole body \
+back toward the camera: we see the front of the box head with exactly the pixel face of images 1 and 4 (X left eye, green \
+pixel right eye in a black square, pixel smile, darker orange strip on the right). He holds the umbrella in one hand and \
+waves with the other raised hand." ;;
+*) echo "mirror、door 或 wave"; exit 2 ;;
 esac
 
 "$MAIN/03-ghost-mv/bin/cr-image" --model gpt-image-2.5-flare --size 2048x1152 \
-  --image "$GEEK/01.png" --image "$GEEK/03.png" --image "$GEEK/05.png" --image "$BOX/01.png" --image "$BOX/03.png" \
+  --image "$GEEK/01.png" --image "$GEEK/03.png" --image "$GEEK/05.png" --image "$BOX/01.png" --image "$BOX/03.png" "${EXTRA[@]}" \
   --out "$HERE/img" --name "$NAME" --prompt "$PROMPT"

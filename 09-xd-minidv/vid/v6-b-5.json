@@ -1,0 +1,74 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "One continuous handheld shot, no cuts, filmed by his friend with an early-2000s consumer camcorder, on-camera light, \\\nnatural colours, gentle handheld sway. Slow, quiet, real. The tall, very slim young man in the grey zip hoodie, plaid shirt, lanyard badge and black backpack wears a big rigid \\\norange paper box head with a grey stepped pixel top. The box is worn like a helmet: it sits level on his shoulders and never \\\ntilts, keeps its sharp straight edges, and always faces exactly where his chest faces. When he turns, his whole body turns \\\nand the box turns with his shoulders, staying upright; from behind you still see the grey stepped top above the plain \\\norange back. His hands never touch the box. The camera stays inside the doorway of the apartment block and does not follow him. He walks away slowly under the black umbrella into the light rain, past the bicycles, along the wet lamp-lit path. After a few steps the friend calls after him in a Beijing accent: \"慢点儿啊！\". He stops, turns his whole body back toward the camera so we see the pixel face on the front of the box under the umbrella, and raises his free hand and waves, holding the wave at the end. Sound: soft rain on the umbrella and the pavement, his footsteps, the friend's one call. No music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/v6-door.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "last_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/v6-wave2.png"
+        }
+      }
+    ],
+    "duration": 15
+  },
+  "submit": {
+    "created_at": 1796671952,
+    "id": "01a251fe-556f-7062-97b3-fbb4c8299256",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a251fe-556f-7062-97b3-fbb4c8299256",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796672304,
+    "created_at": 1796671952,
+    "data": [
+      {
+        "duration": 15,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a251fe-556f-7062-97b3-fbb4c8299256",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 750000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.083333"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, shot handheld by a friend with the little on-camera \\\nlight on: flat frontal light, true everyday colours, warm wood, deep green paint, clean but slightly soft video image, \\\nno film grading, no dramatic lighting. 16:9. No text overlay. Image 6 is the shot to match: keep exactly the same camera position, doorway, corridor wall, meter boxes, green iron door, wet path, bicycles, shelter and street lamp, the same light rain and colours. The man is exactly the character in images 1-3: tall, very slim, narrow shoulders, faded grey zip hoodie over a \\\nblue-and-grey plaid flannel shirt, conference lanyard with a white badge, black digital watch, dark jeans. \\\nHe wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and its bottom edge \\\nsits level on his shoulders as in images 4-5; pixel face on the front, plain orange paper sides and back, grey stepped top \\\nwith the little hook. He is now far down the wet path, about fifteen metres away, past the end of the bicycle shelter and just short of the street lamp, small in the frame: from his shoes to the top of the umbrella he is about a third of the frame height. He stands under the open black umbrella and has turned his whole body back toward the camera: we see the front of the box head with exactly the pixel face of images 1 and 4 (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right). He holds the umbrella in one hand and waves with the other raised hand.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4662458 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796671872,
+    "id": "01a251fd-1d82-7083-9062-5274a58be0e6",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a251fd-1d82-7083-9062-5274a58be0e6",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796671917,
+    "created_at": 1796671872,
+    "data": [
+      {
+        "b64_json": "<4700800 chars, omitted>"
+      }
+    ],
+    "id": "01a251fd-1d82-7083-9062-5274a58be0e6",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 45831
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base6-wave2-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
