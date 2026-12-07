@@ -1,0 +1,46 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, shot handheld by a friend with the little on-camera \\\nlight on: flat frontal light, true everyday colours, warm wood, deep green paint, clean but slightly soft video image, \\\nno film grading, no dramatic lighting. 16:9. No text overlay. Scene: inside the open ground-floor door of an old six-storey Beijing apartment block before dawn, light rain outside. A pale painted corridor wall with a row of old meter boxes, a green iron door held open, wet concrete outside reflecting a street lamp, a few bicycles under a tin shelter, fine rain visible only in the lamp light. The man is exactly the character in images 1-3: tall, very slim, narrow shoulders, faded grey zip hoodie over a \\\nblue-and-grey plaid flannel shirt, conference lanyard with a white badge, black digital watch, dark jeans. \\\nHe wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and its bottom edge \\\nsits level on his shoulders as in images 4-5; pixel face on the front, plain orange paper sides and back, grey stepped top \\\nwith the little hook. He has just stepped out of the door under an open black umbrella and walks away from us, seen from behind at about three metres: the plain orange back of the box head under the umbrella, his thin frame, the black backpack.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796669431,
+    "id": "01a251d7-dde1-7e20-bca5-c1204a692245",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a251d7-dde1-7e20-bca5-c1204a692245",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796669487,
+    "created_at": 1796669431,
+    "data": [
+      {
+        "b64_json": "<4662436 chars, omitted>"
+      }
+    ],
+    "id": "01a251d7-dde1-7e20-bca5-c1204a692245",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 38075
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base6-door-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
