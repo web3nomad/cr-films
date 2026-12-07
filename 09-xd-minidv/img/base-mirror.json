@@ -1,0 +1,45 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from an early-2000s MiniDV home video, filmed handheld by a friend: soft focus, gentle digital noise, \\\nslightly blown practical highlights, low dynamic range, muted colour, a candid intimate cinematic feel. 16:9. No text overlay. Scene: the narrow entryway of an old Beijing apartment on a rainy night, warm tungsten light from a bare bulb, a wooden door, deep green painted wall, a dark window streaked with rain. A few hacker traces, nothing cluttered: the door is covered in faded tech stickers (a Linux penguin, an old Debian swirl), a coil of blue network cable hangs on a hook, and through a half-open doorway a CRT glows with a green text terminal beside a whiteboard full of scribbled diagrams. He wears a big rigid crumpled-orange-paper box head that covers his whole head and neck and sits level on his \\\nshoulders, exactly as in images 1-4: pixel face printed on the front (X left eye, green pixel right eye in a black square, \\\npixel smile, a darker orange strip on the right), plain orange paper on the sides and back, a grey stepped top with a small hook. He is a young computer geek in Beijing around 2002: a faded grey zip hoodie over a plaid flannel shirt, a conference \\\nlanyard with a badge, a black digital watch, dark jeans, worn canvas sneakers, a black laptop backpack. Composition: an over-the-shoulder shot from right behind him. He faces a plain wall mirror and zips up his hoodie. In the right foreground, close to the lens and soft, is the plain orange back of his box head and his shoulder. In the mirror on the left we see him from the front: the pixel face looking back, the hoodie, the lanyard. The reflection matches him exactly.",
+    "image": [
+      "<1124198 chars, omitted>",
+      "<1035198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<1296746 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796667453,
+    "id": "01a251b9-ae2b-76e0-a76b-acbf0b1a3362",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a251b9-ae2b-76e0-a76b-acbf0b1a3362",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796667498,
+    "created_at": 1796667453,
+    "data": [
+      {
+        "b64_json": "<4816556 chars, omitted>"
+      }
+    ],
+    "id": "01a251b9-ae2b-76e0-a76b-acbf0b1a3362",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 31488
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base-mirror-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from an early-2000s MiniDV home video, filmed handheld by a friend: soft focus, gentle digital noise, \\\nslightly blown practical highlights, low dynamic range, muted colour, a candid intimate cinematic feel. 16:9. No text overlay. Scene: looking out from the open doorway of an old six-storey Beijing apartment block at night in heavy rain. Cold blue-grey light, the rain falling in visible sheets, wet concrete reflecting a white street lamp, a row of parked bicycles under a tin shelter, a red Xiali taxi parked by the kerb, a small corner shop with a lit Chinese sign, brick walls. The doorframe edges the left and right of the frame. He wears a big rigid crumpled-orange-paper box head that covers his whole head and neck and sits level on his \\\nshoulders, exactly as in images 1-4: pixel face printed on the front (X left eye, green pixel right eye in a black square, \\\npixel smile, a darker orange strip on the right), plain orange paper on the sides and back, a grey stepped top with a small hook. He is a young computer geek in Beijing around 2002: a faded grey zip hoodie over a plaid flannel shirt, a conference \\\nlanyard with a badge, a black digital watch, dark jeans, worn canvas sneakers, a black laptop backpack. He has just stepped out under a black umbrella, seen from behind at a few metres: the plain orange back of the box head under the umbrella, his backpack, rain bouncing off the umbrella.",
+    "image": [
+      "<1124198 chars, omitted>",
+      "<1035198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<1296746 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796667453,
+    "id": "01a251b9-af75-7b80-979e-7b757d99f45b",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a251b9-af75-7b80-979e-7b757d99f45b",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796667512,
+    "created_at": 1796667453,
+    "data": [
+      {
+        "b64_json": "<5193564 chars, omitted>"
+      }
+    ],
+    "id": "01a251b9-af75-7b80-979e-7b757d99f45b",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 31294
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base-street-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

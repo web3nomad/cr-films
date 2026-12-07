@@ -39,19 +39,19 @@
     "aspect_ratio": "16:9"
   },
   "submit": {
-    "created_at": 1796575549,
-    "id": "01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "created_at": 1796667574,
+    "id": "01a251bb-8a89-70f0-b199-a9b2809f5e16",
     "model": "doubao-seedance-2-5-260628",
-    "poll_url": "/unified/v1/tasks/01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "poll_url": "/unified/v1/tasks/01a251bb-8a89-70f0-b199-a9b2809f5e16",
     "status": "pending"
   },
   "final": {
-    "completed_at": 1796575795,
-    "created_at": 1796575549,
+    "completed_at": 1796667804,
+    "created_at": 1796667574,
     "data": [
       {
         "aspect_ratio": "16:9",
-        "duration": 15.042,
+        "duration": 15.072,
         "fps": 24,
         "has_audio": true,
         "height": 720,
@@ -61,7 +61,7 @@
         "width": 1280
       }
     ],
-    "id": "01a24c3f-58cf-7f81-82fe-8878c5f5c186",
+    "id": "01a251bb-8a89-70f0-b199-a9b2809f5e16",
     "model": "doubao-seedance-2-5-260628",
     "status": "completed",
     "usage": {
@@ -88,7 +88,7 @@
       }
     ],
     "format": {
-      "duration": "15.041667"
+      "duration": "15.072000"
     }
   }
 }

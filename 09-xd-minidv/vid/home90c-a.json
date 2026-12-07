@@ -39,15 +39,15 @@
     "aspect_ratio": "16:9"
   },
   "submit": {
-    "created_at": 1796575549,
-    "id": "01a24c3f-58cf-7f81-82fe-888fccb1c04b",
+    "created_at": 1796667574,
+    "id": "01a251bb-8a88-7483-9e12-13a85f518830",
     "model": "doubao-seedance-2-5-260628",
-    "poll_url": "/unified/v1/tasks/01a24c3f-58cf-7f81-82fe-888fccb1c04b",
+    "poll_url": "/unified/v1/tasks/01a251bb-8a88-7483-9e12-13a85f518830",
     "status": "pending"
   },
   "final": {
-    "completed_at": 1796575785,
-    "created_at": 1796575549,
+    "completed_at": 1796667804,
+    "created_at": 1796667574,
     "data": [
       {
         "aspect_ratio": "16:9",
@@ -61,7 +61,7 @@
         "width": 1280
       }
     ],
-    "id": "01a24c3f-58cf-7f81-82fe-888fccb1c04b",
+    "id": "01a251bb-8a88-7483-9e12-13a85f518830",
     "model": "doubao-seedance-2-5-260628",
     "status": "completed",
     "usage": {

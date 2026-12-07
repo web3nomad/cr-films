@@ -1,8 +1,13 @@
-// 09 XD MiniDV 试片：两段 15 秒，doubao-seedance-2-5 参考图生视频，每段一个提示词里写 4 个分镜（学小红书那条
-// "2000 年代 MiniDV 家用录像"：风格写成器材、人物写到细节、每个分镜一件小事、拍摄的人是片里的朋友、只有现场声）。
-//   node scripts/gen-video.mjs a|b       在 09-xd-minidv/ 下跑，输出 vid/<id>.mp4 和 .json
-// 参考图（S3 cr-film-refs/<UUID>/，UUID 见 refs.txt）：1 底图 img/base1-0.png（镜子前扶正头套，管画质、布景和人），
-//   2–4 定妆照第二版正面、背面、四分之三侧（characters/xd/cells/01、03、05），转身、背影时头套不走样。
+// 09 XD MiniDV 试片，第五版（12-08，从头重做）：两段 15 秒，doubao-seedance-2-5 参考图生视频，接起来像一个 30 秒不剪的长镜头。
+//   node scripts/gen-video.mjs a|b       在 09-xd-minidv/ 下跑，输出 vid/v5-<id>.mp4 和 .json
+//
+// 学参考片（小红书"2000 年代 MiniDV 家用录像"）的：一个手持长镜头不剪；朋友拿 DV 贴身跟拍；过肩照镜子开场；
+//   光从屋里暖黄 → 楼道冷绿日光灯 → 屋外蓝灰大雨；事情少、节奏慢；镜头停在楼门口，看他走进雨里、走远、回头挥手。
+// 两段在楼门口接：a 从镜子前跟到楼门口他撑开伞；b 镜头停在门口不动，看他走进雨里。
+// 头套规矩（第三版自检得来）：头套像头盔跟着胸口转、他不碰头套、不吃喝；镜子只在开场，镜像必须和真人一致。
+// 参考图（S3 cr-film-refs/<UUID>/，UUID 见 refs.txt）：1 这一段的底图（v5-mirror / v5-street），
+//   2–4 定妆照第二版正面、背面、四分之三侧（characters/xd/cells/01、03、05）。
+// 第一到第四版的提示词在 git 历史里（d0dbc1f、b141a7d）。
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -11,59 +16,59 @@ const HERE = path.resolve(import.meta.dirname, "..");
 const MAIN = path.join(process.env.HOME, "workspace/muse/cr-films");
 const UUID = readFileSync(path.join(HERE, "refs.txt"), "utf8").trim();
 const U = `https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/${UUID}`;
-const REFS = ["home90c-base", "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
+const refs = (base) => [base, "front", "back", "three-quarter"].map((f) => `${U}/${f}.png`);
 
-// 第二版（12-07）：XD 说第一版像韩国女孩的场景，要偏中式、90 年代计算机那种感觉，还在家里；人设是那个年代中国的
-//   "乔布斯、比尔·盖茨"——在家里写软件的年轻创业者。底图换成 img/base90-0.png（S3 上叫 home90-base.png）。
-const STYLE = "Late-1990s Chinese home camcorder tape: faded colours, video noise, soft focus, slight interlacing, colour "
-  + "bleeding, auto-exposure breathing, handheld and candid, filmed by his friend who is in the room with him. "
-  + "Real-world sound only, no music.";
-// 第三版（12-07）：XD 说头歪了、不合逻辑。自检出的毛病：头套和身子不同向（身子朝屏幕，脸朝镜头）、近景里头套歪着被肩膀顶起、
-//   扶头套时整只箱子转过去、墙上镜子里的像对不上、过肩镜头头套占满半个画面、暖壶倒水时变成电水壶。
-//   改法：底图换成侧坐、头套和身子同向（home90b-base.png）；去掉镜子和扶头套；不拍过肩近景；头套写成头盔，跟着胸口转。
-// 第四版（12-07）：XD 说故事照第一版（门口收拾 → 拿伞出门 → 楼道试伞 → 走进雨里 → 走远 → 朋友喊，他回头挥手），
-//   只把场景换成 90 年代中国家里；结尾那句不要台湾腔的"路上小心"。底图 home90c-base.png：家门口收拾公文包。
-//   第三版自检出的头套规矩全保留（跟着胸口转、不碰头套、不吃喝、没有镜子、不拍过肩近景）。
-const CHAR = "The man is the one in image 1, a young software founder of that era, like a Chinese Bill Gates in his early days; "
-  + "images 2-4 show his head from the front, back and three-quarter view. He wears a big rigid crumpled-orange-paper box head "
-  + "covering his whole head and neck: pixel face printed on the front (X left eye, green pixel right eye in a black square, "
-  + "pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. White shirt, navy zip-up "
-  + "jacket, grey trousers, a black pager on his belt, a worn black briefcase.";
-const HEAD = "The box head is worn like a helmet and moves with his body: it always sits level and straight on his shoulders, "
-  + "never tilts, never slides, never floats, and always points where his chest points. We see the printed face only when his "
-  + "whole body faces the camera; from behind we see the plain orange back. The box never bends or changes shape and the "
-  + "printed face never moves. He never touches the box head, never eats or drinks. No mirrors anywhere. The camera stays at "
-  + "least two metres away and always shows his whole upper body.";
+const LOOK = "Early-2000s MiniDV home video, one continuous handheld take with no cuts, filmed by his friend who walks "
+  + "right behind him with the camcorder: soft focus, gentle digital noise, auto-exposure breathing as the light changes, "
+  + "slightly blown practical lights, muted colour, intimate and cinematic, slow unhurried pace. Real sound only, no music.";
+const MAN = "The man is the one in image 1; images 2-4 show his box head from the front, back and three-quarter view. "
+  + "A young computer geek in Beijing around 2002: faded grey zip hoodie over a plaid flannel shirt, a conference lanyard "
+  + "with a badge, a black digital watch, dark jeans, worn canvas sneakers, a black laptop backpack. He wears a big rigid "
+  + "crumpled-orange-paper box head covering his whole head and neck: pixel face printed on the front, plain orange paper on "
+  + "the sides and back, a grey stepped top with a small hook. The box head is worn like a helmet: level, straight, always "
+  + "pointing where his chest points, never bending or changing shape; the printed face never moves. He never touches it. "
+  + "It is a crisp cube of stiff card with sharp straight edges, the same size in every frame, and the grey stepped pixel top "
+  + "with its little hook is always on top of it, from behind too; it never turns into a soft paper bag.";
 
 const TAKES = {
-  // 屋里到楼道：门口收拾公文包 → 摘下门后的黑伞 → 开门进昏暗的楼道 → 在楼道里撑开伞试一下，收好往下走
-  a: `${STYLE} ${CHAR} ${HEAD} Scene: the entryway of an ordinary 1990s Chinese apartment on a rainy night, exactly as in image 1: `
-    + `wooden front door with a 1997 calendar, a black long umbrella on a hook, a shoe rack, a coat rack, and through the doorway `
-    + `the little room with his PC and CRT glowing blue. `
-    + `Shot 1: by the door he slips a floppy disk into his briefcase and snaps it shut. `
-    + `Shot 2: he turns back to the little room, switches off the green desk lamp; only the blue CRT glow remains. `
-    + `Shot 3: he takes the black umbrella off the hook behind the door. `
-    + `Shot 4: he opens the door into a dim concrete stairwell of an old Chinese residential building: a bare bulb, bicycles `
-    + `parked on the landing, a coal-briquette stack, hand-painted notices on the wall. Under the flickering bulb he pops the `
-    + `umbrella open once to test it, folds it again and goes down the stairs. `
-    + `Sound: rain on the window, the briefcase clasp, the lamp switch, the door creaking, footsteps echoing in the stairwell.`,
-  // 楼下到雨里：楼门口撑伞走进大雨 → 大院里走（自行车棚、路灯）→ 背影走远 → 朋友在楼门口喊，他回头挥手
-  b: `${STYLE} ${CHAR} ${HEAD} Scene: the courtyard of an old 1990s Chinese residential compound at night in heavy rain: `
-    + `five-storey brick apartment blocks, a covered bicycle shed full of bicycles, a yellow street lamp, wet concrete with `
-    + `puddles, a small corner shop with a lit sign. `
-    + `Shot 1: at the building entrance he opens the black umbrella and steps out into the pouring rain, briefcase in hand. `
-    + `Shot 2: side view, he walks past the bicycle shed, rain drumming on the umbrella. `
-    + `Shot 3: from behind, his back slowly grows smaller across the wet courtyard under the street lamp. `
-    + `Shot 4: the friend, still filming from the building entrance, shouts in a Beijing accent "慢点儿啊！"; far away he turns `
-    + `his whole body around and waves back with the briefcase hand. `
-    + `Sound: heavy rain, rain on the umbrella, footsteps in puddles, a bicycle bell far away, the friend's voice close to the mic.`,
+  // 屋里 → 楼道 → 楼门口：镜子前拉拉链、理工牌 → 看表 → 摘下门边的伞、开门 → 冷绿日光灯楼道下楼 → 楼门口撑开伞（b 从这里接）
+  a: {
+    base: "v5-mirror", prompt: `${LOOK} ${MAN} `
+      + "It starts exactly as image 1: warm tungsten entryway of an old Beijing apartment on a rainy night, over his shoulder, "
+      + "the soft plain orange back of the box head in the foreground and his front reflected in the wall mirror. The "
+      + "reflection always matches him exactly. "
+      + "He zips the hoodie up to the collar and straightens the lanyard badge, looking at himself for a moment. "
+      + "He glances down at his digital watch. "
+      + "He takes a folded black umbrella from the hook by the stickered door and opens the door; the camera follows close "
+      + "behind him at about two metres, always showing the whole box head with its grey stepped top and his shoulders. "
+      + "Into a dim stairwell of an old Beijing apartment block lit by a flickering cold-green fluorescent tube: painted green "
+      + "lower walls, small ads stencilled on the plaster, a bicycle on the landing. He walks down the stairs, the camera "
+      + "following. "
+      + "At the bottom the building door is open onto heavy night rain; he stops in the doorway and pops the black umbrella open. "
+      + "Sound: rain on the window, a zipper, keys, the door creaking, footsteps echoing in the stairwell, the fluorescent hum, "
+      + "the rain getting louder, the umbrella snapping open.",
+  },
+  // 楼门口不动：他走进大雨 → 背影穿过院子越走越远 → 朋友在门口喊"慢点儿啊！" → 他远远地整个人转过来挥手
+  b: {
+    base: "v5-street", prompt: `${LOOK} ${MAN} `
+      + "It starts exactly as image 1: the friend stands still in the doorway of the old Beijing apartment block, filming out "
+      + "into the heavy night rain, cold blue-grey light, a white street lamp, a bicycle shelter, a red taxi, a lit corner shop. "
+      + "The camera stays in the doorway the whole time, only gently handheld. "
+      + "He walks away under the black umbrella, rain drumming on it, splashing through puddles past the bicycle shelter. "
+      + "His back slowly grows small in the rain. "
+      + "The friend calls out in a Beijing accent, close to the camcorder mic: \"慢点儿啊！\" "
+      + "Far away he stops, turns his whole body around to face the camera, and waves once with his free hand, then turns and "
+      + "walks on. "
+      + "Sound: heavy rain, rain on the umbrella, footsteps in puddles, a taxi passing with a hiss of tyres, the friend's voice.",
+  },
 };
 
 const id = process.argv[2];
-if (!TAKES[id]) throw new Error(`id 是 ${Object.keys(TAKES).join(" / ")} 之一`);
+const t = TAKES[id];
+if (!t) throw new Error(`id 是 ${Object.keys(TAKES).join(" / ")} 之一`);
 const out = execFileSync(path.join(MAIN, "03-ghost-mv/bin/cr-video"), [
   "--model", "doubao-seedance-2-5-260628", "--duration", "15", "--aspect-ratio", "16:9",
-  "--out", path.join(HERE, "vid"), "--name", `home90c-${id}`,
-  ...REFS.flatMap((r) => ["--reference-image", r]), "--prompt", TAKES[id],
+  "--out", path.join(HERE, "vid"), "--name", `v5-${id}${process.argv[3] ?? ""}`,
+  ...refs(t.base).flatMap((r) => ["--reference-image", r]), "--prompt", t.prompt,
 ], { encoding: "utf8" });
 console.log(out.trim().split("\n").at(-1));

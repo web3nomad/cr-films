@@ -1,0 +1,94 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Early-2000s MiniDV home video, one continuous handheld take with no cuts, filmed by his friend who walks right behind him with the camcorder: soft focus, gentle digital noise, auto-exposure breathing as the light changes, slightly blown practical lights, muted colour, intimate and cinematic, slow unhurried pace. Real sound only, no music. The man is the one in image 1; images 2-4 show his box head from the front, back and three-quarter view. A young computer geek in Beijing around 2002: faded grey zip hoodie over a plaid flannel shirt, a conference lanyard with a badge, a black digital watch, dark jeans, worn canvas sneakers, a black laptop backpack. He wears a big rigid crumpled-orange-paper box head covering his whole head and neck: pixel face printed on the front, plain orange paper on the sides and back, a grey stepped top with a small hook. The box head is worn like a helmet: level, straight, always pointing where his chest points, never bending or changing shape; the printed face never moves. He never touches it. It starts exactly as image 1: the friend stands still in the doorway of the old Beijing apartment block, filming out into the heavy night rain, cold blue-grey light, a white street lamp, a bicycle shelter, a red taxi, a lit corner shop. The camera stays in the doorway the whole time, only gently handheld. He walks away under the black umbrella, rain drumming on it, splashing through puddles past the bicycle shelter. His back slowly grows small in the rain. The friend calls out in a Beijing accent, close to the camcorder mic: \"慢点儿啊！\" Far away he stops, turns his whole body around to face the camera, and waves once with his free hand, then turns and walks on. Sound: heavy rain, rain on the umbrella, footsteps in puddles, a taxi passing with a hiss of tyres, the friend's voice."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/v5-street.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/back.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 15,
+    "aspect_ratio": "16:9"
+  },
+  "submit": {
+    "created_at": 1796667847,
+    "id": "01a251bf-b1a8-7e83-a00e-3bc50792345e",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a251bf-b1a8-7e83-a00e-3bc50792345e",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796668082,
+    "created_at": 1796667847,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 15.072,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "<expired media url removed>",
+        "width": 1280
+      }
+    ],
+    "id": "01a251bf-b1a8-7e83-a00e-3bc50792345e",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 15000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.072000"
+    }
+  }
+}
