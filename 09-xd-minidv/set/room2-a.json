@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the room to keep: the same layout, the same machines and objects in the same places, the same camera position. Change only the walls and the light. Image 2 is only a reference for image quality and light; copy nothing else from it. The walls are an old but well-kept painted room: deep green lower half, warm off-white upper half, a little worn, clean, no stains, no mould, no peeling. The room is lived in and loved, a busy mess of someone's work, not abandoned. Warm tungsten light: the enamel desk lamp and a bare bulb fill the room with warm light, the amber panel lamps glow, the oscilloscope trace is soft green, the window is cool blue pre-dawn with rain on the glass. Shot like a real early-2000s consumer camcorder home video with the little on-camera light on: flat, bright enough to see everything, true everyday colours, clean but slightly soft, not graded, not moody. 16:9. No people. No text, no logos, no brand names.",
+    "image": [
+      "<4713702 chars, omitted>",
+      "<1099734 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796764957,
+    "id": "01a25789-7a54-7730-b113-632ce97850e6",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25789-7a54-7730-b113-632ce97850e6",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796764998,
+    "created_at": 1796764957,
+    "data": [
+      {
+        "b64_json": "<4780232 chars, omitted>"
+      }
+    ],
+    "id": "01a25789-7a54-7730-b113-632ce97850e6",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15862
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room2-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

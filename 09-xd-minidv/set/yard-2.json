@@ -1,0 +1,41 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true everyday colours, clean but slightly soft video image, natural not graded, a candid intimate feel. 16:9. Image 1 is only a reference for this kind of image quality and light; do not copy anything in it. No people in the frame. No text, no logos, no brand names anywhere. View from just inside the open ground-floor door of an old six-storey brick apartment block in Beijing, before dawn, in a light drizzle. The door frame edges both sides of the picture. Outside, a wet courtyard of an old work-unit compound, the asphalt shining. About twenty-five metres away, straight ahead, stands another old six-storey brick block with enclosed balconies; all its windows are dark except one on the second floor, lit warm yellow. Halfway across the yard a single street lamp with a white light. To the left a long tin-roofed bicycle shelter full of old bicycles; poplar trees with white-painted trunks. A light drizzle, far lighter than in image 1: only a few fine silver threads where the street lamp lights them, the rest of the air clear and dark, the ground wet and shining.",
+    "image": "<593278 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796764874,
+    "id": "01a25788-36ab-77d0-95ae-d1ca486ef04d",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25788-36ab-77d0-95ae-d1ca486ef04d",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796764906,
+    "created_at": 1796764874,
+    "data": [
+      {
+        "b64_json": "<4471152 chars, omitted>",
+        "generation_id": "10ea16a7-d7da-40d0-b520-86354a6e6cf8"
+      }
+    ],
+    "id": "01a25788-36ab-77d0-95ae-d1ca486ef04d",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 8407
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard-2-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

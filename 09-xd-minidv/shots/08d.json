@@ -1,0 +1,48 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "<2540 chars, omitted>",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4596430 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796765505,
+    "id": "01a25791-d6de-7451-a84c-80dd20538232",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25791-d6de-7451-a84c-80dd20538232",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796765548,
+    "created_at": 1796765505,
+    "data": [
+      {
+        "b64_json": "<4311696 chars, omitted>"
+      }
+    ],
+    "id": "01a25791-d6de-7451-a84c-80dd20538232",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 51078
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots/08d-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
