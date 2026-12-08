@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his friend with the little on-camera light on: true everyday colours, clean but slightly soft video image, natural not graded. 16:9. No text. Image 6 is a frame from another home video: copy only its camera position, framing, shot size, lens feel and lighting. Do not copy the person, her clothes, hair or jewellery. The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, a faded light-blue washed denim jacket, slightly loose on his thin frame, over a plain white T-shirt with a tiny green pixel terminal-prompt print, a conference lanyard with a white badge, a black digital watch, dark jeans, white canvas sneakers, a black laptop backpack covered in small tech stickers. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests level on his shoulders, pixel face on the front (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back, grey stepped pixel top with a little hook. Its edges stay crisp and straight. The place: the narrow entryway of an old Beijing apartment around 2002, before dawn on a rainy day. Warm bare bulb, a mirror with a varnished wooden frame on a deep green painted wall, a wooden door with a few faded tech stickers (a Linux penguin), a dark window beaded with raindrops, a wooden umbrella stand with a folded black umbrella. The friend has moved in: a close-up of his reflection in the mirror, framed like the face close-up in image 6. The box face fills the upper middle of the frame: the crumpled orange paper texture, every fold catching the warm bulb, the little green pixel eye glinting, the grey stepped top with its hook. Below it the hoodie collar, the lanyard and a white earphone cable. The wooden mirror frame at one edge, the rain-beaded window soft behind.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<994954 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796728065,
+    "id": "01a25556-8c00-7271-b183-61db6a45410d",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25556-8c00-7271-b183-61db6a45410d",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796728132,
+    "created_at": 1796728065,
+    "data": [
+      {
+        "b64_json": "<4691124 chars, omitted>"
+      }
+    ],
+    "id": "01a25556-8c00-7271-b183-61db6a45410d",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 43150
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/board/03d-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

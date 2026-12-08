@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his friend with the little on-camera light on: true everyday colours, clean but slightly soft video image, natural not graded. 16:9. No text. Image 6 is a frame from another home video: copy only its camera position, framing, shot size, lens feel and lighting. Do not copy the person, her clothes, hair or jewellery. The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, a faded light-blue washed denim jacket, slightly loose on his thin frame, over a plain white T-shirt with a tiny green pixel terminal-prompt print, a conference lanyard with a white badge, a black digital watch, dark jeans, white canvas sneakers, a black laptop backpack covered in small tech stickers. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests level on his shoulders, pixel face on the front (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back, grey stepped pixel top with a little hook. Its edges stay crisp and straight. The place: the narrow entryway of an old Beijing apartment around 2002, before dawn on a rainy day. Warm bare bulb, a mirror with a varnished wooden frame on a deep green painted wall, a wooden door with a few faded tech stickers (a Linux penguin), a dark window beaded with raindrops, a wooden umbrella stand with a folded black umbrella. Close shot, as in image 6: he has turned from the mirror toward the door, his whole body turning, so we see the box head in three-quarter profile, the plain orange side and the grey stepped top, his shoulder and the hoodie hood. His chest and the box face the same way. The rainy window glows softly behind him.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<704702 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796728064,
+    "id": "01a25556-891f-7c03-9a30-0b3bb9f99c52",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25556-891f-7c03-9a30-0b3bb9f99c52",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796728130,
+    "created_at": 1796728064,
+    "data": [
+      {
+        "b64_json": "<4459848 chars, omitted>"
+      }
+    ],
+    "id": "01a25556-891f-7c03-9a30-0b3bb9f99c52",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 43050
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/board/04d-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
