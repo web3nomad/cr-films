@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. He wears a big rigid orange paper box head with a grey stepped pixel top. It sits level on his shoulders like a helmet, never tilts, never bends, keeps its sharp straight edges, and always faces exactly where his chest faces. His hands never touch it. He walks steadily down the stairs away from the camera, step by step, the umbrella in his hand; the yellow cable pays out from the coil on his shoulder and lies down on the steps behind him. The camera follows a few steps behind. He does not look back. The thick bright yellow cable stays one unbroken line. Sound: only the room or the rain, no music, no speech, no voices. Footsteps echoing in the stairwell, the fluorescent hum."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4355558 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 5
+  },
+  "submit": {
+    "created_at": 1796823221,
+    "id": "01a25b02-84c7-7de3-8e13-cda5781c811a",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-84c7-7de3-8e13-cda5781c811a",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823365,
+    "created_at": 1796823221,
+    "data": [
+      {
+        "duration": 5,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-84c7-7de3-8e13-cda5781c811a",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 250000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "5.167000"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. He finishes buttoning the denim jacket in the mirror, top button last, then straightens the collar with both hands and stands still for a beat, looking at himself. The camera stays over his shoulder. Sound: only the room or the rain, no music, no speech, no voices. Light rain on the window."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<3937258 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 5
+  },
+  "submit": {
+    "created_at": 1796823219,
+    "id": "01a25b02-7d86-72a0-8263-a32c910abe2c",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-7d86-72a0-8263-a32c910abe2c",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823354,
+    "created_at": 1796823219,
+    "data": [
+      {
+        "duration": 5,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-7d86-72a0-8263-a32c910abe2c",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 250000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "5.167000"
+    }
+  }
+}

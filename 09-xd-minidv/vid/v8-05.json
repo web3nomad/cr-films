@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. Nobody is in the room. Everything is still except the yellow cable on the floor, which slides slowly and steadily toward the open door, being pulled from outside, and the green oscilloscope trace moving. The amber lamps glow. The thick bright yellow cable stays one unbroken line. Sound: only the room or the rain, no music, no speech, no voices. The hum of the machines, distant footsteps going down stairs."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4773282 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 4
+  },
+  "submit": {
+    "created_at": 1796823220,
+    "id": "01a25b02-8063-7651-bf15-dd47b0407aca",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-8063-7651-bf15-dd47b0407aca",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823365,
+    "created_at": 1796823220,
+    "data": [
+      {
+        "duration": 4,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-8063-7651-bf15-dd47b0407aca",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 200000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "4.458333"
+    }
+  }
+}

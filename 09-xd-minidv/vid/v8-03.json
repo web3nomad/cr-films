@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. He stands still in front of the mirror with the yellow coil on his shoulder and looks at himself. A long pause. Then he gives one small, slow nod to himself, the whole box head and body dipping together, and settles the coil higher on his shoulder. The thick bright yellow cable stays one unbroken line. Sound: only the room or the rain, no music, no speech, no voices. The hum of the machines."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4410438 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 5
+  },
+  "submit": {
+    "created_at": 1796823219,
+    "id": "01a25b02-7ebe-7322-abf5-8f5f1d2ee2e3",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-7ebe-7322-abf5-8f5f1d2ee2e3",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823354,
+    "created_at": 1796823219,
+    "data": [
+      {
+        "duration": 5,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-7ebe-7322-abf5-8f5f1d2ee2e3",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 250000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "5.167000"
+    }
+  }
+}

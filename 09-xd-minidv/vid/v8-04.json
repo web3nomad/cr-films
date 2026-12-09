@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. His hand lifts the folded black umbrella out of the wooden stand while his sneakers step on toward the door; the yellow cable slides across the floor after him. The camera stays low. The thick bright yellow cable stays one unbroken line. Sound: only the room or the rain, no music, no speech, no voices. Footsteps on the wooden floor."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4254350 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 4
+  },
+  "submit": {
+    "created_at": 1796823219,
+    "id": "01a25b02-7ea9-76b3-807d-cf0c63ccc449",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-7ea9-76b3-807d-cf0c63ccc449",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823343,
+    "created_at": 1796823219,
+    "data": [
+      {
+        "duration": 4,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-7ea9-76b3-807d-cf0c63ccc449",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 200000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "4.458333"
+    }
+  }
+}
