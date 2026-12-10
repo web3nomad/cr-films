@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his roommate on an early-2000s consumer camcorder: natural colours, gentle handheld sway, one continuous shot, no cuts. Real, unhurried. He wears a big rigid orange paper box head with a grey stepped pixel top. It sits level on his shoulders like a helmet, never tilts, never bends, keeps its sharp straight edges, and always faces exactly where his chest faces. When he turns, his whole body turns with it. His hands never touch it. He keeps walking away across the wet courtyard in his white T-shirt, the wrapped bundle under one arm, waving his raised hand back over his shoulder a few times without turning round, then lowering it and walking on toward the far building. The camera stays in the doorway. Fine drizzle only. No speech, no voices, no music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4642354 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 6
+  },
+  "submit": {
+    "created_at": 1796915676,
+    "id": "01a26085-4111-7b92-bdf5-394b85cf69a5",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a26085-4111-7b92-bdf5-394b85cf69a5",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796915839,
+    "created_at": 1796915676,
+    "data": [
+      {
+        "duration": 6,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a26085-4111-7b92-bdf5-394b85cf69a5",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 300000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "6.583333"
+    }
+  }
+}

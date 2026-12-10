@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his roommate on an early-2000s consumer camcorder: natural colours, gentle handheld sway, one continuous shot, no cuts. Real, unhurried. He wears a big rigid orange paper box head with a grey stepped pixel top. It sits level on his shoulders like a helmet, never tilts, never bends, keeps its sharp straight edges, and always faces exactly where his chest faces. When he turns, his whole body turns with it. His hands never touch it. Still holding his palm up to block the lens, he steps sideways out of the shot, a little embarrassed; the camera follows him playfully and he turns his whole body away toward the mirror, waving the camera off with one hand, and goes back to buttoning the jacket. No speech, no voices, no music."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4512498 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 5
+  },
+  "submit": {
+    "created_at": 1796915677,
+    "id": "01a26085-418c-7ae1-916e-5e1812ddc6e4",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a26085-418c-7ae1-916e-5e1812ddc6e4",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796915839,
+    "created_at": 1796915677,
+    "data": [
+      {
+        "duration": 5,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a26085-418c-7ae1-916e-5e1812ddc6e4",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 250000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "5.167000"
+    }
+  }
+}
