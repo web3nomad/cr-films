@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his roommate who just bought the camera: true everyday colours, clean but slightly soft video image, natural not graded, candid and a little playful. 16:9. No text, no logos, no brand names anywhere.  The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, in a plain white T-shirt with a tiny green pixel terminal-prompt print, a lanyard with a plain white badge, a black digital watch, dark jeans, white canvas sneakers. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests level on his shoulders, pixel face on the front only (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back with no face, a grey stepped pixel top with a little hook. It is a rigid cube of stiff card with crisp straight edges, never a soft paper bag, and it always faces exactly where his chest faces. Image 6 is the room: keep it exactly, the same desk under the rainy window, the bookshelf, the bed, the mess of network cables, the mirror by the door. Soft grey rainy morning light from the window and the warm desk lamp. Over the T-shirt he wears a faded light-blue washed denim jacket, slightly loose on him. The computer is a plain beige desktop tower case from around 2000, about 45 cm tall, no logos. At the desk under the window: the beige computer tower stands on the desk with its cables already unplugged and neatly coiled beside it. He bends and lifts the tower in both arms, hugging it against his chest, a little heavy. His chest and the box head both face the tower and the desk. Seen from the side at a slight angle, medium shot, the rainy window behind him.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4507398 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796894135,
+    "id": "01a25f3c-955f-7922-b384-e54a19d5ffe4",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25f3c-955f-7922-b384-e54a19d5ffe4",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796894205,
+    "created_at": 1796894135,
+    "data": [
+      {
+        "b64_json": "<4461400 chars, omitted>"
+      }
+    ],
+    "id": "01a25f3c-955f-7922-b384-e54a19d5ffe4",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 45990
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots9/02-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

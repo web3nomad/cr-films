@@ -52,7 +52,32 @@ Warm tungsten light: the enamel desk lamp and a bare bulb fill the room with war
 oscilloscope trace is soft green, the window is cool blue pre-dawn with rain on the glass. Shot like a real early-2000s \
 consumer camcorder home video with the little on-camera light on: flat, bright enough to see everything, true everyday \
 colours, clean but slightly soft, not graded, not moody. 16:9. No people. No text, no logos, no brand names." ;;
-*) echo "room、room2 或 yard"; exit 2 ;;
+# ---- 第九版（XD 12-10 定的故事）：室友拿新买的 DV 拍他第一天去自己公司上班。他把家里那台电脑抱去当公司第一台服务器；
+#   出门下小雨，他脱外套裹住机箱冒雨走；室友喊"伞！"，他头也不回摆摆手。年代是 2000 年前后，早上。
+# room9：2000 年前后北京合租屋里的 nerd 房间（XD 要的"乱糟糟、很多线"保留，但年代从 PDP 改到 2000，和故事对上）。
+#   书桌上那台米色机箱是主角，线已经拔下来卷好放在旁边。不发霉，有人好好住着。
+room9) REF="$HERE/board/ref/01.png"
+  PROMPT="$LOOK An empty shot of a small cluttered bedroom in an old Beijing apartment block around the year 2000, shared \
+by two young men, on a grey rainy morning: the room of a computer nerd. A wooden desk under the window, and on it a beige \
+desktop computer tower standing on its own, all its cables already unplugged and neatly coiled beside it, ready to be \
+carried away. Around it the happy mess of a hardware nerd: a big beige CRT monitor, a second computer case open on the \
+floor with its side panel off, a small network hub with green blinking lights, coils of grey network cable with clear \
+plastic plugs, ribbon cables, a screwdriver set, spindles of blank CDs, a stack of thick computer books, a soldering iron, \
+an enamel mug, a bowl of instant noodles. Cables everywhere but each one going somewhere: along the walls, over the \
+bookshelf, taped to the floor. A narrow bed with a rumpled blanket. The lower half of the walls painted deep green, the \
+upper half off-white, old but clean and well kept, no stains, no mould. Rain on the window, soft grey daylight from it, and \
+a warm desk lamp on. By the wooden door a mirror with a wooden frame on the wall and a folded black umbrella leaning below \
+it. Lived in and loved, not abandoned." ;;
+# yard9：保留 yard-1 的院子布局，时间改成阴雨天早上七点多。
+yard9) REF="$HERE/set/yard-1-0.png"; REF2="$HERE/board/ref/08.png"
+  PROMPT="Image 1 is the place to keep: the same view from inside the open ground-floor door, the same courtyard, the same \
+bicycle shelter, trees, street lamp and the same building opposite, the same camera position. Change only the time and \
+the weather: now it is a grey overcast morning a little after seven, in a light drizzle. Soft even daylight, the street \
+lamp off, the windows of the building opposite dark or faintly lit, the wet asphalt reflecting the pale sky, a few \
+puddles. Only fine drizzle: barely visible thin streaks, no heavy rain, no splashes. Image 2 is only a reference for image \
+quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, \
+clean but slightly soft, not graded, not moody. 16:9. No people. No text, no logos, no brand names." ;;
+*) echo "room、room2、room9、yard 或 yard9"; exit 2 ;;
 esac
 
 P=$(printf '%s' "$PROMPT" | perl -0pe 's/\\\n//g')   # 单引号里的续行符会原样留下，去掉

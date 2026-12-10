@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the place to keep: the same view from inside the open ground-floor door, the same courtyard, the same bicycle shelter, trees, street lamp and the same building opposite, the same camera position. Change only the time and the weather: now it is a grey overcast morning a little after seven, in a light drizzle. Soft even daylight, the street lamp off, the windows of the building opposite dark or faintly lit, the wet asphalt reflecting the pale sky, a few puddles. Only fine drizzle: barely visible thin streaks, no heavy rain, no splashes. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded, not moody. 16:9. No people. No text, no logos, no brand names.",
+    "image": [
+      "<4596430 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796894013,
+    "id": "01a25f3a-b650-7c82-b70d-bb7ccbd03557",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25f3a-b650-7c82-b70d-bb7ccbd03557",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796894060,
+    "created_at": 1796894013,
+    "data": [
+      {
+        "b64_json": "<4913940 chars, omitted>"
+      }
+    ],
+    "id": "01a25f3a-b650-7c82-b70d-bb7ccbd03557",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15753
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard9-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-here = Path(__file__).resolve().parents[1] / "shots"
+import os
+here = Path(__file__).resolve().parents[1] / os.environ.get("SHOTS", "shots")   # 第九版：SHOTS=shots9
 out, shots = sys.argv[1], sys.argv[2:]
 W, H, G, C = 960, 540, 10, 2
 rows = (len(shots) + C - 1) // C
