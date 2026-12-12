@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the courtyard to keep: the same view from inside the door, the same layout and objects, the same camera position. Change only the colour and the light so it looks exactly like image 2, a frame from a real early-2000s consumer camcorder home video at night: copy its colour, light and image quality, nothing else from it (no rain, no umbrella, no person). It is night: the sky is simply black, not blue. The light comes from the bulb over the gate, the neighbours windows and a little from the small light on the camcorder: the snow near the camera is lit bright white, neutral, not blue, not purple; further away the courtyard falls into plain darkness. The bulb clips to white with a small glow. True everyday colours, the gate its real red, the bricks grey. No colour grading, no teal and orange, no blue filter. Light snow falling, a few flakes lit white near the camera. Slightly soft video image. One single frame. 16:9. No people. No logos, no brand names.",
+    "image": [
+      "<4430406 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797099903,
+    "id": "01a26b80-5b7e-7ee1-9a77-0060dcf3ea1f",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b80-5b7e-7ee1-9a77-0060dcf3ea1f",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797099947,
+    "created_at": 1797099903,
+    "data": [
+      {
+        "b64_json": "<4108732 chars, omitted>"
+      }
+    ],
+    "id": "01a26b80-5b7e-7ee1-9a77-0060dcf3ea1f",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15869
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard13-b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

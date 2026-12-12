@@ -153,6 +153,28 @@ on the ground with a few ordinary footprints and a bicycle track, light snow fal
 moody, not cold-blue. Add nothing: no decorations, no lanterns, no people. Image 2 is only a reference for image quality; \
 copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but \
 slightly soft, not graded. One single frame. 16:9. No people. No logos, no brand names." ;;
+# ---- 第十版第四轮（XD 12-13）："颜色都不大好，所有图"。原因：flare 出的是 AI 爱用的电影调色（屋里橙黄、屋外蓝紫、暗部发灰）。
+#   原帖是机头小灯正面平光 + 自动白平衡：近处平、亮、颜色真、饱和；暗部纯黑；灯泡窗户直接冲白；天黑就是黑，不是蓝紫滤镜。
+#   room13 / yard13：拿 room12-a / yard12-a 当布局，原帖的帧当颜色和光的参考，不调色。
+room13) REF="$HERE/set/room12-a-0.png"; REF2="$HERE/board/ref/01.png"
+  PROMPT="Image 1 is the room to keep: the same layout, the same objects in the same places, the same camera position. \
+Change only the colour and the light so it looks exactly like image 2, a frame from a real early-2000s consumer \
+camcorder home video: copy its colour, light and image quality, nothing else from it. The light comes mostly from the \
+small light on top of the camcorder, straight from the camera position: near things are lit flat and bright, with true, \
+fairly saturated everyday colours, the wood brown, the walls plain off-white, the quilt its real blue. Automatic white \
+balance: neutral, no orange tint, no blue tint, no colour grading, no teal and orange. Shadows are plain dark, not grey, \
+not blue. The ceiling bulb and the window glare clip to white the way cheap video does. The window is simply dark night. \
+Slightly soft video image. One single frame. 16:9. No people. No mirror. No text, no logos, no brand names." ;;
+yard13) REF="$HERE/set/yard12-a-0.png"; REF2="$HERE/board/ref/08.png"
+  PROMPT="Image 1 is the courtyard to keep: the same view from inside the door, the same layout and objects, the same \
+camera position. Change only the colour and the light so it looks exactly like image 2, a frame from a real early-2000s \
+consumer camcorder home video at night: copy its colour, light and image quality, nothing else from it (no rain, no \
+umbrella, no person). It is night: the sky is simply black, not blue. The light comes from the bulb over the gate, the \
+neighbours windows and a little from the small light on the camcorder: the snow near the camera is lit bright white, \
+neutral, not blue, not purple; further away the courtyard falls into plain darkness. The bulb clips to white with a small \
+glow. True everyday colours, the gate its real red, the bricks grey. No colour grading, no teal and orange, no blue \
+filter. Light snow falling, a few flakes lit white near the camera. Slightly soft video image. One single frame. 16:9. \
+No people. No logos, no brand names." ;;
 *) echo "room、room2、room9、room10、yard、yard9 或 yard10"; exit 2 ;;
 esac
 

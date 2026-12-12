@@ -15,6 +15,8 @@
 # 第二轮查出来改的：k6 两个小孩贴着镜头咧嘴笑，像图库照片 → 改成四米外跑过来、抓拍；k2 吉他跑到门边、手里多了个东西 → 写明吉他不动、手空着。
 # 12-13 第三轮（后缀 o）：XD 说第二轮"不是这种热闹，不要这么显性、这么多人"，然后"正常一点"。
 #   景换 room12-a / yard12-a（第一轮布局，普通傍晚灯光，不装饰）；画面里只有他；不要小孩、大妈；结尾就是他转身挥手出门，不收在空镜上。
+#   k5o 站定正对镜头、直直举手招手，XD 说"有点儿傻"：改成边走出门边半转身、随手一扬。
+# 第四轮（后缀 p）：XD 说所有图颜色不好（AI 电影调色：橙黄配蓝紫、暗部发灰）。景换 room13-a / yard13-a（照原帖：机头灯平光、自动白平衡、不调色、天就是黑的）。
 #   活气交给声音和对话（室友问几点的车、带齐没、路上慢点），不放进画面。
 #   k2o 里冒出一把吉他：第二轮提示词留下的"吉他不动"把吉他带了回来，改成"没有吉他、什么都不加"。
 # 传给模型的图：1-3 本片定妆照（瘦 geek，身材衣服），4-5 头套定妆照，6 景（屋里 room10-a 或院子 yard10-a），有的再加 7 另一个景。
@@ -22,13 +24,14 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 MAIN="$HOME/workspace/muse/cr-films"
 GEEK="$HERE/cells"; BOX="$MAIN/characters/xd/cells"
-ROOMSET="$HERE/set/room12-a-0.png"; YARDSET="$HERE/set/yard12-a-0.png"
+ROOMSET="$HERE/set/room13-a-0.png"; YARDSET="$HERE/set/yard13-a-0.png"
 N="${1:?关键帧 k1-k6}"; NAME="$N${2:-}"
 mkdir -p "$HERE/shots10"
 
 LOOK='A single frame from a real early-2003 consumer camcorder home video, filmed handheld by his roommate who is trying \
 out a borrowed camera: true everyday colours, clean but slightly soft video image, natural, not graded, not moody, an \
-ordinary winter evening, nothing staged. One single frame, not a split screen. 16:9. No text, no logos, no brand names anywhere.'
+ordinary winter evening, nothing staged. Colour and light exactly as in image 6: lit flat from the small light on \
+the camcorder, automatic white balance, neutral true colours, plain dark shadows, no orange or blue tint, no grading. One single frame, not a split screen. 16:9. No text, no logos, no brand names anywhere.'
 MAN='The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, \
 in a faded light-blue washed denim jacket over a plain white T-shirt with a tiny green pixel terminal-prompt print, a \
 black digital watch, dark jeans, white canvas sneakers. He wears the big rigid crumpled-orange-paper box head of images \
@@ -42,9 +45,9 @@ COAT='Over the denim jacket he now wears a plain dark navy padded winter jacket,
 CASE='The suitcase is a plain dark-blue soft suitcase on two wheels with a pull-out handle, no logos.'
 ROOM='Image 6 is the room: keep it exactly, the desk and window on the left, the wooden door with the quilted dark-blue \
 cotton curtain on the back wall, the coat hook, the coal stove with its kettle, the bed edge in the foreground. The \
-computer monitor shows a plain blue desktop with a couple of grey windows. Ordinary evening light from the ceiling bulb \
-and the desk lamp, evenly lit, nothing dark, nothing moody. No decorations. No mirror anywhere.'
-YARD='Image 6 is the courtyard: keep it exactly, an ordinary winter evening just after dark, deep blue sky, the open red \
+computer monitor shows a plain blue desktop with a couple of grey windows. Lit flat and neutral by the camcorder light and the \
+ceiling bulb, true colours, nothing moody. No decorations. No mirror anywhere.'
+YARD='Image 6 is the courtyard: keep it exactly, an ordinary winter night, the sky simply black, the open red \
 gate straight ahead with the bulb above it, the lit neighbours windows, briquettes, covered cabbages, bicycle, the jujube \
 tree, thin snow on the ground, light snow falling. No decorations, no lanterns. Nobody else in the courtyard.'
 KIDS='Two neighbour children play in the courtyard: a boy of about eight in a bright red padded jacket and a girl of about \
@@ -76,10 +79,12 @@ and the cotton curtain at the sides of the picture as in image 6. He has walked 
 toward the gate, pulling the suitcase behind him on its wheels; two thin wheel tracks run back through the trodden snow to the doorway. Seen from behind, a little to the side: the back of the navy jacket, the plain \
 orange back of the box head with its grey top, no face. A few snowflakes on his shoulders and on top of the box head." ;;
 k5) SET="$YARDSET"; SHOT="$YARD $COAT $CASE The roommate still films from the open doorway. He has reached the open gate, \
-about eight metres away, standing under the bulb, and has turned his whole body round to face us: his chest and the \
-box head both face straight at the camera, the pixel face lit warm by the bulb above. His left hand holds the suitcase \
-handle; he lifts his right hand to shoulder height and gives one small wave, palm toward us. Ordinary, casual, the way you wave to a \
-friend. Nobody else in the courtyard. Snow falling between us. He is small in the frame." ;;
+about eight metres away, under the bulb, and is already stepping through it, pulling the suitcase. Without stopping he \
+turns his upper body three-quarters back toward us, chest and box head turning together, the pixel face half toward the \
+camera, and lifts his free right hand loosely to about head height, arm bent and relaxed, a quick offhand flick of the \
+hand, the way you wave goodbye to a roommate you will see again in two weeks. Caught mid-movement, a little motion blur \
+on the hand. Not posing, not standing square to the camera, not a stiff raised arm. Nobody else in the courtyard. Snow \
+falling between us. He is small in the frame." ;;
 k6) SET="$YARDSET"; SHOT="$YARD The roommate still films from the open doorway. He has just gone out through the gate: \
 it stands open and empty between the two red lanterns. $KIDS They are running across the courtyard toward the camera, still about four metres away, whole bodies in frame, \
 small in the picture, caught mid-step and a little motion-blurred, sparklers held out, looking at each other and \

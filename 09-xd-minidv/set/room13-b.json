@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the room to keep: the same layout, the same objects in the same places, the same camera position. Change only the colour and the light so it looks exactly like image 2, a frame from a real early-2000s consumer camcorder home video: copy its colour, light and image quality, nothing else from it. The light comes mostly from the small light on top of the camcorder, straight from the camera position: near things are lit flat and bright, with true, fairly saturated everyday colours, the wood brown, the walls plain off-white, the quilt its real blue. Automatic white balance: neutral, no orange tint, no blue tint, no colour grading, no teal and orange. Shadows are plain dark, not grey, not blue. The ceiling bulb and the window glare clip to white the way cheap video does. The window is simply dark night. Slightly soft video image. One single frame. 16:9. No people. No mirror. No text, no logos, no brand names.",
+    "image": [
+      "<4271590 chars, omitted>",
+      "<1099734 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797099904,
+    "id": "01a26b80-5de2-78f1-9633-3e5d99e48c14",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b80-5de2-78f1-9633-3e5d99e48c14",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797099951,
+    "created_at": 1797099904,
+    "data": [
+      {
+        "b64_json": "<4012760 chars, omitted>"
+      }
+    ],
+    "id": "01a26b80-5de2-78f1-9633-3e5d99e48c14",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15831
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room13-b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
