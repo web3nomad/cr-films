@@ -11,7 +11,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 MAIN="$HOME/workspace/muse/cr-films"
-REF2=""; WHICH="${1:?room、room2 或 yard}"; NAME="$WHICH${2:-}"
+REF2=""; WHICH="${1:?景名}"; NAME="$WHICH${2:-}"
 mkdir -p "$HERE/set"
 
 LOOK='A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true \
@@ -77,7 +77,34 @@ lamp off, the windows of the building opposite dark or faintly lit, the wet asph
 puddles. Only fine drizzle: barely visible thin streaks, no heavy rain, no splashes. Image 2 is only a reference for image \
 quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, \
 clean but slightly soft, not graded, not moody. 16:9. No people. No text, no logos, no brand names." ;;
-*) echo "room、room2、room9、yard 或 yard9"; exit 2 ;;
+# ---- 第十版（XD 12-11 定）：一镜到底。寒假前一晚，室友拿借来的 DV 试机，顺手拍下 XD 拎箱子出门赶火车。
+#   一条镜头从屋里跟到门口，所以屋门要直接开在院子里：住的是胡同大杂院的平房，不是楼房（楼房出门要下楼，一镜到底接不上）。
+#   头套规矩：屋里不放镜子。
+# room10：2003 年 1 月夜里，大杂院平房里两个人合住的屋，镜头在室友床上。右边是屋门，挂着厚棉门帘。地上摊着一只箱子。
+room10) REF="$HERE/board/ref/01.png"
+  PROMPT="$LOOK An empty shot of a small rented one-storey room in an old Beijing courtyard house (a hutong siheyuan), a \
+winter night in January 2003, shared by two young men, one of them a computer nerd. Seen from the corner of one bed, \
+looking across the room. Left: a wooden desk under a window with small square panes, the glass dark outside with a little \
+frost in the corners; on the desk a beige CRT monitor and a beige computer tower, a keyboard, a warm desk lamp switched \
+on, a stack of computer books, spindles of CDs, a small hub with green lights, a few coiled grey network cables. In the \
+middle of the floor an open, half-packed dark-blue soft suitcase on wheels lying flat, a few folded clothes in it. Right: \
+the old wooden door to the courtyard, its upper half small glass panes, with a heavy quilted dark-blue cotton door curtain \
+hanging in front of it, the Beijing winter kind. Beside the door a coat hook with a dark navy padded winter jacket and a \
+scarf. A small cast-iron coal stove with a tin chimney pipe running up and out, a kettle on it. Whitewashed walls, a little \
+worn but clean, an old calendar and a hand-drawn network diagram pinned up, a bare bulb on the ceiling. Warm tungsten \
+light, cosy and lived in. No mirror anywhere." ;;
+# yard10：从这间屋的门口往外看大杂院。雪夜，地上薄薄一层新雪，正前方七八米是院门。
+yard10) REF="$HERE/board/ref/08.png"
+  PROMPT="$LOOK View from just inside the open wooden door of a small one-storey room, looking out into an old Beijing \
+courtyard house (a hutong siheyuan) on a winter night in January 2003, light snow falling. The door frame and the edge \
+of a heavy quilted dark-blue cotton door curtain pushed aside edge the picture. Outside: a small brick-paved courtyard \
+under a thin fresh layer of snow, untouched, no footprints. Straight ahead, about eight metres away, the courtyard gate: \
+an old double wooden gate with worn red paint, standing open onto the dark hutong. A single warm bare bulb in a tin shade \
+above the gate lights the falling snow, big soft flakes drifting slowly, only a few. Along the left, grey brick walls and \
+the lit paper-and-glass windows of the neighbours, warm yellow; a stack of round coal briquettes under a sheet of plastic, \
+a pile of winter cabbages covered with an old quilt, an old bicycle with snow on its seat. On the right a bare jujube tree \
+with snow on its branches. Quiet, cold, beautiful. Only light snow, not a blizzard." ;;
+*) echo "room、room2、room9、room10、yard、yard9 或 yard10"; exit 2 ;;
 esac
 
 P=$(printf '%s' "$PROMPT" | perl -0pe 's/\\\n//g')   # 单引号里的续行符会原样留下，去掉

@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true everyday colours, clean but slightly soft video image, natural not graded, a candid intimate feel. 16:9. Image 1 is only a reference for this kind of image quality and light; do not copy anything in it. No people in the frame. No text, no logos, no brand names anywhere. An empty shot of a small rented one-storey room in an old Beijing courtyard house (a hutong siheyuan), a winter night in January 2003, shared by two young men, one of them a computer nerd. Seen from the corner of one bed, looking across the room. Left: a wooden desk under a window with small square panes, the glass dark outside with a little frost in the corners; on the desk a beige CRT monitor and a beige computer tower, a keyboard, a warm desk lamp switched on, a stack of computer books, spindles of CDs, a small hub with green lights, a few coiled grey network cables. In the middle of the floor an open, half-packed dark-blue soft suitcase on wheels lying flat, a few folded clothes in it. Right: the old wooden door to the courtyard, its upper half small glass panes, with a heavy quilted dark-blue cotton door curtain hanging in front of it, the Beijing winter kind. Beside the door a coat hook with a dark navy padded winter jacket and a scarf. A small cast-iron coal stove with a tin chimney pipe running up and out, a kettle on it. Whitewashed walls, a little worn but clean, an old calendar and a hand-drawn network diagram pinned up, a bare bulb on the ceiling. Warm tungsten light, cosy and lived in. No mirror anywhere.",
+    "image": "<1099734 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797088676,
+    "id": "01a26ad5-0a05-7ca2-bafc-235def459a29",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26ad5-0a05-7ca2-bafc-235def459a29",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797088736,
+    "created_at": 1797088676,
+    "data": [
+      {
+        "b64_json": "<4470732 chars, omitted>"
+      }
+    ],
+    "id": "01a26ad5-0a05-7ca2-bafc-235def459a29",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 8760
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room10-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

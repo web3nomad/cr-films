@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A single frame from a real early-2003 consumer camcorder home video, filmed handheld by his roommate who is trying out a borrowed camera: true everyday colours, clean but slightly soft video image, natural, not graded, not moody, candid and quiet. One single frame, not a split screen. 16:9. No text, no logos, no brand names anywhere.  Image 1 is the courtyard: keep it exactly, the brick-paved courtyard under thin fresh snow, the open red wooden gate straight ahead with the warm bulb above it, the lit neighbours windows, coal briquettes, covered cabbages, bicycle and the bare jujube tree. Light snow falling, a few big soft flakes lit by the bulb, not a blizzard. The roommate still films from the open doorway. The courtyard is empty again: he has gone out through the gate. Only his line of footprints and the two thin wheel tracks run through the fresh snow from the doorway to the open red gate and out into the dark hutong. Snow falling softly under the bulb. No people.",
+    "image": "<4539962 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797088794,
+    "id": "01a26ad6-d68f-7cd1-84b5-c5154dcf4b1a",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26ad6-d68f-7cd1-84b5-c5154dcf4b1a",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797088851,
+    "created_at": 1797088794,
+    "data": [
+      {
+        "b64_json": "<4300860 chars, omitted>"
+      }
+    ],
+    "id": "01a26ad6-d68f-7cd1-84b5-c5154dcf4b1a",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 11225
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots10/k6-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

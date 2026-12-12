@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true everyday colours, clean but slightly soft video image, natural not graded, a candid intimate feel. 16:9. Image 1 is only a reference for this kind of image quality and light; do not copy anything in it. No people in the frame. No text, no logos, no brand names anywhere. View from just inside the open wooden door of a small one-storey room, looking out into an old Beijing courtyard house (a hutong siheyuan) on a winter night in January 2003, light snow falling. The door frame and the edge of a heavy quilted dark-blue cotton door curtain pushed aside edge the picture. Outside: a small brick-paved courtyard under a thin fresh layer of snow, untouched, no footprints. Straight ahead, about eight metres away, the courtyard gate: an old double wooden gate with worn red paint, standing open onto the dark hutong. A single warm bare bulb in a tin shade above the gate lights the falling snow, big soft flakes drifting slowly, only a few. Along the left, grey brick walls and the lit paper-and-glass windows of the neighbours, warm yellow; a stack of round coal briquettes under a sheet of plastic, a pile of winter cabbages covered with an old quilt, an old bicycle with snow on its seat. On the right a bare jujube tree with snow on its branches. Quiet, cold, beautiful. Only light snow, not a blizzard.",
+    "image": "<593278 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797088676,
+    "id": "01a26ad5-08ac-7173-8b9a-85db360b162a",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26ad5-08ac-7173-8b9a-85db360b162a",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797088735,
+    "created_at": 1797088676,
+    "data": [
+      {
+        "b64_json": "<4539940 chars, omitted>"
+      }
+    ],
+    "id": "01a26ad5-08ac-7173-8b9a-85db360b162a",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 8604
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard10-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
