@@ -104,6 +104,36 @@ above the gate lights the falling snow, big soft flakes drifting slowly, only a 
 the lit paper-and-glass windows of the neighbours, warm yellow; a stack of round coal briquettes under a sheet of plastic, \
 a pile of winter cabbages covered with an old quilt, an old bicycle with snow on its seat. On the right a bare jujube tree \
 with snow on its branches. Quiet, cold, beautiful. Only light snow, not a blizzard." ;;
+# ---- 第十版改（XD 12-13）："不要故作深沉，不要阴沉沉、很沉重，太 AI 味；画面热闹一点"。
+#   第一轮的景是深夜、没人、冷蓝雪地、斑驳的墙，结尾还是空院子脚印，全是"沉"。改成腊月傍晚、快过年：亮、暖、颜色多、有人气。
+#   布局不动（拿 room10-a / yard10-a 当第 1 张图），只改气氛和摆设。人不放在空景里，放在关键帧里。
+room11) REF="$HERE/set/room10-a-0.png"; REF2="$HERE/board/ref/01.png"
+  PROMPT="Image 1 is the room to keep: the same layout and camera position, the desk and window on the left, the door \
+with the quilted cotton curtain on the back wall, the coat hook with the navy padded jacket, the coal stove with its \
+kettle, the bed edge in the foreground, the suitcase on the floor. Change the mood: make it bright, warm, colourful and \
+cheerful, a happy messy room of two young friends a few days before Chinese New Year, early evening. Clean freshly \
+whitewashed walls, no stains, no peeling, no grime. Bright even light, as from a ceiling lamp plus the little light on \
+the camcorder: everything clearly visible, no dark corners, no gloom. Add life and colour: a red paper-cut and a red \
+Chinese knot on the wall, colourful film and band posters, a string of small coloured fairy lights along the window, a \
+small TV on a cabinet showing a colourful variety show, a bag of oranges and a plate of sunflower seeds and candy on the \
+desk, a thermos with a flower pattern, a guitar leaning on the wall, bright quilts on the bed, a red plastic basin. The \
+computer monitor shows a colourful old pixel video game. The window is dusk blue with warm lights outside. Image 2 is \
+only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home \
+video: true everyday colours, clean but slightly soft, bright, not graded, not moody. One single frame. 16:9. No people. \
+No mirror. No text, no logos, no brand names." ;;
+yard11) REF="$HERE/set/yard10-a-0.png"; REF2="$HERE/board/ref/08.png"
+  PROMPT="Image 1 is the courtyard to keep: the same view from inside the room door, the same layout, the red gate \
+straight ahead, the neighbours windows on the left, the briquettes, the cabbages, the bicycle, the jujube tree on the \
+right, the same camera position. Change the mood: make it lively, warm and festive, an early evening a few days before \
+Chinese New Year, the sky still deep dusk blue, not black night. Light snow falling, a thin layer on the ground already \
+crossed by many footprints and bicycle tracks, an ordinary busy courtyard. Two big round red lanterns glowing on either \
+side of the gate, red spring couplet paper strips on the gate posts and on the neighbours doors (plain red, no readable \
+writing), strings of small coloured lights along the eaves, every window lit warm with shapes of people inside, steam \
+drifting from a kitchen window, a line of red chillies and corn hanging under the eave, a small snowman with a red scarf \
+by the tree, a red plastic basin, a child tricycle. Bright enough to see everything, warm light everywhere, cheerful, \
+not lonely, not gloomy. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real \
+early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded, not moody. One \
+single frame. 16:9. No people. No logos, no brand names." ;;
 *) echo "room、room2、room9、room10、yard、yard9 或 yard10"; exit 2 ;;
 esac
 

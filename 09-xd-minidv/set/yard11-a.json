@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the courtyard to keep: the same view from inside the room door, the same layout, the red gate straight ahead, the neighbours windows on the left, the briquettes, the cabbages, the bicycle, the jujube tree on the right, the same camera position. Change the mood: make it lively, warm and festive, an early evening a few days before Chinese New Year, the sky still deep dusk blue, not black night. Light snow falling, a thin layer on the ground already crossed by many footprints and bicycle tracks, an ordinary busy courtyard. Two big round red lanterns glowing on either side of the gate, red spring couplet paper strips on the gate posts and on the neighbours doors (plain red, no readable writing), strings of small coloured lights along the eaves, every window lit warm with shapes of people inside, steam drifting from a kitchen window, a line of red chillies and corn hanging under the eave, a small snowman with a red scarf by the tree, a red plastic basin, a child tricycle. Bright enough to see everything, warm light everywhere, cheerful, not lonely, not gloomy. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded, not moody. One single frame. 16:9. No people. No logos, no brand names.",
+    "image": [
+      "<4539962 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797093772,
+    "id": "01a26b22-c98a-7972-9cb1-bc02e148b898",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b22-c98a-7972-9cb1-bc02e148b898",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797093831,
+    "created_at": 1797093772,
+    "data": [
+      {
+        "b64_json": "<4899856 chars, omitted>"
+      }
+    ],
+    "id": "01a26b22-c98a-7972-9cb1-bc02e148b898",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 16115
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard11-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A single frame from a real early-2003 consumer camcorder home video, filmed handheld by his roommate who is trying out a borrowed camera: true everyday colours, clean but slightly soft video image, bright, natural, not graded, not moody, cheerful, warm and full of life, a happy evening a few days before Chinese New Year. One single frame, not a split screen. 16:9. No text, no logos, no brand names anywhere.  Image 1 is the courtyard: keep it exactly, early evening with a deep blue dusk sky, thin trodden snow on the ground, the open red gate straight ahead with two glowing red lanterns and red couplet strips, coloured lights along the eaves, the warm lit windows, briquettes, covered cabbages, bicycle, the snowman with the red scarf, the tricycle, the jujube tree. Light snow falling, a few soft flakes. Warm, festive, lively, not lonely. The roommate still films from the open doorway. He has just gone out through the gate: it stands open and empty between the two red lanterns. Two neighbour children play in the courtyard: a boy of about eight in a bright red padded jacket and a girl of about six in a yellow padded jacket with a white woolly hat, each holding a lit hand-held sparkler throwing golden sparks, laughing. They are running across the courtyard toward the camera, still about four metres away, whole bodies in frame, small in the picture, caught mid-step and a little motion-blurred, sparklers held out, looking at each other and laughing, not posing, not looking into the lens. A candid home-video moment, not a portrait. At the lit doorway on the left a neighbour auntie in a flowered padded jacket and an apron stands holding a big plate of steaming dumplings, smiling toward him.",
+    "image": "<4899878 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797094152,
+    "id": "01a26b28-998f-7d90-9637-121cc76d99f1",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b28-998f-7d90-9637-121cc76d99f1",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797094237,
+    "created_at": 1797094152,
+    "data": [
+      {
+        "b64_json": "<4841280 chars, omitted>",
+        "generation_id": "10dd595a-1590-4b24-a50d-95c863d340db"
+      }
+    ],
+    "id": "01a26b28-998f-7d90-9637-121cc76d99f1",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 11734
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots10/k6n2-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
