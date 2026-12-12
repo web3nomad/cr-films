@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the room to keep: the same layout, the same objects in the same places, the same camera position. Change only the time and the light: an ordinary early evening in winter, just after dark, the ceiling bulb and the desk lamp on, the room evenly and normally lit like any lived-in room at that hour, nothing dark, nothing moody. The walls are ordinary whitewash, a little old but clean, no stains, no peeling. The window shows the deep blue of early evening. The computer monitor shows a plain desktop with a few windows. Add nothing: no decorations, no extra objects. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded. One single frame. 16:9. No people. No mirror. No text, no logos, no brand names.",
+    "image": [
+      "<4470754 chars, omitted>",
+      "<1099734 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797097621,
+    "id": "01a26b5d-85da-75d3-b948-479e423fe051",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b5d-85da-75d3-b948-479e423fe051",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797097689,
+    "created_at": 1797097621,
+    "data": [
+      {
+        "b64_json": "<4368508 chars, omitted>"
+      }
+    ],
+    "id": "01a26b5d-85da-75d3-b948-479e423fe051",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15778
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room12-b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

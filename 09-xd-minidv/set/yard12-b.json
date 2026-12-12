@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the courtyard to keep: the same view from inside the room door, the same layout and objects, the same camera position. Change only the time and the light: an ordinary early evening in winter, just after dark, the sky deep blue, not black. The bulb over the gate is on, the neighbours windows are lit in the ordinary way. A thin layer of snow on the ground with a few ordinary footprints and a bicycle track, light snow falling. Normal, everyday, not lonely, not moody, not cold-blue. Add nothing: no decorations, no lanterns, no people. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded. One single frame. 16:9. No people. No logos, no brand names.",
+    "image": [
+      "<4539962 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797097621,
+    "id": "01a26b5d-845a-73a2-971c-0bc65216a07a",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b5d-845a-73a2-971c-0bc65216a07a",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797097670,
+    "created_at": 1797097621,
+    "data": [
+      {
+        "b64_json": "<4349480 chars, omitted>"
+      }
+    ],
+    "id": "01a26b5d-845a-73a2-971c-0bc65216a07a",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 15750
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/yard12-b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

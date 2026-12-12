@@ -134,6 +134,25 @@ by the tree, a red plastic basin, a child tricycle. Bright enough to see everyth
 not lonely, not gloomy. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real \
 early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, not graded, not moody. One \
 single frame. 16:9. No people. No logos, no brand names." ;;
+# ---- 第十版第三轮（XD 12-13）：第二轮过年装饰、小孩大妈，XD 说"不是这种热闹……不要这么显性、这么多人"，然后"正常一点"。
+#   room12 / yard12：第一轮的布局不动，不加装饰，只把深夜冷蓝改成普通的傍晚，屋里就是平常开着灯的样子。
+room12) REF="$HERE/set/room10-a-0.png"; REF2="$HERE/board/ref/01.png"
+  PROMPT="Image 1 is the room to keep: the same layout, the same objects in the same places, the same camera position. \
+Change only the time and the light: an ordinary early evening in winter, just after dark, the ceiling bulb and the desk \
+lamp on, the room evenly and normally lit like any lived-in room at that hour, nothing dark, nothing moody. The walls are \
+ordinary whitewash, a little old but clean, no stains, no peeling. The window shows the deep blue of early evening. The \
+computer monitor shows a plain desktop with a few windows. Add nothing: no decorations, no extra objects. Image 2 is only \
+a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: \
+true everyday colours, clean but slightly soft, not graded. One single frame. 16:9. No people. No mirror. No text, no \
+logos, no brand names." ;;
+yard12) REF="$HERE/set/yard10-a-0.png"; REF2="$HERE/board/ref/08.png"
+  PROMPT="Image 1 is the courtyard to keep: the same view from inside the room door, the same layout and objects, the same \
+camera position. Change only the time and the light: an ordinary early evening in winter, just after dark, the sky deep \
+blue, not black. The bulb over the gate is on, the neighbours windows are lit in the ordinary way. A thin layer of snow \
+on the ground with a few ordinary footprints and a bicycle track, light snow falling. Normal, everyday, not lonely, not \
+moody, not cold-blue. Add nothing: no decorations, no lanterns, no people. Image 2 is only a reference for image quality; \
+copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but \
+slightly soft, not graded. One single frame. 16:9. No people. No logos, no brand names." ;;
 *) echo "room、room2、room9、room10、yard、yard9 或 yard10"; exit 2 ;;
 esac
 
