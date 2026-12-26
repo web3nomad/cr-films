@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his friend with the little on-camera light on: true everyday colours, clean but slightly soft video image, natural not graded, candid and intimate. 16:9. No text, no logos, no brand names anywhere.  The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, in a faded light-blue washed denim jacket, slightly loose on him, over a plain white T-shirt with a tiny green pixel terminal-prompt print, a lanyard with a plain white badge, a black digital watch, dark jeans, white canvas sneakers; no backpack. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests on his shoulders, pixel face on the front only (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back with no face, a grey stepped pixel top with a little hook. It is a rigid cube of stiff card with crisp straight edges, never a soft paper bag, and it always faces where his chest faces. Image 6 is the room: keep it exactly, the same machines, walls, window and lamp. Warm tungsten light, amber panel lamps, blue rainy pre-dawn window. The cable is thick bright yellow coaxial cable, like early office network cable, with a brass connector on its end; it is the brightest colour in every frame. One single frame, not a split screen or a diptych. An empty shot of the room after he has left: there is no person anywhere in the frame. Seen from the far corner by the window, looking toward the door: the rows of amber lamps on the cabinet glow, the oscilloscope trace is green, the desk lamp is still on, and the yellow cable runs from the cabinet's front panel across the floor and out through the half-open wooden door into the dark stairwell. The hook by the door is empty. Quiet, still.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4780254 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796765201,
+    "id": "01a2578d-3290-7351-928c-001d0ccfcd41",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a2578d-3290-7351-928c-001d0ccfcd41",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796765262,
+    "created_at": 1796765201,
+    "data": [
+      {
+        "b64_json": "<4694920 chars, omitted>"
+      }
+    ],
+    "id": "01a2578d-3290-7351-928c-001d0ccfcd41",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 46059
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots/05b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

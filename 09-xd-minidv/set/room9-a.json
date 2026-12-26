@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true everyday colours, clean but slightly soft video image, natural not graded, a candid intimate feel. 16:9. Image 1 is only a reference for this kind of image quality and light; do not copy anything in it. No people in the frame. No text, no logos, no brand names anywhere. An empty shot of a small cluttered bedroom in an old Beijing apartment block around the year 2000, shared by two young men, on a grey rainy morning: the room of a computer nerd. A wooden desk under the window, and on it a beige desktop computer tower standing on its own, all its cables already unplugged and neatly coiled beside it, ready to be carried away. Around it the happy mess of a hardware nerd: a big beige CRT monitor, a second computer case open on the floor with its side panel off, a small network hub with green blinking lights, coils of grey network cable with clear plastic plugs, ribbon cables, a screwdriver set, spindles of blank CDs, a stack of thick computer books, a soldering iron, an enamel mug, a bowl of instant noodles. Cables everywhere but each one going somewhere: along the walls, over the bookshelf, taped to the floor. A narrow bed with a rumpled blanket. The lower half of the walls painted deep green, the upper half off-white, old but clean and well kept, no stains, no mould. Rain on the window, soft grey daylight from it, and a warm desk lamp on. By the wooden door a mirror with a wooden frame on the wall and a folded black umbrella leaning below it. Lived in and loved, not abandoned.",
+    "image": "<1099734 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796894010,
+    "id": "01a25f3a-aa2b-7f11-9909-15c658966021",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25f3a-aa2b-7f11-9909-15c658966021",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796894050,
+    "created_at": 1796894010,
+    "data": [
+      {
+        "b64_json": "<4534304 chars, omitted>"
+      }
+    ],
+    "id": "01a25f3a-aa2b-7f11-9909-15c658966021",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 8732
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room9-a-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

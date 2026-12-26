@@ -1,0 +1,40 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, handheld, with the little on-camera light: true everyday colours, clean but slightly soft video image, natural not graded, a candid intimate feel. 16:9. Image 1 is only a reference for this kind of image quality and light; do not copy anything in it. No people in the frame. No text, no logos, no brand names anywhere. An empty shot of a small cluttered room in an old Beijing apartment block, before dawn on a rainy day: the den of a hardware nerd who lives among old minicomputers from the early 1970s. Against the back wall stands a tall metal cabinet computer with a front panel: a long row of chunky toggle switches in alternating dark red and violet, and above them rows of small round amber lamps, some lit, glowing in the dim room. Beside it a big teletype terminal on its own stand, a long loop of punched paper tape curling out of it down to the floor. A reel-to-reel tape unit, an oscilloscope with a soft green trace, open card cages full of circuit boards with dense colourful wire-wrap, a soldering iron on its stand. Cables everywhere but each one going somewhere: grey ribbon cables, coiled telephone cords, bundles tied with string, looping off hooks and across the ceiling. Hand-drawn schematics and printouts pinned to the wall. A narrow bed with a rumpled blanket, stacks of thick manuals, an enamel mug. The lower half of the walls painted deep green, the upper half off-white. A small window streaked with rain, blue pre-dawn light outside. A warm enamel desk lamp is the main light, the panel lamps glowing amber. By the wooden door, a mirror with a wooden frame on the wall, and on the floor a big coil of thick bright yellow coaxial cable, the only bright colour in the room.",
+    "image": "<1099734 chars, omitted>",
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796764874,
+    "id": "01a25788-37c1-7d63-a7c7-cc2a3f4f8088",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25788-37c1-7d63-a7c7-cc2a3f4f8088",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796764902,
+    "created_at": 1796764874,
+    "data": [
+      {
+        "b64_json": "<4713680 chars, omitted>"
+      }
+    ],
+    "id": "01a25788-37c1-7d63-a7c7-cc2a3f4f8088",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 8841
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room-2-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

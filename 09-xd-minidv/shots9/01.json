@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his roommate who just bought the camera: true everyday colours, clean but slightly soft video image, natural not graded, candid and a little playful. 16:9. No text, no logos, no brand names anywhere.  The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, in a plain white T-shirt with a tiny green pixel terminal-prompt print, a lanyard with a plain white badge, a black digital watch, dark jeans, white canvas sneakers. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests level on his shoulders, pixel face on the front only (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back with no face, a grey stepped pixel top with a little hook. It is a rigid cube of stiff card with crisp straight edges, never a soft paper bag, and it always faces exactly where his chest faces. Image 6 is the room: keep it exactly, the same desk under the rainy window, the bookshelf, the bed, the mess of network cables, the mirror by the door. Soft grey rainy morning light from the window and the warm desk lamp. Over the T-shirt he wears a faded light-blue washed denim jacket, slightly loose on him. The roommate films from beside the bed. He stands at the wooden-framed mirror by the door, buttoning the denim jacket; he has just noticed the camera: his body and the box head turn toward the camera, the pixel face looking straight at us, and he raises one open palm toward the lens to block it, the palm close and a little blurred, half covering the frame. Embarrassed, playful. Waist-up.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4507398 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796894132,
+    "id": "01a25f3c-8a2a-70d0-b993-d843b70fb511",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25f3c-8a2a-70d0-b993-d843b70fb511",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796894197,
+    "created_at": 1796894132,
+    "data": [
+      {
+        "b64_json": "<4512476 chars, omitted>"
+      }
+    ],
+    "id": "01a25f3c-8a2a-70d0-b993-d843b70fb511",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 45937
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots9/01-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

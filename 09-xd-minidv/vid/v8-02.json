@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. He pushes the brass connector into the socket and gives it a small twist to lock it. The instant it locks, the row of amber lamps above his hand flickers and then glows steadily, one after another. He holds still, watching the lamps. Sound: only the room or the rain, no music, no speech, no voices. A soft click, the hum of the machine."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4412946 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 4
+  },
+  "submit": {
+    "created_at": 1796823220,
+    "id": "01a25b02-7fb1-7c22-9dc4-795e98977785",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-7fb1-7c22-9dc4-795e98977785",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823365,
+    "created_at": 1796823220,
+    "data": [
+      {
+        "duration": 4,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-7fb1-7c22-9dc4-795e98977785",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 200000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "4.458333"
+    }
+  }
+}

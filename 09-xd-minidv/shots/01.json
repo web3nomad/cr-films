@@ -1,0 +1,48 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his friend with the little on-camera light on: true everyday colours, clean but slightly soft video image, natural not graded, candid and intimate. 16:9. No text, no logos, no brand names anywhere. Image 7 is a frame from another home video: copy only its camera position, framing, shot size and lighting, nothing else from it. The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, in a faded light-blue washed denim jacket, slightly loose on him, over a plain white T-shirt with a tiny green pixel terminal-prompt print, a lanyard with a plain white badge, a black digital watch, dark jeans, white canvas sneakers; no backpack. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests on his shoulders, pixel face on the front only (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back with no face, a grey stepped pixel top with a little hook. It is a rigid cube of stiff card with crisp straight edges, never a soft paper bag, and it always faces where his chest faces. Image 6 is the room: keep it exactly, the same machines, walls, window, lamp and the yellow cable coil by the door. Warm tungsten light, amber panel lamps, blue rainy pre-dawn window. There is a mirror with a wooden frame on the wall by the door. Over-the-shoulder shot from just behind his right shoulder, as in image 7. The right part of the frame is the plain orange back of the box head and his denim shoulder, close to the lens and soft. In the mirror we see him waist-up from the front, buttoning the denim jacket with both thin hands, the pixel face looking at himself, and behind him in the reflection the warm room: the cabinet's rows of glowing amber lamps, the teletype, the cables.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<4780254 chars, omitted>",
+      "<1099734 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796765088,
+    "id": "01a2578b-7c3d-73e1-a7ce-8da51e35e6d7",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a2578b-7c3d-73e1-a7ce-8da51e35e6d7",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796765137,
+    "created_at": 1796765088,
+    "data": [
+      {
+        "b64_json": "<3937236 chars, omitted>"
+      }
+    ],
+    "id": "01a2578b-7c3d-73e1-a7ce-8da51e35e6d7",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 50715
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/shots/01-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

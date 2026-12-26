@@ -1,0 +1,94 @@
+{
+  "request": {
+    "model": "doubao-seedance-2-5-260628",
+    "content": [
+      {
+        "type": "text",
+        "text": "Late-1990s Chinese home camcorder tape: faded colours, video noise, soft focus, slight interlacing, colour bleeding, auto-exposure breathing, handheld and candid, filmed by his friend who is in the room with him. Real-world sound only, no music. The man is the one in image 1, a young software founder of that era, like a Chinese Bill Gates in his early days; images 2-4 show his head from the front, back and three-quarter view. He wears a big rigid crumpled-orange-paper box head covering his whole head and neck: pixel face printed on the front (X left eye, green pixel right eye in a black square, pixel smile), plain orange paper on the sides and back, a grey stepped top with a small hook. The box head never bends, never changes shape from any angle, and the printed face never moves. White shirt with rolled-up sleeves, grey suit trousers, a belt with a black pager clipped on it. Scene: the small room of an ordinary 1990s Chinese apartment used as his home office, exactly as in image 1: beige PC tower and CRT monitor with a blue code editor, stacks of floppy disks, a green desk lamp, an enamel tea mug, a thermos, a bookshelf of computer manuals, a wall calendar, a wall clock, a small mirror on the wall, a lace-curtained window. Early dawn, pale blue light in the window, the desk lamp still on. Shot 1: he sits at the desk, leans in, and presses the Enter key with one finger. Shot 2: over his shoulder, the CRT screen fills with scrolling text and a simple window pops up; he freezes, leans closer. Shot 3: the friend behind the camcorder asks in Mandarin \"成了？\"; he spins around on the chair toward the camera and gives a big thumbs-up with both hands. Shot 4: he ejects a floppy disk and holds it right up to the camcorder lens, proud, then stretches his arms wide. Sound: the Enter key, the PC beeping, the floppy drive, chair creaking, birds outside, the friend's voice close to the mic."
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/home90-base.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/front.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/back.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/three-quarter.png"
+        }
+      }
+    ],
+    "duration": 15,
+    "aspect_ratio": "16:9"
+  },
+  "submit": {
+    "created_at": 1796574290,
+    "id": "01a24c2c-2050-7b41-96e2-b9f3aab21304",
+    "model": "doubao-seedance-2-5-260628",
+    "poll_url": "/unified/v1/tasks/01a24c2c-2050-7b41-96e2-b9f3aab21304",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796574525,
+    "created_at": 1796574290,
+    "data": [
+      {
+        "aspect_ratio": "16:9",
+        "duration": 15.072,
+        "fps": 24,
+        "has_audio": true,
+        "height": 720,
+        "size": "1280x720",
+        "type": "video",
+        "url": "<expired media url removed>",
+        "width": 1280
+      }
+    ],
+    "id": "01a24c2c-2050-7b41-96e2-b9f3aab21304",
+    "model": "doubao-seedance-2-5-260628",
+    "status": "completed",
+    "usage": {
+      "output": {
+        "video_tokens": 15000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.072000"
+    }
+  }
+}

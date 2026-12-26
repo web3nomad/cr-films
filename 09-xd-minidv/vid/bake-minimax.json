@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "One continuous handheld shot, no cuts, filmed by a friend standing right behind him with an early-2000s consumer \\\ncamcorder, on-camera light, natural colours, gentle handheld sway. Slow, quiet, real. \\\nThe slim young man in the grey hoodie wears a big rigid orange paper box head with a grey stepped pixel top. The box is \\\nworn like a helmet: it stays level on his shoulders, keeps its sharp straight edges, always faces where his chest faces, \\\nand his hands never touch it. \\\nHe finishes zipping up the hoodie while looking at himself in the mirror, straightens the lanyard badge on his chest, \\\nglances at his black digital watch, then turns away from the mirror toward the wooden door, picks up the folded black \\\numbrella leaning by the door and reaches for the door handle. The camera stays close behind his shoulder the whole time. \\\nSound: light rain on the window, the zip, his footsteps on the wooden floor. No music, no speech."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/v6-mirror.png"
+        }
+      }
+    ],
+    "duration": 10
+  },
+  "submit": {
+    "created_at": 1796669559,
+    "id": "01a251d9-d432-7ce1-9967-bf7a45d79f14",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a251d9-d432-7ce1-9967-bf7a45d79f14",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796669757,
+    "created_at": 1796669559,
+    "data": [
+      {
+        "duration": 10,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a251d9-d432-7ce1-9967-bf7a45d79f14",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 500000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "10.125000"
+    }
+  }
+}

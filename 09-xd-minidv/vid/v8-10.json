@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "Filmed by his friend on an early-2000s consumer camcorder with the on-camera light on: natural colours, gentle handheld sway, one continuous shot, no cuts. Slow, quiet, real. He wears a big rigid orange paper box head with a grey stepped pixel top. It sits level on his shoulders like a helmet, never tilts, never bends, keeps its sharp straight edges, and always faces exactly where his chest faces. His hands never touch it. Far away under the lit window, facing the camera, he raises the brass end of the yellow cable high above his head like a salute and holds it there. Behind him the lit window goes dark and light again, twice, a slow blink. He keeps the salute. Fine drizzle. The thick bright yellow cable stays one unbroken line. Sound: only the room or the rain, no music, no speech, no voices. Fine drizzle."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "<4159694 chars, omitted>"
+        }
+      }
+    ],
+    "duration": 6
+  },
+  "submit": {
+    "created_at": 1796823220,
+    "id": "01a25b02-7edc-76c0-926c-ddea0e14a087",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a25b02-7edc-76c0-926c-ddea0e14a087",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796823396,
+    "created_at": 1796823220,
+    "data": [
+      {
+        "duration": 6,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a25b02-7edc-76c0-926c-ddea0e14a087",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 300000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "6.583333"
+    }
+  }
+}

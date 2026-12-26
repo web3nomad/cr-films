@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "minimax-h3-image-to-video",
+    "content": [
+      {
+        "type": "text",
+        "text": "One continuous handheld shot, no cuts, filmed by his friend with an early-2000s consumer camcorder, on-camera light, \\\nnatural colours, gentle handheld sway. Slow, quiet, real. The tall, very slim young man in the grey zip hoodie, plaid shirt, lanyard badge and black backpack wears a big rigid \\\norange paper box head with a grey stepped pixel top. The box is worn like a helmet: it sits level on his shoulders and never \\\ntilts, keeps its sharp straight edges, and always faces exactly where his chest faces. When he turns, his whole body turns \\\nand the box turns with his shoulders, staying upright; from behind you still see the grey stepped top above the plain \\\norange back. His hands never touch the box. He finishes zipping up the hoodie in front of the mirror and looks at himself for a moment. Then his whole body turns to the wooden door, he picks up the folded black umbrella leaning by it, opens the door and walks out into the dim stairwell of the old apartment block: cold greenish fluorescent light, painted walls, worn concrete steps. He walks down the stairs, the umbrella in his hand. The friend follows him at a little more than an arm's length, keeping the whole box head and its grey top in frame. Sound: light rain on the window, the zip, the door creaking, footsteps echoing in the stairwell. No music, no speech."
+      },
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://bmrlab-prod.s3.cn-north-1.amazonaws.com.cn/atypica/public/cr-film-refs/2552dc40-acb0-4552-a6dc-05bc2e728aec/v6-mirror.png"
+        }
+      }
+    ],
+    "duration": 15
+  },
+  "submit": {
+    "created_at": 1796670997,
+    "id": "01a251ef-c252-7433-9550-51e84ad7a4be",
+    "model": "minimax-h3-image-to-video",
+    "poll_url": "/unified/v1/tasks/01a251ef-c252-7433-9550-51e84ad7a4be",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796671301,
+    "created_at": 1796670997,
+    "data": [
+      {
+        "duration": 15,
+        "resolution": "768P",
+        "type": "video",
+        "url": "<expired media url removed>"
+      }
+    ],
+    "id": "01a251ef-c252-7433-9550-51e84ad7a4be",
+    "model": "minimax-h3-image-to-video",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 750000
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.083333"
+    }
+  }
+}

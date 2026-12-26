@@ -1,0 +1,43 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "Image 1 is the room to keep: the same layout and camera position, the desk and window on the left, the door with the quilted cotton curtain on the back wall, the coat hook with the navy padded jacket, the coal stove with its kettle, the bed edge in the foreground, the suitcase on the floor. Change the mood: make it bright, warm, colourful and cheerful, a happy messy room of two young friends a few days before Chinese New Year, early evening. Clean freshly whitewashed walls, no stains, no peeling, no grime. Bright even light, as from a ceiling lamp plus the little light on the camcorder: everything clearly visible, no dark corners, no gloom. Add life and colour: a red paper-cut and a red Chinese knot on the wall, colourful film and band posters, a string of small coloured fairy lights along the window, a small TV on a cabinet showing a colourful variety show, a bag of oranges and a plate of sunflower seeds and candy on the desk, a thermos with a flower pattern, a guitar leaning on the wall, bright quilts on the bed, a red plastic basin. The computer monitor shows a colourful old pixel video game. The window is dusk blue with warm lights outside. Image 2 is only a reference for image quality; copy nothing else from it. Shot like a real early-2000s consumer camcorder home video: true everyday colours, clean but slightly soft, bright, not graded, not moody. One single frame. 16:9. No people. No mirror. No text, no logos, no brand names.",
+    "image": [
+      "<4470754 chars, omitted>",
+      "<1099734 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1797093771,
+    "id": "01a26b22-c8ea-7640-a83d-4183184bb26c",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a26b22-c8ea-7640-a83d-4183184bb26c",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1797093848,
+    "created_at": 1797093771,
+    "data": [
+      {
+        "b64_json": "<5355556 chars, omitted>"
+      }
+    ],
+    "id": "01a26b22-c8ea-7640-a83d-4183184bb26c",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 16190
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/set/room11-b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

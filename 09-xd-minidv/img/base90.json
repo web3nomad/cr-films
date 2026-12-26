@@ -1,0 +1,45 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame grabbed from a late-1990s Chinese home camcorder tape: faded colours, video noise, soft focus, slight \\\ninterlacing, a little colour bleeding, the timestamp style of a consumer camcorder is NOT shown. Handheld, filmed by a friend. \\\nScene: a small room in an ordinary 1990s Chinese apartment at night, used as a home office. A desk against the wall with a beige \\\n586 PC tower and a bulky beige CRT monitor showing a blue DOS-style code editor, a mechanical keyboard, a stack of 3.5-inch floppy \\\ndisks, a green-shaded desk lamp, an enamel mug with tea, a thermos flask. A bookshelf full of thick computer manuals, a paper \\\nwall calendar, a wall clock, a window with a mosquito screen and lace curtain, whitewashed walls with green-painted lower half. \\\nA small mirror hangs on the wall beside the desk. \\\nCharacter: the man in images 1-4, a young software founder of that era, like a Chinese Bill Gates or Jobs in his early days. \\\nHe wears a big rigid crumpled-orange-paper box head that covers his whole head and neck and sits on his shoulders, exactly as \\\nin images 1-4: pixel face printed on the front (X left eye, green pixel right eye in a black square, pixel smile, a darker orange \\\nstrip on the right), plain orange paper on the sides and back, a grey stepped top with a small hook. \\\n1990s clothes: a white shirt with sleeves rolled up, tucked into grey suit trousers, a belt with a pager clipped on it, black \\\nleather shoes. A navy zip-up jacket hangs on the back of his chair. \\\nHe sits at the desk turned three-quarter to the camera, one hand on the keyboard, looking at the screen. The small mirror on the \\\nwall shows the plain orange back of his box head. Ordinary, candid, lived-in, not staged, no other people. 16:9.",
+    "image": [
+      "<1124198 chars, omitted>",
+      "<1035198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<1296746 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796574179,
+    "id": "01a24c2a-71e2-7c40-b040-47384c1059ee",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a24c2a-71e2-7c40-b040-47384c1059ee",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796574230,
+    "created_at": 1796574179,
+    "data": [
+      {
+        "b64_json": "<4947952 chars, omitted>"
+      }
+    ],
+    "id": "01a24c2a-71e2-7c40-b040-47384c1059ee",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 31588
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/img/base90-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "endpoint": "/unified/v1/images/edit-tasks",
+  "request": {
+    "model": "gpt-image-2.5-flare",
+    "prompt": "A frame from a real early-2000s consumer camcorder home video, filmed handheld by his friend with the little on-camera light on: true everyday colours, clean but slightly soft video image, natural not graded. 16:9. No text. Image 6 is a frame from another home video: copy only its camera position, framing, shot size, lens feel and lighting. Do not copy the person, her clothes, hair or jewellery. The man is exactly the character of images 1-5: a tall, very slim young man with narrow shoulders and thin wrists, a faded grey zip hoodie over a blue-and-grey plaid flannel shirt, a conference lanyard with a white badge, a black digital watch, dark jeans, white canvas sneakers, a black laptop backpack covered in small tech stickers. He wears the big rigid crumpled-orange-paper box head of images 1-5: it covers his whole head and neck and rests level on his shoulders, pixel face on the front (X left eye, green pixel right eye in a black square, pixel smile, darker orange strip on the right), plain orange paper sides and back, grey stepped pixel top with a little hook. Its edges stay crisp and straight. The lane outside is in an old Beijing work-unit apartment compound around 2002: six-storey grey-and-red brick blocks with lit windows and enclosed balconies, a row of bicycles under a tin shelter, a bare poplar tree, a small corner shop with a lit Chinese sign. Ignore the buildings, walls and signs of image 6; take only its backlit rain, wet ground and framing. Moderate rain: thin silver streaks that show only in the lamp light, not a downpour. The camera stays inside the doorway, as in image 6: he walks away from us into the rainy lane of an old Beijing apartment compound, five or six metres away. A street lamp ahead of him backlights the rain, so every drop is a bright silver streak against the dark; the wet asphalt reflects the lamp. His slim silhouette under the black umbrella, the orange box glowing faintly. Moderate rain, not a downpour.",
+    "image": [
+      "<731022 chars, omitted>",
+      "<697814 chars, omitted>",
+      "<744830 chars, omitted>",
+      "<1124198 chars, omitted>",
+      "<1101454 chars, omitted>",
+      "<593278 chars, omitted>"
+    ],
+    "size": "2048x1152"
+  },
+  "submit": {
+    "created_at": 1796727965,
+    "id": "01a25555-0882-77c1-a9fd-93f150b0c5d1",
+    "model": "gpt-image-2.5-flare",
+    "poll_url": "/unified/v1/tasks/01a25555-0882-77c1-a9fd-93f150b0c5d1",
+    "status": "pending"
+  },
+  "final": {
+    "completed_at": 1796728029,
+    "created_at": 1796727965,
+    "data": [
+      {
+        "b64_json": "<4815080 chars, omitted>"
+      }
+    ],
+    "id": "01a25555-0882-77c1-a9fd-93f150b0c5d1",
+    "model": "gpt-image-2.5-flare",
+    "status": "completed",
+    "usage": {
+      "billing": {
+        "tokenhub_tokens": 43125
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "~/workspace/muse/cr-films/.claude/worktrees/09-xd-minidv/09-xd-minidv/board/08b-0.png",
+      "mime": "image/png",
+      "size": "2048x1152"
+    }
+  ]
+}
